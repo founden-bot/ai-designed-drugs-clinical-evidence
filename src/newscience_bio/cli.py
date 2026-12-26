@@ -46,6 +46,9 @@ def main(argv: Optional[Sequence[str]] = None) -> None:
     p_dossier.add_argument("slug", help="Program slug (rly-4008-lirafugratinib is free without a key)")
     p_dossier.add_argument("--markdown", action="store_true")
 
+    p_verify = sub.add_parser("verify", help="Verify any ClinicalTrials.gov NCT ID or drug name live")
+    p_verify.add_argument("query", help="NCT ID (e.g. NCT05938920) or drug name")
+
     sub.add_parser("mcp-config", help="Print Streamable HTTP MCP config for Claude, Cursor, or Codex")
 
     args = parser.parse_args(argv)
@@ -157,6 +160,20 @@ def main(argv: Optional[Sequence[str]] = None) -> None:
                 print(out)
             else:
                 print(json.dumps(out, indent=2))
+            return
+
+        if args.cmd == "verify":
+            d = client.verify_trial(args.query)
+            if args.json:
+                print(json.dumps(d, indent=2))
+                return
+            ct = d.get("live_ctgov")
+            if ct:
+                print(f"Live CT.gov: {ct.get('nctId')} | {ct.get('overallStatus')} | hasResults={ct.get('hasResults')} | {ct.get('leadSponsor')}")
+            matches = d.get("registry_matches", [])
+            print(f"NewScience matches ({len(matches)}):")
+            for m in matches:
+                print(f"  - {m.get('code_name')} | {m.get('stage_label')} | ai_role={m.get('ai_role')} | {client.base_url}{m.get('program_url')}")
             return
     except NewScienceAPIError as err:
         sys.stderr.write(f"{err}\n")

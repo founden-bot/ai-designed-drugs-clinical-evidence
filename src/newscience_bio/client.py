@@ -15,7 +15,7 @@ import urllib.request
 from typing import Any, Dict, List, Optional
 
 DEFAULT_BASE_URL = "https://newscience.ac"
-USER_AGENT = "newscience-bio/1.3.0 (+https://newscience.ac)"
+USER_AGENT = "newscience-bio/1.4.0 (+https://newscience.ac)"
 
 
 class NewScienceAPIError(RuntimeError):
@@ -141,6 +141,10 @@ class NewScienceClient:
     def changes(self, *, limit: int = 20) -> Dict[str, Any]:
         """Return recent ClinicalTrials.gov and openFDA status, results, and approval transitions."""
         return self._get_json("/api/v1/changes", params={"limit": limit})
+
+    def verify_trial(self, query: str) -> Dict[str, Any]:
+        """Verify any ClinicalTrials.gov NCT ID or drug name live against CT.gov v2 and NewScience attribution records."""
+        return self._get_json("/api/v1/verify-trial", params={"q": query})
 
     def dossier(self, slug: str, *, markdown: bool = False) -> Any:
         """Fetch a primary-source diligence dossier for one program slug.

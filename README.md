@@ -215,6 +215,18 @@ audits = client.audits(query="AlphaFold 3")
 sample_dossier = client.dossier("rly-4008-lirafugratinib")
 ```
 
+## Framework Starter Templates (`examples/`)
+
+Ready-to-run Python integration templates for biotech R&D and AI agent workflows:
+
+- [`examples/langchain_newscience_tools.py`](examples/langchain_newscience_tools.py): Drop-in LangChain / LangGraph tools backed by live `https://newscience.ac/api/v1/*`
+- [`examples/anthropic_claude_diligence.py`](examples/anthropic_claude_diligence.py): Anthropic Claude tool-use JSON schemas and local dispatcher
+- [`examples/q1_2027_target_diligence.py`](examples/q1_2027_target_diligence.py): End-to-end target cluster + independent benchmark audit Markdown brief generator
+
+Additional interactive web tools on NewScience:
+- **Live Clinical Trial & AI Attribution Verifier:** https://newscience.ac/verify (`GET https://newscience.ac/api/v1/verify-trial?q=NCT05938920`)
+- **40 Head-to-Head Bio-ML Model Comparisons (AlphaFold 3 vs Boltz-2, RFdiffusion vs BindCraft, scGPT vs Geneformer, etc.):** https://newscience.ac/compare
+
 You can also run the standalone CLI without installing anything:
 
 ```bash
