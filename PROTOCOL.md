@@ -1,15 +1,22 @@
 # Reproducible Primary-Source Clinical Evidence Audit Protocol for AI-Designed Drug Candidates
 
-**Version:** 1.2.0 (2026-12-26)  
-**Maintainer:** NewScience (https://newscience.ac)  
-**Primary Archive DOIs:** `10.5281/zenodo.25650586` (Clinical Drugs), `10.5281/zenodo.25651928` (50 Independent Benchmark Audits)  
+**Version:** 1.3.0 (2026-12-26)
+**Maintainer:** NewScience (https://newscience.ac)
+**Permanent Archive DOIs:**
+- Clinical Drug AI Attribution (141 Drugs): `10.5281/zenodo.25650586`
+- Independent Bio-ML Benchmark Audits (50 Audits): `10.5281/zenodo.25651928`
+- Terminated Clinical Trials Postmortem Registry (108 Trials): `10.5281/zenodo.25656986`
+- Posted Human Outcomes & Modality SAE Benchmarks (414 Trials, 326 FDA Approvals): `10.5281/zenodo.25657711`
+- Q1 2027 Combined Evidence Bundle (Figshare): `10.6084/m9.figshare.35495599`
+- ELIXIR bio.tools Registry: `https://bio.tools/newscience`
+- Software Heritage SWHIDs: `swh:1:snp:5dac13056ec46f289ab3e9f49a89215227d27eef`, `swh:1:snp:90a8961df136e871d27e7b84a4cf703006048c32`
 **License:** CC BY 4.0 (data & protocol), MIT (verification scripts & Python client)
 
 ## Purpose and Scope
 
-Biotech R&D teams, computational biologists, translational medicine groups, and life-sciences diligence analysts routinely face ambiguous claims that a therapeutic candidate is "AI-discovered" or "AI-designed." In practice, that label merges seven distinct activities: de novo molecular design, target/indication selection, high-throughput hit screening, patient-specific neoantigen selection, physics-based structure simulation, undisclosed platform claims, and conventional in-licensed programs.
+Biotech R&D teams, computational biologists, translational medicine groups, and life-sciences diligence analysts routinely face ambiguous claims that a therapeutic candidate is "AI-discovered" or "AI-designed." In practice, that label merges seven distinct activities: de novo molecular design, target or indication selection, high-throughput hit screening, patient-specific neoantigen selection, physics-based structure simulation, undisclosed platform claims, and conventional in-licensed programs.
 
-This protocol defines a reproducible, primary-source workflow for separating those claims, verifying trial statuses and posted human outcomes directly against ClinicalTrials.gov v2, cross-checking peer-reviewed validation papers and third-party benchmark audits in EMBL-EBI Europe PMC, and confirming U.S. FDA regulatory approvals in openFDA Drugs@FDA.
+This protocol defines a reproducible, primary-source workflow for separating those claims, verifying trial statuses, active-arm Serious Adverse Event (SAE) distributions, and verbatim `whyStopped` termination disclosures directly against ClinicalTrials.gov v2, cross-checking peer-reviewed validation papers and third-party benchmark audits in EMBL-EBI Europe PMC, and confirming U.S. FDA regulatory approvals in openFDA Drugs@FDA.
 
 ## Prerequisites
 
@@ -38,9 +45,9 @@ This protocol defines a reproducible, primary-source workflow for separating tho
    python3 verify.py --quotes --role ai_designed
    ```
 
-### Step 2: Cross-Verify Clinical Trial Status, Enrollment, and Posted Human Outcomes
+### Step 2: Cross-Verify Clinical Trial Status, Posted Outcomes, Modality SAE Rates, and Terminations
 
-1. Query ClinicalTrials.gov v2 for each candidate's primary NCT identifier and compare `overallStatus`, `phases`, `enrollmentInfo`, `whyStopped`, and `hasResults`:
+1. Query ClinicalTrials.gov v2 for each candidate's primary NCT identifier and compare `overallStatus`, `phases`, `enrollmentInfo`, `whyStopped`, and `hasResults` (interactive browser verifier at `https://newscience.ac/verify`):
    ```bash
    python3 verify.py --trials
    ```
@@ -48,12 +55,15 @@ This protocol defines a reproducible, primary-source workflow for separating tho
    ```bash
    python3 scripts/reproduce_scoreboard.py
    ```
-3. Distinguish between Phase 1/2/3 enrollment counts and posted human clinical outcome tables (`resultsSection`). As of 2026-12-26, 37 of 141 AI-linked drugs have primary-source evidence of AI molecular design (0 FDA-approved, 3 Phase 3, 9 Phase 2, 20 Phase 1, 5 stopped, and 1 with posted ClinicalTrials.gov human results: rentosertib / NCT05938920).
+3. Distinguish between Phase 1/2/3 enrollment counts and posted human clinical outcome tables (`resultsSection`). As of 2026-12-26:
+   - **AI Molecular Design Attribution:** 37 of 141 AI-linked drugs have primary-source evidence of AI molecular design (0 FDA-approved, 3 Phase 3, 9 Phase 2, 20 Phase 1, 5 terminated, and 1 with posted ClinicalTrials.gov human results: rentosertib / NCT05938920).
+   - **Modality-Matched SAE Baselines (414 Posted Trials):** Median active-arm SAE rates span Small Molecules (24.1%, n=181), Antibodies & ADCs (18.4%, n=117), RNA & Oligos (18.4%, n=44), Gene/CRISPR/Cell (45.5%, n=25), Clinical AI SaMD (3.5%, n=10), and Peptides/Vaccines (16.3%, n=35), controlling for indication confounding (`GET https://newscience.ac/api/v1/outcomes`).
+   - **Terminated Trials Audit:** 108 permanently archived terminated programs (67 with verbatim sponsor `whyStopped` disclosures; `GET https://newscience.ac/api/v1/terminated`, `https://newscience.ac/terminated`).
 
 ### Step 3: Audit Underlying Computational Methods Against Independent Third-Party Benchmarks
 
 1. Never evaluate a structure prediction, docking, single-cell, or clinical LLM method solely on author-reported test sets.
-2. Load `benchmarks/independent_benchmark_audits.csv` (or `GET https://newscience.ac/api/v1/audits`) covering 50 independent third-party peer-reviewed evaluations across AlphaFold 3, Boltz-1/2, Protenix, DiffDock, scGPT, Med-PaLM 2, AMIE, and clinical imaging systems.
+2. Load `benchmarks/independent_benchmark_audits.csv` (or `GET https://newscience.ac/api/v1/audits`) covering 50 independent third-party peer-reviewed evaluations across AlphaFold 3, Boltz-1/2, Protenix, DiffDock, scGPT, Med-PaLM 2, AMIE, and clinical imaging systems, alongside 40 model-vs-model comparisons (`https://newscience.ac/compare`).
 3. Re-verify all 50 PMIDs and DOIs live against EMBL-EBI Europe PMC:
    ```bash
    python3 benchmarks/verify_audits.py
@@ -61,7 +71,7 @@ This protocol defines a reproducible, primary-source workflow for separating tho
 
 ### Step 4: Inspect Target-Level Head-to-Head Evidence and Free Sample Dossier
 
-Use the zero-dependency Python client (`newscience-bio`) to pull live head-to-head target clusters and inspect the full sourced diligence dossier schema on the free public sample (`rly-4008-lirafugratinib`):
+Use the zero-dependency Python client (`newscience-bio`) to pull live head-to-head target clusters (177 target hubs) and inspect the full sourced diligence dossier schema on the free public sample (`rly-4008-lirafugratinib`):
 
 ```bash
 pip install "git+https://github.com/founden-bot/ai-designed-drugs-clinical-evidence.git"
@@ -81,4 +91,10 @@ newscience mcp-config
 
 ### Step 6: Continuous Portfolio Monitoring for R&D and Diligence Teams
 
-For automated daily or weekly email alerts when watched trials change stage, post ClinicalTrials.gov results, receive FDA approval, or terminate, plus full 720-program structured dossiers, bulk CSV/JSON exports across all 8 registry tables, personal API keys (`NEWSCIENCE_API_KEY`), and signed Institutional webhooks, teams can self-serve Researcher Pro ($49/mo or $490/yr) or Institutional Feed ($299/mo or $2,990/yr) at https://newscience.ac/pricing.
+For automated daily or weekly email alerts when watched trials change stage, post ClinicalTrials.gov results, receive FDA approval, or terminate, plus full 731-program structured dossiers, bulk CSV/JSON exports across all 8 registry tables, personal API keys (`NEWSCIENCE_API_KEY`), and signed Institutional webhooks, teams can self-serve Researcher Pro ($49/mo or $490/yr) or Institutional Feed ($299/mo or $2,990/yr) at https://newscience.ac/pricing.
+
+## Methodological Limitations
+
+1. Initial AI-role attribution was LLM-assisted and every verbatim quote was matched character-for-character against its source document by script; independent dual-annotator review is ongoing.
+2. Sponsor claims in SEC filings and press releases remain sponsor claims; each row preserves the verbatim sentence and source URL for direct inspection.
+3. Modality-level SAE benchmarks are confounded by indication and line of therapy; cross-modality comparisons must stratify by disease area.
