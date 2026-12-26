@@ -2,7 +2,7 @@
   "@context": "https://doi.org/10.5063/schema/codemeta-2.0",
   "@type": "SoftwareSourceCode",
   "name": "NewScience AI-Designed Drugs Clinical Evidence & Terminated Trials Dataset",
-  "description": "Primary-source dataset (141 AI-linked drugs in human trials, 38 AI-designed; 108 terminated clinical trials with 67 verbatim whyStopped disclosures; 50 independent bio-ML benchmark audits), zero-dependency Python SDK (newscience-bio), live ClinicalTrials.gov v2 & Europe PMC verifiers, LangChain/Claude tools, and 11-tool MCP config.",
+  "description": "Primary-source dataset (141 AI-linked drugs in human trials, 38 AI-designed; 108 terminated clinical trials with 67 verbatim whyStopped disclosures; 39 independent tests of AI models), zero-dependency Python SDK (newscience-bio), live ClinicalTrials.gov v2 & Europe PMC verifiers, LangChain/Claude tools, and 11-tool MCP config.",
   "url": "https://newscience.ac",
   "codeRepository": "https://github.com/founden-bot/ai-designed-drugs-clinical-evidence",
   "license": "https://spdx.org/licenses/CC-BY-4.0",
@@ -34,7 +34,7 @@
   ],
   "identifier": [
     "https://doi.org/10.5281/zenodo.25650586",
-    "https://doi.org/10.5281/zenodo.25651928",
+    "https://doi.org/10.5281/zenodo.25651927",
     "https://doi.org/10.5281/zenodo.25656986",
     "https://doi.org/10.6084/m9.figshare.35495599",
     "https://bio.tools/newscience",

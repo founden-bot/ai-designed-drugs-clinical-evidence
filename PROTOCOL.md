@@ -4,7 +4,7 @@
 **Maintainer:** NewScience (https://newscience.ac)
 **Permanent Archive DOIs:**
 - Clinical Drug AI Attribution (141 Drugs): `10.5281/zenodo.25650586`
-- Independent Bio-ML Benchmark Audits (50 Audits): `10.5281/zenodo.25651928`
+- Independent tests of AI models (39 studies): `10.5281/zenodo.25651927`
 - Terminated Clinical Trials Postmortem Registry (108 Trials): `10.5281/zenodo.25656986`
 - Posted Human Outcomes & Modality SAE Benchmarks (414 Trials, 326 FDA Approvals): `10.5281/zenodo.25657711`
 - Q1 2027 Combined Evidence Bundle (Figshare): `10.6084/m9.figshare.35495599`
@@ -63,7 +63,7 @@ This protocol defines a reproducible, primary-source workflow for separating tho
 ### Step 3: Audit Underlying Computational Methods Against Independent Third-Party Benchmarks
 
 1. Never evaluate a structure prediction, docking, single-cell, or clinical LLM method solely on author-reported test sets.
-2. Load `benchmarks/independent_benchmark_audits.csv` (or `GET https://newscience.ac/api/v1/audits`) covering 50 independent third-party peer-reviewed evaluations across AlphaFold 3, Boltz-1/2, Protenix, DiffDock, scGPT, Med-PaLM 2, AMIE, and clinical imaging systems, alongside 40 model-vs-model comparisons (`https://newscience.ac/compare`).
+2. Load `benchmarks/independent_benchmark_audits.csv` (or `GET https://newscience.ac/api/v1/audits`) with 39 peer-reviewed studies by others than the makers, on AlphaFold 3, Boltz-1/2, Protenix, DiffDock, scGPT and medical AI, alongside 40 model-vs-model comparisons (`https://newscience.ac/compare`).
 3. Re-verify all 50 PMIDs and DOIs live against EMBL-EBI Europe PMC:
    ```bash
    python3 benchmarks/verify_audits.py

@@ -201,14 +201,16 @@ NewScience is published in the Official MCP Registry as `ac.newscience/clinical-
 
 For automated daily or weekly email alerts when watched trials post results or stop, full CSV/JSON downloads of all 8 registry tables, personal API keys, or signed institutional webhooks, see https://newscience.ac/pricing.
 
-## Companion Dataset: 50 Independent AI Biology Benchmark Audits (2018-2026)
+## Companion dataset: independent tests of AI models for biology and medicine
 
-In addition to the 141 AI-linked clinical drugs table, this repository includes NewScience's CC BY 4.0 dataset of **50 independent, third-party peer-reviewed benchmark audits** of AI biology models (AlphaFold 3, Boltz-1, Boltz-2, Protenix, DiffDock, scGPT, Med-PaLM 2, AMIE, Flamingo-CXR, BiomedGPT, BiomedCLIP, and clinical imaging systems), archived separately at Zenodo DOI [`10.5281/zenodo.25651928`](https://doi.org/10.5281/zenodo.25651928):
+39 peer-reviewed studies in which others than the makers tested AI models, with what came out, only as far as each paper's abstract says it. Archived at Zenodo, all versions: [`10.5281/zenodo.25651927`](https://doi.org/10.5281/zenodo.25651927).
 
-- `benchmarks/independent_benchmark_audits.csv` & `benchmarks/independent_benchmark_audits.json` (50/50 PMIDs and DOIs verified against live EMBL-EBI Europe PMC)
-- `benchmarks/verify_audits.py` (`python3 benchmarks/verify_audits.py` re-verifies every PMID and DOI live against Europe PMC)
-- `notebooks/benchmark_audits_analysis.ipynb` (reproducible notebook with executed counts by year and model)
-- Live API: `GET https://newscience.ac/api/v1/audits`
+Version 2.0.0 (December 26, 2026) corrects version 1.0.0, whose summaries said more than the abstracts and named models some studies had not tested. Please use this one.
+
+- `benchmarks/independent_benchmark_audits.csv` and `benchmarks/independent_benchmark_audits.json`
+- `benchmarks/verify_audits.py` checks every PubMed ID and DOI against Europe PMC
+- Kept current at https://newscience.ac/audits (`GET https://newscience.ac/api/v1/audits`)
+
 
 ## Agent Skill (`SKILL.md`), Reproducible Protocol & Installable Python SDK (`newscience-bio`)
 
@@ -253,7 +255,7 @@ Additional interactive web tools on NewScience:
 - **Terminated & Stopped Clinical Trials Postmortem Database (108 trials, 67 verbatim `whyStopped`):** https://newscience.ac/terminated (`GET https://newscience.ac/api/v1/terminated`)
 - **Therapeutic Area Clinical Pipelines (6 disease areas):** https://newscience.ac/areas
 - **Drug Modality Active-Arm SAE Safety Benchmarks (412 posted trials):** https://newscience.ac/modalities
-- **Sister Benchmark Audits Repository (50 Europe PMC verified third-party audits & 40 comparison tables):** https://github.com/founden-bot/ai-biology-benchmark-audits
+- **The same tests with 40 comparison tables:** https://github.com/founden-bot/ai-biology-benchmark-audits
 
 You can also run the standalone CLI without installing anything:
 

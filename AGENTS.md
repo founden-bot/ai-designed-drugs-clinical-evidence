@@ -15,7 +15,7 @@ This repository is the open CC BY 4.0 data companion to **NewScience** (`https:/
    - Scoreboard: `https://newscience.ac/api/v1/outcomes`
    - Programs: `https://newscience.ac/api/v1/programs`
    - Head-to-head target clusters (177 targets): `https://newscience.ac/api/v1/targets`
-   - Independent peer-reviewed benchmark audits (50 studies): `https://newscience.ac/api/v1/audits`
+   - Independent peer-reviewed tests (39 studies): `https://newscience.ac/api/v1/audits`
    - Upcoming clinical readouts (2026-2029+): `https://newscience.ac/api/v1/calendar`
    - Free sample sourced diligence brief: `https://newscience.ac/api/v1/dossier/rly-4008-lirafugratinib?format=markdown`
 
@@ -29,8 +29,8 @@ This repository is the open CC BY 4.0 data companion to **NewScience** (`https:/
 ## Scientific Provenance Rules (Follow Strictly)
 
 - **Separate what AI actually did:** Never conflate `ai_designed` (generative de novo molecule design) with `ai_screened`, `ai_target`, `physics_simulated`, or `clinical_ai_samd`.
-- **Verify against primary registries:** Every clinical status is traceable to a ClinicalTrials.gov v2 NCT ID (`verify.py` verifies 136/136 trials live) and every benchmark audit to an EMBL-EBI Europe PMC PMID and DOI (`benchmarks/verify_audits.py` verifies 50/50 studies live).
+- **Verify against primary registries:** Every clinical status is traceable to a ClinicalTrials.gov v2 NCT ID (`verify.py` verifies 136/136 trials live) and every benchmark audit to an EMBL-EBI Europe PMC PMID and DOI (`benchmarks/verify_audits.py` checks 39 studies live).
 - **Never hide clinical terminations:** Stopped and terminated trials remain permanently in the registry with verbatim sponsor `whyStopped` fields.
 - **Cite permanent DOIs:**
   - Clinical drug provenance dataset: `https://doi.org/10.5281/zenodo.25650586` (CC BY 4.0)
-  - Independent benchmark audits dataset: `https://doi.org/10.5281/zenodo.25651928` (CC BY 4.0)
+  - Independent benchmark audits dataset: `https://doi.org/10.5281/zenodo.25651927` (CC BY 4.0)

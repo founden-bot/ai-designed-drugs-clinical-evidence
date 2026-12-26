@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Verify all 50 independent AI biology benchmark audits live against EMBL-EBI Europe PMC.
+"""Check the PubMed ID and DOI of every study live against EMBL-EBI Europe PMC.
 
 Python 3.9+ standard library only. No third-party packages required.
 
@@ -63,11 +63,11 @@ def print_summary(rows: list[dict[str, str]]) -> None:
     for r in rows:
         for m in [x.strip() for x in r["target_model_labels"].split(";") if x.strip()]:
             models[m] += 1
-    print(f"Independent AI Biology Benchmark Audits: {len(rows)} peer-reviewed papers")
+    print(f"Independent tests of AI models for biology and medicine: {len(rows)} peer-reviewed papers")
     print("By year:", ", ".join(f"{y}: {years[y]}" for y in sorted(years)))
-    print("Most-audited AI biology models:")
+    print("Models tested most often:")
     for model, cnt in models.most_common(12):
-        print(f"  - {model}: {cnt} audits")
+        print(f"  - {model}: {cnt} studies")
 
 
 def main() -> None:

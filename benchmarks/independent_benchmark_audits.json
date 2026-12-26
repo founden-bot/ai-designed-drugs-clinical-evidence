@@ -1,30 +1,22 @@
 {
-  "title": "Independent Peer-Reviewed Benchmark Audits of AI Biology Methods",
-  "source": "NewScience (https://newscience.ac/methods)",
+  "title": "Independent Tests of AI Models for Biology and Medicine: Peer-Reviewed Studies, 2018 to 2026",
+  "version": "2.0.0",
+  "source": "NewScience (https://newscience.ac/audits)",
   "license": "CC-BY-4.0",
   "date_exported": "2026-12-26",
-  "count": 50,
-  "audits": [
+  "count": 39,
+  "studies": [
     {
-      "benchmark": "PoseBusters Physical Validity & Generalization Audit",
+      "study": "PoseBusters: physical validity and generalisation of docking methods",
+      "field": "structure",
       "journal": "Chem Sci",
       "year": 2024,
       "pmid": "38425520",
       "doi": "10.1039/d3sc04185a",
       "citations": 386,
       "europe_pmc_url": "https://europepmc.org/article/MED/38425520",
-      "finding": "Demonstrated that early deep-learning docking models frequently violated bond lengths, chirality, and steric clash physics and suffered steep accuracy drops on low-sequence-identity novel protein pockets.",
-      "target_models": [
-        {
-          "label": "AlphaFold 3",
-          "slug": "alphafold-3",
-          "url": "https://newscience.ac/methods/alphafold-3"
-        },
-        {
-          "label": "Boltz-1",
-          "slug": "boltz-1",
-          "url": "https://newscience.ac/methods/boltz-1"
-        },
+      "finding": "Five deep learning docking methods and two classical ones were compared. In physical plausibility and in generalising to examples distinct from the training data, no deep learning method yet outperformed the classical docking tools.",
+      "models_tested": [
         {
           "label": "DiffDock",
           "slug": "diffdock",
@@ -33,37 +25,34 @@
       ]
     },
     {
-      "benchmark": "CASP16 Blind Protein Complex Assessment",
+      "study": "CASP16 assessment of protein complex prediction",
+      "field": "structure",
       "journal": "Proteins",
       "year": 2026,
       "pmid": "41170922",
       "doi": "10.1002/prot.70068",
       "citations": 26,
       "europe_pmc_url": "https://europepmc.org/article/MED/41170922",
-      "finding": "Independent blind CASP16 evaluation confirmed gains on multimeric assemblies while exposing persistent failures on flexible antibody-antigen CDR-H3 loops and induced-fit allosteric interfaces.",
-      "target_models": [
+      "finding": "The CASP16 assessment of oligomer targets found moderate overall improvement over CASP15, but complex prediction remains unsolved: even leading groups predicted only slightly more than half of the targets to high accuracy. Model ranking and stoichiometry prediction remain challenges.",
+      "models_tested": [
         {
           "label": "AlphaFold 3",
           "slug": "alphafold-3",
           "url": "https://newscience.ac/methods/alphafold-3"
-        },
-        {
-          "label": "Boltz-1",
-          "slug": "boltz-1",
-          "url": "https://newscience.ac/methods/boltz-1"
         }
       ]
     },
     {
-      "benchmark": "CASP16 Blind Nucleic Acid Structure Assessment",
+      "study": "CASP16 assessment of nucleic acid structure prediction",
+      "field": "structure",
       "journal": "Proteins",
       "year": 2026,
       "pmid": "41165252",
       "doi": "10.1002/prot.70072",
       "citations": 54,
       "europe_pmc_url": "https://europepmc.org/article/MED/41165252",
-      "finding": "Showed that AI RNA/DNA structure prediction still lags far behind protein folding accuracy on orphan non-coding RNAs and non-canonical tertiary folds without homologous templates.",
-      "target_models": [
+      "finding": "In CASP16, 65 groups submitted blind predictions for 42 nucleic acid targets. Performance was generally poor compared with proteins: no prediction of a previously unseen natural RNA structure reached a TM-score above 0.8, and accuracy generally appeared to depend on available 3D templates.",
+      "models_tested": [
         {
           "label": "AlphaFold 3",
           "slug": "alphafold-3",
@@ -72,15 +61,16 @@
       ]
     },
     {
-      "benchmark": "FoldBench All-Atom Co-Folding Comparative Benchmark",
+      "study": "FoldBench: benchmark of all-atom structure prediction",
+      "field": "structure",
       "journal": "Nat Commun",
       "year": 2025,
       "pmid": "41345395",
       "doi": "10.1038/s41467-025-67127-3",
       "citations": 37,
       "europe_pmc_url": "https://europepmc.org/article/MED/41345395",
-      "finding": "Unified independent benchmark of all-atom co-folding models across 1,522 recent PDB complexes (proteins, ligands, antibodies, RNA/DNA), quantifying sharp performance drops on low-homology antibody-antigen and RNA interfaces.",
-      "target_models": [
+      "finding": "FoldBench tested all-atom structure prediction models on 1,522 biological assemblies in nine tasks. Ligand docking and protein-protein accuracy fell as similarity to training data decreased, antibody-antigen failure rates exceeded 50%, and AlphaFold 3 was most accurate on most tasks.",
+      "models_tested": [
         {
           "label": "AlphaFold 3",
           "slug": "alphafold-3",
@@ -104,15 +94,16 @@
       ]
     },
     {
-      "benchmark": "Boltz-2 Independent Structure & Binding Affinity Evaluation",
+      "study": "Evaluation of Boltz-2 structure and binding affinity prediction",
+      "field": "structure",
       "journal": "J Chem Theory Comput",
       "year": 2026,
       "pmid": "42579383",
       "doi": "10.1021/acs.jctc.6c01334",
       "citations": 9,
       "europe_pmc_url": "https://europepmc.org/article/MED/42579383",
-      "finding": "Independent pharmaceutical benchmark testing Boltz-2 binding affinity predictions found strong ranking on congeneric series in-distribution but material error inflation on out-of-distribution chemotypes versus physics FEP+.",
-      "target_models": [
+      "finding": "Boltz-2 was evaluated on 16,780 compounds for 3CLPro and 21,702 for TNKS2. Its affinities correlated only weakly to moderately with physics-based ESMACS binding free energies overall, with no significant correlation among the top 100 compounds.",
+      "models_tested": [
         {
           "label": "Boltz-2",
           "slug": "boltz-2",
@@ -121,15 +112,16 @@
       ]
     },
     {
-      "benchmark": "Boltz-2 Virtual Screening Hit Classification Audit",
+      "study": "Boltz-2 binding classification of virtual screening hits",
+      "field": "structure",
       "journal": "J Chem Inf Model",
       "year": 2026,
       "pmid": "41592323",
       "doi": "10.1021/acs.jcim.5c02630",
       "citations": 9,
       "europe_pmc_url": "https://europepmc.org/article/MED/41592323",
-      "finding": "Evaluated Boltz-2 classification of active vs. decoy docking hits across prospective screening benchmarks, quantifying false-positive enrichment trade-offs against conventional scoring functions.",
-      "target_models": [
+      "finding": "On a set of ultralarge virtual screening hits, Boltz-2 separated true from false positives far better than the scoring functions tested so far on raw docking poses. However, classification was insensitive to key binding site mutations and, in some cases, to swapping the target.",
+      "models_tested": [
         {
           "label": "Boltz-2",
           "slug": "boltz-2",
@@ -138,15 +130,16 @@
       ]
     },
     {
-      "benchmark": "PROTAC & Molecular Glue Ternary Complex Comparative Audit",
+      "study": "AlphaFold 3 and Boltz-2 on PROTAC and molecular glue complexes",
+      "field": "structure",
       "journal": "Arch Pharm (Weinheim)",
       "year": 2026,
       "pmid": "41831109",
       "doi": "10.1002/ardp.70225",
       "citations": 7,
       "europe_pmc_url": "https://europepmc.org/article/MED/41831109",
-      "finding": "Compared all-atom co-folding engines on E3-ligase ternary complexes, finding high sensitivity to linker conformational entropy and neosubstrate cooperativity not captured by static binary training data.",
-      "target_models": [
+      "finding": "AlphaFold 3 and Boltz-2 were tested on 40 experimental ternary complexes (25 PROTAC, 15 molecular glue). Boltz-2 was more accurate by complex RMSD and DockQ. Failures mainly came from misoriented or twisted global arrangements, and generalisation limits appeared, especially on recent structures.",
+      "models_tested": [
         {
           "label": "AlphaFold 3",
           "slug": "alphafold-3",
@@ -160,15 +153,16 @@
       ]
     },
     {
-      "benchmark": "AlphaFold 3 Protein-Protein Binding Free Energy Audit",
+      "study": "AlphaFold 3 complexes for predicting mutation effects on binding",
+      "field": "structure",
       "journal": "J Chem Inf Model",
       "year": 2024,
       "pmid": "39116039",
       "doi": "10.1021/acs.jcim.4c00976",
       "citations": 80,
       "europe_pmc_url": "https://europepmc.org/article/MED/39116039",
-      "finding": "Evaluated AlphaFold 3 complexes for predicting mutational delta-delta-G binding changes, documenting limited correlation on point-mutation affinity cliffs without downstream physics refinement.",
-      "target_models": [
+      "finding": "Using 317 protein complexes and 8,338 mutations, AlphaFold 3 structures with the MT-TopLap model gave a Pearson correlation of 0.86 for binding free energy changes, against 0.88 with PDB structures, and 8.6% higher RMSE. AlphaFold 3 structures were unreliable in intrinsically flexible regions.",
+      "models_tested": [
         {
           "label": "AlphaFold 3",
           "slug": "alphafold-3",
@@ -177,15 +171,16 @@
       ]
     },
     {
-      "benchmark": "OpenCRISPR-1 Independent Human & Prime Editing Validation",
+      "study": "OpenCRISPR-1 genome and prime editing compared with Cas9",
+      "field": "design",
       "journal": "Genome Med",
       "year": 2026,
       "pmid": "42192532",
       "doi": "10.1186/s13073-026-01682-2",
       "citations": 4,
       "europe_pmc_url": "https://europepmc.org/article/MED/42192532",
-      "finding": "Independent 2026 peer-reviewed validation confirmed high-fidelity human genome editing and prime-editing compatibility of AI-generated OpenCRISPR-1 while benchmarking PAM and off-target profiles against SpCas9.",
-      "target_models": [
+      "finding": "In human cells, the AI-designed nuclease OpenCRISPR-1 kept Cas9-level editing efficiency across multiple loci, with up to 553-fold fewer off-target mutations than Cas9. Prime editors built from it showed comparable editing efficiencies.",
+      "models_tested": [
         {
           "label": "OpenCRISPR-1",
           "slug": "opencrispr-1",
@@ -194,15 +189,16 @@
       ]
     },
     {
-      "benchmark": "Perturbation Prediction vs. Simple Linear Baselines (scFM Reality Check)",
+      "study": "Deep learning versus simple baselines for perturbation prediction",
+      "field": "single_cell",
       "journal": "Nat Methods",
       "year": 2025,
       "pmid": "40759747",
       "doi": "10.1038/s41592-025-02772-6",
       "citations": 243,
       "europe_pmc_url": "https://europepmc.org/article/MED/40759747",
-      "finding": "Ahlmann-Eltze et al. showed that deep-learning single-cell foundation models and GNN perturbation predictors did not consistently outperform simple additive linear baselines on unseen genetic perturbations.",
-      "target_models": [
+      "finding": "Five foundation models and two other deep learning models were compared with deliberately simple baselines for predicting transcriptome changes after single or double perturbations. None outperformed the baselines.",
+      "models_tested": [
         {
           "label": "scGPT",
           "slug": "scgpt",
@@ -216,15 +212,16 @@
       ]
     },
     {
-      "benchmark": "Zero-Shot Evaluation of Single-Cell Foundation Models",
+      "study": "Zero-shot evaluation of single-cell foundation models",
+      "field": "single_cell",
       "journal": "Genome Biol",
       "year": 2025,
       "pmid": "40251685",
       "doi": "10.1186/s13059-025-03574-x",
       "citations": 156,
       "europe_pmc_url": "https://europepmc.org/article/MED/40251685",
-      "finding": "Kedzierska et al. demonstrated that zero-shot single-cell foundation model embeddings frequently underperform classical PCA/Harmony workflows on batch integration and cell-type clustering without task-specific fine-tuning.",
-      "target_models": [
+      "finding": "Geneformer and scGPT were evaluated without any further training (zero-shot). The results suggest that in some cases these models may face reliability challenges and could be outperformed by simpler methods.",
+      "models_tested": [
         {
           "label": "Geneformer",
           "slug": "geneformer",
@@ -238,37 +235,28 @@
       ]
     },
     {
-      "benchmark": "Pretraining Dataset Size & Diversity Audit for Single-Cell FMs",
+      "study": "Pretraining data size and diversity in single-cell foundation models",
+      "field": "single_cell",
       "journal": "Nat Methods",
       "year": 2026,
       "pmid": "42265208",
       "doi": "10.1038/s41592-026-03120-y",
       "citations": 20,
       "europe_pmc_url": "https://europepmc.org/article/MED/42265208",
-      "finding": "Systematic 2026 ablation showing that raw cell-count scaling yields diminishing returns in single-cell foundation models unless biological tissue diversity and perturbation coverage expand proportionally.",
-      "target_models": [
-        {
-          "label": "scGPT",
-          "slug": "scgpt",
-          "url": "https://newscience.ac/methods/scgpt"
-        },
-        {
-          "label": "Cell2Sentence",
-          "slug": "cell2sentence",
-          "url": "https://newscience.ac/methods/cell2sentence"
-        }
-      ]
+      "finding": "Using 22.2 million cells, 400 single-cell foundation models were pretrained and evaluated in 6,400 experiments. Current methods tended to plateau with pretraining sets that are only a fraction of current training corpora, and showed no clear data scaling laws.",
+      "models_tested": []
     },
     {
-      "benchmark": "BindCraft Independent Wet-Lab Therapeutic Peptide Benchmark",
+      "study": "BindCraft for generative design of peptide binders",
+      "field": "design",
       "journal": "ACS Chem Biol",
       "year": 2025,
       "pmid": "41251237",
       "doi": "10.1021/acschembio.5c00774",
       "citations": 19,
       "europe_pmc_url": "https://europepmc.org/article/MED/41251237",
-      "finding": "Independent experimental synthesis test of BindCraft on short peptides achieved 7/15 nanomolar binders on MDM2 and 6/9 submicromolar binders on WDR5 (optimized to 39 nM KD), but 0 tested candidates bound flat PD-1/PD-L1 interfaces.",
-      "target_models": [
+      "finding": "In lab tests of BindCraft designs for MDM2, 7 of 15 synthesised peptides bound with nanomolar affinity. For WDR5, 6 of 9 bound with submicromolar affinity, and chemical modification improved one to 39 nM. No tested PD-1 or PD-L1 peptide showed detectable binding.",
+      "models_tested": [
         {
           "label": "BindCraft",
           "slug": "bindcraft",
@@ -277,15 +265,16 @@
       ]
     },
     {
-      "benchmark": "AlphaMissense Protein-Group & Structural Context Calibration Audit",
+      "study": "AlphaMissense performance by protein group and structural context",
+      "field": "variant_clinical",
       "journal": "Sci Data",
       "year": 2024,
       "pmid": "38744964",
       "doi": "10.1038/s41597-024-03327-8",
       "citations": 158,
       "europe_pmc_url": "https://europepmc.org/article/MED/38744964",
-      "finding": "Comprehensive validation across soluble, transmembrane, and mitochondrial proteins found strong overall MCC (0.60 to 0.74) but materially degraded accuracy across intrinsically disordered regions (IDRs) and low-confidence structural segments.",
-      "target_models": [
+      "finding": "Using ClinVar data, AlphaMissense was assessed across protein groups and regions. MCC scores were mostly between 0.6 and 0.74. Performance was low on disordered datasets and on CFTR ClinVar data, but better against the CFTR2 database.",
+      "models_tested": [
         {
           "label": "AlphaMissense",
           "slug": "alphamissense",
@@ -294,15 +283,16 @@
       ]
     },
     {
-      "benchmark": "AlphaMissense Common-Disease Rare Variant Association Audit (vs. 43 Tools)",
+      "study": "AlphaMissense and rare variant association with common disease",
+      "field": "variant_clinical",
       "journal": "Eur J Hum Genet",
       "year": 2024,
       "pmid": "39097650",
       "doi": "10.1038/s41431-024-01675-y",
       "citations": 21,
       "europe_pmc_url": "https://europepmc.org/article/MED/39097650",
-      "finding": "Head-to-head comparison against 43 annotation tools across 18 hyperlipidemia, hypertension, and T2D genes found AlphaMissense had the highest mean signal yet ranked #1 on only 4/18 genes, with zero signal on genes where alternative predictors succeeded.",
-      "target_models": [
+      "finding": "AlphaMissense was compared with 43 other annotation methods on 18 genes linked to hyperlipidaemia, hypertension or type 2 diabetes. It gave the strongest association on average, but was the strongest on only 4 genes, and for some genes showed no evidence where another method performed well.",
+      "models_tested": [
         {
           "label": "AlphaMissense",
           "slug": "alphamissense",
@@ -311,15 +301,16 @@
       ]
     },
     {
-      "benchmark": "Voltage-Gated Ion Channel Cryo-EM Conformation Audit (AF2, RoseTTAFold, ESMFold)",
+      "study": "Structural modelling of ion channels with AlphaFold2 and others",
+      "field": "structure",
       "journal": "Channels (Austin)",
       "year": 2024,
       "pmid": "38445990",
       "doi": "10.1080/19336950.2024.2325032",
       "citations": 26,
       "europe_pmc_url": "https://europepmc.org/article/MED/38445990",
-      "finding": "Direct comparison against experimental cryo-EM structures of human NaV1.8, CaV1.1, and KV1.3 documented transmembrane pore-gating and voltage-sensor conformational discrepancies critical for ion-channel pharmacology.",
-      "target_models": [
+      "finding": "AlphaFold2, RoseTTAFold2 and ESMFold models of three human voltage-gated channels (NaV1.8, CaV1.1 and KV1.3) were compared with cryo-EM structures to assess similarities and differences, and the strengths and limitations of these methods.",
+      "models_tested": [
         {
           "label": "AlphaFold 2",
           "slug": "alphafold-2",
@@ -338,32 +329,16 @@
       ]
     },
     {
-      "benchmark": "ArteraAI Digital Pathology Independent Phase 3 External Validation (NRG/RTOG 9902)",
-      "journal": "Eur Urol Oncol",
-      "year": 2024,
-      "pmid": "38302323",
-      "doi": "10.1016/j.euo.2024.01.004",
-      "citations": 32,
-      "europe_pmc_url": "https://europepmc.org/article/MED/38302323",
-      "finding": "Locked multimodal digital pathology models externally validated on 318 high-risk prostate cancer patients from Phase 3 NRG/RTOG 9902 (5.6% slide QC rejection rate) independently stratified distant metastasis risk (sHR 2.33, 95% CI 1.60 to 3.38) beyond NCCN clinical variables.",
-      "target_models": [
-        {
-          "label": "ArteraAI Prostate",
-          "slug": "artera-ai-prostate",
-          "url": "https://newscience.ac/methods/artera-ai-prostate"
-        }
-      ]
-    },
-    {
-      "benchmark": "Co-Folding Physics & Memorization Adversarial Audit (AlphaFold 3, RoseTTAFold All-Atom)",
+      "study": "Testing whether co-folding models learn protein-ligand physics",
+      "field": "structure",
       "journal": "Nat Commun",
       "year": 2025,
       "pmid": "41053181",
       "doi": "10.1038/s41467-025-63947-5",
       "citations": 111,
       "europe_pmc_url": "https://europepmc.org/article/MED/41053181",
-      "finding": "Independent adversarial perturbations based on physical and chemical principles exposed notable structural discrepancies in AlphaFold 3 and RoseTTAFold All-Atom protein-ligand predictions, demonstrating training-corpus overfitting rather than learned physical energetics.",
-      "target_models": [
+      "finding": "Co-folding models were tested with adversarial examples based on physical, chemical and biological principles. Their protein-ligand predictions showed notable discrepancies from expected physical behaviour, indicating potential overfitting to features of the training data and limited generalisation.",
+      "models_tested": [
         {
           "label": "AlphaFold 3",
           "slug": "alphafold-3",
@@ -377,15 +352,16 @@
       ]
     },
     {
-      "benchmark": "SAbDab2-Bench & Ab-FoldBench Antibody-Antigen Co-Folding Audit (200 Complexes)",
+      "study": "Open-source co-folding models on antibody-antigen complexes",
+      "field": "structure",
       "journal": "mAbs",
       "year": 2026,
       "pmid": "43018143",
       "doi": "10.1080/19420862.2026.2760737",
       "citations": 0,
       "europe_pmc_url": "https://europepmc.org/article/MED/43018143",
-      "finding": "Standardized Cambridge benchmark across 200 antibody-antigen complexes (121 Fvs, 79 VHHs) found open-source OpenDDE and Protenix-v2 both surpassed AlphaFold 3 on median DockQ and docking pass rate; interface mutation decoys exposed OpenDDE over-confidence while Protenix-v2 best rejected perturbed interfaces.",
-      "target_models": [
+      "finding": "Five co-folding models were compared on 200 antibody-antigen complexes (121 Fvs, 79 VHHs). OpenDDE and Protenix-v2 scored above AlphaFold 3 on median DockQ and pass rate. OpenDDE kept comparatively high confidence for many decoys, while Protenix-v2 strongly rejected perturbed interfaces.",
+      "models_tested": [
         {
           "label": "AlphaFold 3",
           "slug": "alphafold-3",
@@ -404,15 +380,16 @@
       ]
     },
     {
-      "benchmark": "Independent Non-Redundant RNA Structure & Complex Benchmark (10 Deep-Learning Methods)",
+      "study": "Benchmark of 10 deep learning RNA structure prediction methods",
+      "field": "structure",
       "journal": "Nucleic Acids Res",
       "year": 2026,
       "pmid": "42635124",
       "doi": "10.1093/nar/gkag813",
       "citations": 7,
       "europe_pmc_url": "https://europepmc.org/article/MED/42635124",
-      "finding": "Independent Stockholm benchmark of 10 deep-learning RNA structure methods found AlphaFold 3 and Boltz-1 tied at the top (substantially ahead of HelixFold3 and RoseTTAFoldNA), yet accuracy depended strongly on training-set motif similarity while structurally divergent RNAs remained poorly modelled.",
-      "target_models": [
+      "finding": "Ten deep learning methods were benchmarked on RNAs and RNA complexes. AlphaFold 3 and Boltz-1 did best on single RNAs, with accuracy depending greatly on similarity to training data. On complexes, both substantially outperformed HelixFold3 and RoseTTAFoldNA.",
+      "models_tested": [
         {
           "label": "AlphaFold 3",
           "slug": "alphafold-3",
@@ -426,15 +403,16 @@
       ]
     },
     {
-      "benchmark": "Personal Genome Transcriptome Variation Audit (Enformer & Cis-Regulatory Deep Learning)",
+      "study": "Genomic deep learning models and personal transcriptome variation",
+      "field": "variant_clinical",
       "journal": "Nat Genet",
       "year": 2023,
       "pmid": "38036790",
       "doi": "10.1038/s41588-023-01574-w",
       "citations": 149,
       "europe_pmc_url": "https://europepmc.org/article/MED/38036790",
-      "finding": "Independent UC Berkeley evaluation across paired personal genomes and transcriptomes proved that although Enformer predicts reference-genome expression across genes, it poorly explains inter-individual cis-regulatory expression variance and frequently mispredicts eQTL effect direction.",
-      "target_models": [
+      "finding": "Four genomic deep learning models were evaluated on paired personal genome and transcriptome data. They showed limited performance in explaining expression differences between individuals, and often failed to predict the correct direction of effect of cis-regulatory variants.",
+      "models_tested": [
         {
           "label": "Enformer",
           "slug": "enformer",
@@ -443,15 +421,16 @@
       ]
     },
     {
-      "benchmark": "Companion Personal Gene Expression Directionality Benchmark (Enformer, Basenji2)",
+      "study": "Deep neural networks predicting personal gene expression from DNA",
+      "field": "variant_clinical",
       "journal": "Nat Genet",
       "year": 2023,
       "pmid": "38036778",
       "doi": "10.1038/s41588-023-01524-6",
       "citations": 164,
       "europe_pmc_url": "https://europepmc.org/article/MED/38036778",
-      "finding": "Independent University of Toronto / Mostafavi Lab benchmark across 839 ROSMAP individuals confirmed that sequence-to-expression deep neural networks achieve near-zero or negative correlation on personal eQTL effect direction, revealing promoter-distal enhancer sign blindness.",
-      "target_models": [
+      "finding": "Using paired genome sequencing and gene expression from 839 people in the ROSMAP study, current deep learning methods were limited in predicting the direction of variant effects. The authors trace this to insufficiently learned sequence motif grammar.",
+      "models_tested": [
         {
           "label": "Enformer",
           "slug": "enformer",
@@ -460,81 +439,52 @@
       ]
     },
     {
-      "benchmark": "Hospital External Validation of Widely Deployed Proprietary Clinical AI (Epic Sepsis Model, N=38,455)",
+      "study": "External validation of the Epic Sepsis Model (38,455 hospitalizations)",
+      "field": "variant_clinical",
       "journal": "JAMA Intern Med",
       "year": 2021,
       "pmid": "34152373",
       "doi": "10.1001/jamainternmed.2021.2626",
       "citations": 732,
       "europe_pmc_url": "https://europepmc.org/article/MED/34152373",
-      "finding": "Landmark University of Michigan external audit across 38,455 hospitalizations (27,697 patients) found the proprietary Epic Sepsis Model deployed at hundreds of US hospitals without FDA clearance dropped to AUROC 0.63 (95% CI 0.62 to 0.64), missed 67% (1,709/2,552) of sepsis patients, and alerted on 18% (6,971) of all admissions, proving why prospective external trials and FDA review matter.",
-      "target_models": [
-        {
-          "label": "Mayo AI-ECG",
-          "slug": "mayo-ai-ecg-cnn",
-          "url": "https://newscience.ac/methods/mayo-ai-ecg-cnn"
-        },
-        {
-          "label": "ArteraAI Prostate",
-          "slug": "artera-ai-prostate",
-          "url": "https://newscience.ac/methods/artera-ai-prostate"
-        }
-      ]
+      "finding": "In a retrospective study of 38,455 hospitalizations, the Epic Sepsis Model had an AUROC of 0.63. It did not identify 1,709 of 2,552 patients with sepsis (67%), while generating alerts for 18% of all hospitalized patients.",
+      "models_tested": []
     },
     {
-      "benchmark": "Physician + LLM Diagnostic Reasoning Randomized Clinical Trial (NCT06157944, 50 Physicians)",
+      "study": "Randomized trial of LLM access and physician diagnostic reasoning",
+      "field": "variant_clinical",
       "journal": "JAMA Netw Open",
       "year": 2024,
       "pmid": "39466245",
       "doi": "10.1001/jamanetworkopen.2024.40969",
       "citations": 527,
       "europe_pmc_url": "https://europepmc.org/article/MED/39466245",
-      "finding": "Single-blind randomized clinical trial (Goh et al., Stanford/Harvard/BIDMC) showed giving 50 US physicians access to GPT-4 did not significantly improve diagnostic reasoning over conventional clinical resources (median 76% vs 74%, +2 pp, p = 0.60), even though the standalone LLM scored +16 pp higher (p = 0.03), exposing real human-AI integration friction.",
-      "target_models": [
-        {
-          "label": "Med-PaLM 2",
-          "slug": "med-palm-2",
-          "url": "https://newscience.ac/methods/med-palm-2"
-        },
-        {
-          "label": "AMIE",
-          "slug": "amie-google-ddx",
-          "url": "https://newscience.ac/methods/amie-google-ddx"
-        }
-      ]
+      "finding": "In a single-blind randomized trial with 50 physicians, access to a large language model did not significantly improve diagnostic reasoning scores (median 76% vs 74%, P = .60). In an exploratory analysis, the model alone scored 16 points higher than physicians using conventional resources.",
+      "models_tested": []
     },
     {
-      "benchmark": "Physician + LLM Clinical Management Reasoning Randomized Controlled Trial (NCT06208423, 92 Physicians)",
+      "study": "Randomized trial of GPT-4 assistance in clinical management reasoning",
+      "field": "variant_clinical",
       "journal": "Nat Med",
       "year": 2025,
       "pmid": "39910272",
       "doi": "10.1038/s41591-024-03456-y",
       "citations": 168,
       "europe_pmc_url": "https://europepmc.org/article/MED/39910272",
-      "finding": "Companion randomized controlled trial across 92 practicing physicians on sequential real-patient clinical management vignettes found GPT-4 assistance improved management scores by +6.5% (95% CI 2.7% to 10.2%, p < 0.001) at the cost of +119.3 seconds per case (p = 0.02), with no significant gain over the LLM alone (-0.9%, p = 0.80).",
-      "target_models": [
-        {
-          "label": "Med-PaLM 2",
-          "slug": "med-palm-2",
-          "url": "https://newscience.ac/methods/med-palm-2"
-        },
-        {
-          "label": "AMIE",
-          "slug": "amie-google-ddx",
-          "url": "https://newscience.ac/methods/amie-google-ddx"
-        }
-      ]
+      "finding": "In a randomized controlled trial, 92 physicians answered five vignettes based on real patient cases. GPT-4 assistance raised scores by 6.5% and time per case by 119 seconds. Assisted physicians did not differ significantly from GPT-4 alone.",
+      "models_tested": []
     },
     {
-      "benchmark": "MASAI Population-Based Randomized Trial of AI-Supported Mammography Screening (NCT04838756, N=80,033)",
+      "study": "MASAI randomized trial of AI-supported mammography screening",
+      "field": "variant_clinical",
       "journal": "Lancet Oncol",
       "year": 2023,
       "pmid": "37541274",
       "doi": "10.1016/s1470-2045(23)00298-x",
       "citations": 447,
       "europe_pmc_url": "https://europepmc.org/article/MED/37541274",
-      "finding": "Prospective Swedish population-based RCT randomizing 80,033 women (1:1) proved AI-supported mammography triage (Transpara v1.7.0) achieved 6.1 vs 5.1 screen-detected cancers per 1,000 (p = 0.052) at an identical 1.5% false-positive rate while cutting radiologist screen-reading workload by 44.3% (46,345 vs 83,231 readings).",
-      "target_models": [
+      "finding": "In a randomized trial of 80,033 women, AI-supported screen reading detected 6.1 cancers per 1,000 versus 5.1 with double reading (P = 0.052), with a 1.5% false-positive rate in both groups and 44.3% less screen-reading workload. This was a clinical safety analysis.",
+      "models_tested": [
         {
           "label": "MASAI Mammography AI",
           "slug": "masai-mammography-ai",
@@ -543,32 +493,28 @@
       ]
     },
     {
-      "benchmark": "PRAIM Nationwide Real-World Implementation of Mammography AI in Germany (N=463,094 Women)",
+      "study": "PRAIM observational study of AI in German mammography screening",
+      "field": "variant_clinical",
       "journal": "Nat Med",
       "year": 2025,
       "pmid": "39775040",
       "doi": "10.1038/s41591-024-03408-6",
       "citations": 152,
       "europe_pmc_url": "https://europepmc.org/article/MED/39775040",
-      "finding": "Multicenter real-world implementation across 463,094 women (260,739 AI-supported) and 119 radiologists at 12 German screening sites demonstrated a +17.6% higher breast cancer detection rate (6.7 vs 5.7 per 1,000, 95% CI +5.7% to +30.8%) and higher biopsy PPV (64.5% vs 59.2%) without increasing false-positive recall.",
-      "target_models": [
-        {
-          "label": "MASAI Mammography AI",
-          "slug": "masai-mammography-ai",
-          "url": "https://newscience.ac/methods/masai-mammography-ai"
-        }
-      ]
+      "finding": "In an observational study of 463,094 women at 12 German sites, where radiologists chose whether to use AI, AI-supported double reading had a 17.6% higher cancer detection rate (6.7 vs 5.7 per 1,000) and a noninferior recall rate.",
+      "models_tested": []
     },
     {
-      "benchmark": "Runs N' Poses Protein-Ligand Co-Folding Generalization Benchmark (2,600 Post-Cutoff Complexes)",
+      "study": "Runs N' Poses: generalisation of protein-ligand cofolding",
+      "field": "structure",
       "journal": "Nat Struct Mol Biol",
       "year": 2026,
       "pmid": "42103936",
       "doi": "10.1038/s41594-026-01797-5",
       "citations": 44,
       "europe_pmc_url": "https://europepmc.org/article/MED/42103936",
-      "finding": "Peer-reviewed evaluation of four leading all-atom co-folding engines across 2,600 high-resolution protein-ligand structures released after training cutoffs demonstrated that current co-folding models largely memorize training-set ligand poses rather than generalizing physics to de novo drug design.",
-      "target_models": [
+      "finding": "Four all-atom cofolding methods were evaluated on 2,600 high-resolution protein-ligand systems released after their training cutoff. Current approaches largely memorised ligand poses from training data, which hinders their use for de novo drug design.",
+      "models_tested": [
         {
           "label": "AlphaFold 3",
           "slug": "alphafold-3",
@@ -592,498 +538,154 @@
       ]
     },
     {
-      "benchmark": "Demographic Bias Audit of Computational Pathology Whole-Slide Models (TCGA & EBRAINS)",
+      "study": "Demographic bias in computational pathology models",
+      "field": "variant_clinical",
       "journal": "Nat Med",
       "year": 2024,
       "pmid": "38641744",
       "doi": "10.1038/s41591-024-02885-z",
       "citations": 112,
       "europe_pmc_url": "https://europepmc.org/article/MED/38641744",
-      "finding": "Multi-cohort evaluation across TCGA, EBRAINS, and hospital slides exposed marked AUROC performance disparities between white and Black patients in standard computational pathology classifiers: 3.0% gap in breast cancer subtyping, 10.9% in lung cancer subtyping, and 16.0% in glioma IDH1 mutation prediction.",
-      "target_models": [
+      "finding": "Using TCGA, EBRAINS and internal data, whole-slide models showed performance gaps between white and Black patients: 3.0% in breast cancer subtyping, 10.9% in lung cancer subtyping and 16.0% in glioma IDH1 mutation prediction. Self-supervised foundation models reduced but did not eliminate disparities.",
+      "models_tested": [
         {
           "label": "UNI",
           "slug": "uni-pathology",
           "url": "https://newscience.ac/methods/uni-pathology"
-        },
-        {
-          "label": "Virchow",
-          "slug": "virchow",
-          "url": "https://newscience.ac/methods/virchow"
-        },
-        {
-          "label": "Paige Prostate",
-          "slug": "paige-prostate-mil",
-          "url": "https://newscience.ac/methods/paige-prostate-mil"
         }
       ]
     },
     {
-      "benchmark": "Hospital Site-Specific Digital Histology Shortcut Audit Across 3,000+ TCGA Patients",
+      "study": "Site-specific signatures in digital histology deep learning",
+      "field": "variant_clinical",
       "journal": "Nat Commun",
       "year": 2021,
       "pmid": "34285218",
       "doi": "10.1038/s41467-021-24698-1",
       "citations": 231,
       "europe_pmc_url": "https://europepmc.org/article/MED/34285218",
-      "finding": "Demonstrated across more than 3,000 TCGA patients and six cancer subtypes that deep-learning histopathology models detect tissue-submitting hospital signatures even after color normalization and augmentation, inflating retrospective survival and genomic-mutation prediction accuracy via site confounding.",
-      "target_models": [
-        {
-          "label": "Prov-GigaPath",
-          "slug": "prov-gigapath",
-          "url": "https://newscience.ac/methods/prov-gigapath"
-        },
-        {
-          "label": "UNI",
-          "slug": "uni-pathology",
-          "url": "https://newscience.ac/methods/uni-pathology"
-        },
-        {
-          "label": "ArteraAI Prostate",
-          "slug": "artera-ai-prostate",
-          "url": "https://newscience.ac/methods/artera-ai-prostate"
-        }
-      ]
+      "finding": "In TCGA data from over 3,000 patients with six cancer subtypes, deep learning could identify the submitting site despite colour normalisation and augmentation. These site signatures biased accuracy for predicting survival, mutations and tumour stage.",
+      "models_tested": []
     },
     {
-      "benchmark": "Medical LLM Data-Poisoning Vulnerability & Benchmark Blindness Audit (The Pile Simulation)",
+      "study": "Data-poisoning attacks on medical large language models",
+      "field": "variant_clinical",
       "journal": "Nat Med",
       "year": 2025,
       "pmid": "39779928",
       "doi": "10.1038/s41591-024-03445-1",
       "citations": 121,
       "europe_pmc_url": "https://europepmc.org/article/MED/39779928",
-      "finding": "Simulated web-corpus data poisoning showed replacing just 0.001% of pretraining tokens with medical misinformation makes medical LLMs propagate harmful clinical errors while scoring identically to clean models on standard open-source medical benchmarks; biomedical knowledge-graph screening caught 91.9% of harmful outputs.",
-      "target_models": [
-        {
-          "label": "Med-PaLM 2",
-          "slug": "med-palm-2",
-          "url": "https://newscience.ac/methods/med-palm-2"
-        },
-        {
-          "label": "AMIE",
-          "slug": "amie-google-ddx",
-          "url": "https://newscience.ac/methods/amie-google-ddx"
-        }
-      ]
+      "finding": "In a simulated attack on The Pile dataset, replacing 0.001% of training tokens with medical misinformation produced models more likely to propagate medical errors, yet they matched clean models on common benchmarks. Knowledge-graph screening captured 91.9% of harmful content.",
+      "models_tested": []
     },
     {
-      "benchmark": "Flamingo-CXR Board-Certified Radiologist Clinical Utility & Error Audit (ICU vs. Outpatient)",
-      "journal": "Nat Med",
-      "year": 2025,
-      "pmid": "39511432",
-      "doi": "10.1038/s41591-024-03302-1",
-      "citations": 126,
-      "europe_pmc_url": "https://europepmc.org/article/MED/39511432",
-      "finding": "Board-certified radiologist evaluation of vision-language chest X-ray report generation exposed sharp setting-dependent reliability: 94.0% of reports on normal scans and 77.7% of in/outpatient scans were preferable or equivalent to clinicians, but clinical preference dropped to 56.1% in complex intensive care radiographs alongside clinically significant errors.",
-      "target_models": [
-        {
-          "label": "Flamingo-CXR",
-          "slug": "flamingo-cxr",
-          "url": "https://newscience.ac/methods/flamingo-cxr"
-        }
-      ]
-    },
-    {
-      "benchmark": "FDA-Cleared Medical AI Device Clinical Evaluation Audit (130 Regulatory Clearances)",
-      "journal": "Nat Med",
-      "year": 2021,
-      "pmid": "33820998",
-      "doi": "10.1038/s41591-021-01312-x",
-      "citations": 331,
-      "europe_pmc_url": "https://europepmc.org/article/MED/33820998",
-      "finding": "Independent audit of 130 FDA-approved/cleared medical AI devices found that 126 (97%) relied solely on retrospective studies rather than prospective trials, 93 lacked multi-site evaluation, and independent multi-hospital re-testing exposed sharp performance drops across sites and demographic subgroups.",
-      "target_models": [
-        {
-          "label": "Viz LVO",
-          "slug": "viz-ai-lvo-cnn",
-          "url": "https://newscience.ac/methods/viz-ai-lvo-cnn"
-        },
-        {
-          "label": "MASAI Mammography AI",
-          "slug": "masai-mammography-ai",
-          "url": "https://newscience.ac/methods/masai-mammography-ai"
-        },
-        {
-          "label": "Caption Guidance AI",
-          "slug": "caption-guidance-echo-ai",
-          "url": "https://newscience.ac/methods/caption-guidance-echo-ai"
-        }
-      ]
-    },
-    {
-      "benchmark": "Autonomous Clinical Decision-Making Stress Test of Medical LLMs (2,400 Hospital Cases)",
+      "study": "Large language models in simulated clinical decision-making",
+      "field": "variant_clinical",
       "journal": "Nat Med",
       "year": 2024,
       "pmid": "38965432",
       "doi": "10.1038/s41591-024-03097-1",
       "citations": 629,
       "europe_pmc_url": "https://europepmc.org/article/MED/38965432",
-      "finding": "When evaluated on 2,400 real abdominal-pathology patient trajectories requiring autonomous diagnostic workup rather than pre-packaged multiple-choice vignettes, frontier LLMs underperformed clinicians by 16 to 25 percentage points, struggled to order correct sequential labs, and were highly sensitive to prompt ordering.",
-      "target_models": [
-        {
-          "label": "Med-PaLM 2",
-          "slug": "med-palm-2",
-          "url": "https://newscience.ac/methods/med-palm-2"
-        },
-        {
-          "label": "AMIE",
-          "slug": "amie-google-ddx",
-          "url": "https://newscience.ac/methods/amie-google-ddx"
-        }
-      ]
+      "finding": "Using 2,400 real patient cases covering four abdominal conditions, current leading language models diagnosed significantly worse than physicians, did not follow diagnostic or treatment guidelines, could not interpret laboratory results, and were sensitive to the quantity and order of information.",
+      "models_tested": []
     },
     {
-      "benchmark": "Independent Clinical Decision-Making Audit of DeepSeek & Reasoning LLMs",
+      "study": "DeepSeek models on clinical decision support tasks",
+      "field": "variant_clinical",
       "journal": "Nat Med",
       "year": 2025,
       "pmid": "40267970",
       "doi": "10.1038/s41591-025-03727-2",
       "citations": 193,
       "europe_pmc_url": "https://europepmc.org/article/MED/40267970",
-      "finding": "Independent peer-reviewed clinical decision benchmark comparing open-weight reasoning LLMs (DeepSeek-R1/V3) against proprietary clinical models confirmed competitive reasoning on structured medical exams alongside persistent failure modes on longitudinal clinical judgment, guideline adherence, and safety-critical edge cases.",
-      "target_models": [
-        {
-          "label": "Med-PaLM 2",
-          "slug": "med-palm-2",
-          "url": "https://newscience.ac/methods/med-palm-2"
-        },
-        {
-          "label": "AMIE",
-          "slug": "amie-google-ddx",
-          "url": "https://newscience.ac/methods/amie-google-ddx"
-        }
-      ]
+      "finding": "DeepSeek-V3 and DeepSeek-R1 were benchmarked against proprietary models, including GPT-4o and Gemini-2.0 Flash Thinking Experimental, on 125 patient cases covering frequent and rare diseases. DeepSeek models performed equally well and in some cases better.",
+      "models_tested": []
     },
     {
-      "benchmark": "Population Healthcare Risk-Algorithm Label-Bias Audit (49,618 Patients)",
+      "study": "Racial bias in a population health management algorithm",
+      "field": "variant_clinical",
       "journal": "Science",
       "year": 2019,
       "pmid": "31649194",
       "doi": "10.1126/science.aax2342",
       "citations": 3351,
       "europe_pmc_url": "https://europepmc.org/article/MED/31649194",
-      "finding": "Landmark Science audit of a widely deployed commercial healthcare risk algorithm serving millions of U.S. patients proved that training on healthcare expenditure as a proxy for clinical need systematically underestimated illness severity in Black patients, cutting their enrollment into high-risk care management by more than half until label reformulation.",
-      "target_models": [
-        {
-          "label": "Med-PaLM 2",
-          "slug": "med-palm-2",
-          "url": "https://newscience.ac/methods/med-palm-2"
-        },
-        {
-          "label": "BiomedGPT",
-          "slug": "biomedgpt",
-          "url": "https://newscience.ac/methods/biomedgpt"
-        }
-      ]
+      "finding": "A widely used commercial algorithm predicted health care costs rather than illness, so at the same risk score Black patients were considerably sicker than White patients. Remedying the disparity would raise the share of Black patients receiving additional help from 17.7% to 46.5%.",
+      "models_tested": []
     },
     {
-      "benchmark": "Chest Radiograph Deep-Learning Underdiagnosis Bias Audit (>700,000 Scans)",
+      "study": "Underdiagnosis bias in chest X-ray AI",
+      "field": "variant_clinical",
       "journal": "Nat Med",
       "year": 2021,
       "pmid": "34893776",
       "doi": "10.1038/s41591-021-01595-0",
       "citations": 575,
       "europe_pmc_url": "https://europepmc.org/article/MED/34893776",
-      "finding": "Multi-dataset audit of deep-learning chest X-ray classifiers across MIMIC-CXR, CheXpert, and ChestX-ray14 demonstrated consistently higher false-negative underdiagnosis rates in female, Black, Hispanic, and Medicaid patients, with intersectional subgroups experiencing the largest clinical miss rates.",
-      "target_models": [
-        {
-          "label": "Flamingo-CXR",
-          "slug": "flamingo-cxr",
-          "url": "https://newscience.ac/methods/flamingo-cxr"
-        },
-        {
-          "label": "BiomedCLIP",
-          "slug": "biomedclip",
-          "url": "https://newscience.ac/methods/biomedclip"
-        }
-      ]
+      "finding": "Chest X-ray classifiers were examined on three large datasets and one multi-source dataset. They consistently and selectively underdiagnosed under-served groups such as female and Black patients, with higher rates in intersectional subgroups, for example Hispanic female patients.",
+      "models_tested": []
     },
     {
-      "benchmark": "CASP15 Blind Community Protein-Ligand Complex Assessment",
+      "study": "CASP15 assessment of protein-ligand complex prediction",
+      "field": "structure",
       "journal": "Proteins",
       "year": 2023,
       "pmid": "37795762",
       "doi": "10.1002/prot.26601",
       "citations": 47,
       "europe_pmc_url": "https://europepmc.org/article/MED/37795762",
-      "finding": "First blind CASP protein-ligand docking challenge across 23 experimental co-crystal complexes showed that classical template-guided physics docking outperformed standalone blind deep-learning predictors on unmodelled holo binding pockets and highlighted pervasive steric and stereochemical failure modes.",
-      "target_models": [
-        {
-          "label": "DiffDock",
-          "slug": "diffdock",
-          "url": "https://newscience.ac/methods/diffdock"
-        },
-        {
-          "label": "AlphaFold 3",
-          "slug": "alphafold-3",
-          "url": "https://newscience.ac/methods/alphafold-3"
-        }
-      ]
+      "finding": "In CASP15's new ligand category, more than 1,800 submissions were evaluated on 23 protein-ligand complexes. The best models faithfully reproduced the geometry of more than half of the targets. Larger, flexible ligands proved more challenging.",
+      "models_tested": []
     },
     {
-      "benchmark": "Hidden Stratification & Chest-Tube Shortcut Audit in Medical Imaging AI",
+      "study": "Hidden stratification in medical imaging machine learning",
+      "field": "variant_clinical",
       "journal": "Proc ACM Conf Health Inference Learn",
       "year": 2020,
       "pmid": "33196064",
       "doi": "10.1145/3368555.3384468",
       "citations": 220,
       "europe_pmc_url": "https://europepmc.org/article/MED/33196064",
-      "finding": "Demonstrated that high aggregate AUROC on chest X-ray pneumothorax benchmarks masked catastrophic subgroup failure: deep-learning models relied heavily on visible chest drains as a shortcut, dropping sharply on untreated acute pneumothorax patients who urgently need diagnosis.",
-      "target_models": [
-        {
-          "label": "Flamingo-CXR",
-          "slug": "flamingo-cxr",
-          "url": "https://newscience.ac/methods/flamingo-cxr"
-        },
-        {
-          "label": "BiomedCLIP",
-          "slug": "biomedclip",
-          "url": "https://newscience.ac/methods/biomedclip"
-        }
-      ]
+      "finding": "Using CIFAR-100 experiments and multiple medical imaging datasets, the authors found that hidden stratification, poor performance on unidentified subsets, can occur and can produce relative performance differences of over 20% on clinically important subsets.",
+      "models_tested": []
     },
     {
-      "benchmark": "BMJ Living Systematic Appraisal of 232+ COVID-19 Clinical AI & Prognostic Models",
+      "study": "Systematic review of 232 COVID-19 prediction models",
+      "field": "variant_clinical",
       "journal": "BMJ",
       "year": 2020,
       "pmid": "32265220",
       "doi": "10.1136/bmj.m1328",
       "citations": 2196,
       "europe_pmc_url": "https://europepmc.org/article/MED/32265220",
-      "finding": "Landmark BMJ critical appraisal of hundreds of published diagnostic and prognostic medical AI models concluded nearly every model carried high risk of bias due to non-representative control selection, data leakage, and lack of external prospective calibration, rendering them unsafe for clinical deployment.",
-      "target_models": [
-        {
-          "label": "Med-PaLM 2",
-          "slug": "med-palm-2",
-          "url": "https://newscience.ac/methods/med-palm-2"
-        },
-        {
-          "label": "BiomedGPT",
-          "slug": "biomedgpt",
-          "url": "https://newscience.ac/methods/biomedgpt"
-        }
-      ]
+      "finding": "A review of 232 COVID-19 diagnostic and prognostic models from 169 studies rated all at high or unclear risk of bias, so reported performance is probably optimistic. It identified two promising models that should be validated further.",
+      "models_tested": []
     },
     {
-      "benchmark": "Post-Hoc Explainable AI (XAI) Clinical Reliability Critique (Saliency & Attribution Audit)",
-      "journal": "Lancet Digit Health",
-      "year": 2021,
-      "pmid": "34711379",
-      "doi": "10.1016/s2589-7500(21)00208-9",
-      "citations": 689,
-      "europe_pmc_url": "https://europepmc.org/article/MED/34711379",
-      "finding": "Demonstrated that post-hoc saliency maps and feature-attribution overlays in clinical AI routinely mislead physicians with visually plausible yet unfaithful heatmaps, arguing that rigorous prospective clinical validation rather than explainability heuristics must govern bedside deployment.",
-      "target_models": [
-        {
-          "label": "Flamingo-CXR",
-          "slug": "flamingo-cxr",
-          "url": "https://newscience.ac/methods/flamingo-cxr"
-        },
-        {
-          "label": "BiomedCLIP",
-          "slug": "biomedclip",
-          "url": "https://newscience.ac/methods/biomedclip"
-        }
-      ]
-    },
-    {
-      "benchmark": "NEJM Clinical Dataset Shift & Real-World Hospital Degradation Analysis",
-      "journal": "N Engl J Med",
-      "year": 2021,
-      "pmid": "34260843",
-      "doi": "10.1056/nejmc2104626",
-      "citations": 673,
-      "europe_pmc_url": "https://europepmc.org/article/MED/34260843",
-      "finding": "Documented real-world hospital EHR, scanner-vendor, and clinical-practice dataset shifts that silently degrade deployed medical AI algorithms over time, establishing continuous prospective monitoring as a prerequisite for safe clinical AI operations.",
-      "target_models": [
-        {
-          "label": "Med-PaLM 2",
-          "slug": "med-palm-2",
-          "url": "https://newscience.ac/methods/med-palm-2"
-        },
-        {
-          "label": "Viz LVO",
-          "slug": "viz-ai-lvo-cnn",
-          "url": "https://newscience.ac/methods/viz-ai-lvo-cnn"
-        }
-      ]
-    },
-    {
-      "benchmark": "BMJ Systematic Review of Deep Learning vs. Clinicians (81 Studies, Only 2 RCTs)",
+      "study": "Systematic review of deep learning versus clinicians in imaging",
+      "field": "variant_clinical",
       "journal": "BMJ",
       "year": 2020,
       "pmid": "32213531",
       "doi": "10.1136/bmj.m689",
       "citations": 752,
       "europe_pmc_url": "https://europepmc.org/article/MED/32213531",
-      "finding": "Systematic audit of clinical imaging studies claiming parity or superiority of deep learning over clinicians found only 2 randomized controlled trials alongside 81 non-randomized retrospective studies, with 72% carrying high risk of bias and fewer than 10% adhering to established reporting guidelines.",
-      "target_models": [
-        {
-          "label": "Flamingo-CXR",
-          "slug": "flamingo-cxr",
-          "url": "https://newscience.ac/methods/flamingo-cxr"
-        },
-        {
-          "label": "Viz LVO",
-          "slug": "viz-ai-lvo-cnn",
-          "url": "https://newscience.ac/methods/viz-ai-lvo-cnn"
-        }
-      ]
+      "finding": "This review found 10 randomised trial records (two published, eight ongoing) and 81 non-randomised studies comparing deep learning with clinicians. Only nine of the 81 were prospective, and 58 were at high risk of bias.",
+      "models_tested": []
     },
     {
-      "benchmark": "TRIPOD+AI International Reporting & Validation Standard for Clinical AI Models",
-      "journal": "BMJ",
-      "year": 2024,
-      "pmid": "38626948",
-      "doi": "10.1136/bmj-2023-078378",
-      "citations": 4370,
-      "europe_pmc_url": "https://europepmc.org/article/MED/38626948",
-      "finding": "Global 27-item consensus reporting standard in BMJ replacing legacy clinical prediction guidelines, mandating transparent dataset provenance, external calibration, demographic subgroup fairness audits, and open evaluation code before any ML model can claim clinical readiness.",
-      "target_models": [
-        {
-          "label": "Med-PaLM 2",
-          "slug": "med-palm-2",
-          "url": "https://newscience.ac/methods/med-palm-2"
-        },
-        {
-          "label": "BiomedGPT",
-          "slug": "biomedgpt",
-          "url": "https://newscience.ac/methods/biomedgpt"
-        }
-      ]
-    },
-    {
-      "benchmark": "CONSORT-AI International Extension for Randomized Clinical Trials of AI Interventions",
-      "journal": "Nat Med",
-      "year": 2020,
-      "pmid": "32908283",
-      "doi": "10.1038/s41591-020-1034-x",
-      "citations": 694,
-      "europe_pmc_url": "https://europepmc.org/article/MED/32908283",
-      "finding": "International Nature Medicine consensus standard extending CONSORT 2010 to randomized clinical trials evaluating AI interventions, requiring explicit specification of software version, input quality-control exclusions, human-AI workflow interaction, and performance error analyses.",
-      "target_models": [
-        {
-          "label": "Viz LVO",
-          "slug": "viz-ai-lvo-cnn",
-          "url": "https://newscience.ac/methods/viz-ai-lvo-cnn"
-        },
-        {
-          "label": "Med-PaLM 2",
-          "slug": "med-palm-2",
-          "url": "https://newscience.ac/methods/med-palm-2"
-        }
-      ]
-    },
-    {
-      "benchmark": "SPIRIT-AI International Protocol Standard for Clinical Trials of AI Interventions",
-      "journal": "Nat Med",
-      "year": 2020,
-      "pmid": "32908284",
-      "doi": "10.1038/s41591-020-1037-7",
-      "citations": 596,
-      "europe_pmc_url": "https://europepmc.org/article/MED/32908284",
-      "finding": "Companion protocol-design reporting standard to CONSORT-AI in Nature Medicine requiring clinical trialists to pre-specify AI input handling, human-override thresholds, and prospective error-audit plans prior to patient enrollment.",
-      "target_models": [
-        {
-          "label": "Viz LVO",
-          "slug": "viz-ai-lvo-cnn",
-          "url": "https://newscience.ac/methods/viz-ai-lvo-cnn"
-        },
-        {
-          "label": "Med-PaLM 2",
-          "slug": "med-palm-2",
-          "url": "https://newscience.ac/methods/med-palm-2"
-        }
-      ]
-    },
-    {
-      "benchmark": "DECIDE-AI Early-Stage Live Clinical Evaluation Standard for AI Decision Support",
-      "journal": "Nat Med",
-      "year": 2022,
-      "pmid": "35585198",
-      "doi": "10.1038/s41591-022-01772-9",
-      "citations": 960,
-      "europe_pmc_url": "https://europepmc.org/article/MED/35585198",
-      "finding": "Multi-stakeholder Nature Medicine reporting framework bridging the translational chasm between in silico algorithm accuracy and large randomized trials by auditing human factors, clinical workflow integration, and safety during early live hospital deployment.",
-      "target_models": [
-        {
-          "label": "Med-PaLM 2",
-          "slug": "med-palm-2",
-          "url": "https://newscience.ac/methods/med-palm-2"
-        },
-        {
-          "label": "BiomedGPT",
-          "slug": "biomedgpt",
-          "url": "https://newscience.ac/methods/biomedgpt"
-        }
-      ]
-    },
-    {
-      "benchmark": "PROBAST Risk-of-Bias & Applicability Audit Tool for Clinical Prediction Models",
-      "journal": "Ann Intern Med",
-      "year": 2019,
-      "pmid": "30596875",
-      "doi": "10.7326/m18-1376",
-      "citations": 1896,
-      "europe_pmc_url": "https://europepmc.org/article/MED/30596875",
-      "finding": "Structured 20-signal risk-of-bias framework in Annals of Internal Medicine across participants, predictors, outcomes, and statistical analysis used across systematic reviews to expose overfitting, leakage, and miscalibration in clinical ML models.",
-      "target_models": [
-        {
-          "label": "Med-PaLM 2",
-          "slug": "med-palm-2",
-          "url": "https://newscience.ac/methods/med-palm-2"
-        },
-        {
-          "label": "Flamingo-CXR",
-          "slug": "flamingo-cxr",
-          "url": "https://newscience.ac/methods/flamingo-cxr"
-        }
-      ]
-    },
-    {
-      "benchmark": "Hospital-Site Shortcut & Generalization Collapse Audit in Chest X-Ray Deep Learning",
+      "study": "Generalisation of a chest X-ray pneumonia model across hospitals",
+      "field": "variant_clinical",
       "journal": "PLoS Med",
       "year": 2018,
       "pmid": "30399157",
       "doi": "10.1371/journal.pmed.1002683",
       "citations": 821,
       "europe_pmc_url": "https://europepmc.org/article/MED/30399157",
-      "finding": "Landmark PLoS Medicine cross-institutional audit across Mount Sinai, NIH, and Indiana University chest radiographs proved that pneumonia CNNs achieved high internal AUROC largely by detecting hospital-specific portable scanner tokens and collapsed sharply on external hospital cohorts.",
-      "target_models": [
-        {
-          "label": "Flamingo-CXR",
-          "slug": "flamingo-cxr",
-          "url": "https://newscience.ac/methods/flamingo-cxr"
-        },
-        {
-          "label": "BiomedCLIP",
-          "slug": "biomedclip",
-          "url": "https://newscience.ac/methods/biomedclip"
-        }
-      ]
-    },
-    {
-      "benchmark": "DeepMind / Google Health Candid Audit of Clinical AI Translation Barriers",
-      "journal": "BMC Med",
-      "year": 2019,
-      "pmid": "31665002",
-      "doi": "10.1186/s12916-019-1426-2",
-      "citations": 1884,
-      "europe_pmc_url": "https://europepmc.org/article/MED/31665002",
-      "finding": "High-impact BMC Medicine clinical translation audit detailing why high retrospective AUC rarely produces patient outcome gains: spectrum bias, uncalibrated decision thresholds, EHR integration friction, and silent post-deployment distributional drift.",
-      "target_models": [
-        {
-          "label": "Med-PaLM 2",
-          "slug": "med-palm-2",
-          "url": "https://newscience.ac/methods/med-palm-2"
-        },
-        {
-          "label": "Flamingo-CXR",
-          "slug": "flamingo-cxr",
-          "url": "https://newscience.ac/methods/flamingo-cxr"
-        }
-      ]
+      "finding": "Using 158,323 chest radiographs from three institutions, pneumonia screening models performed better internally than externally in 3 of 5 natural comparisons. The models could identify the hospital system and department, which may confound predictions.",
+      "models_tested": []
     }
   ]
 }
