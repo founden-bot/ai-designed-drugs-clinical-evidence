@@ -1,0 +1,55 @@
+{
+  "profile": "tabular-data-package",
+  "name": "newscience-clinical-evidence",
+  "title": "NewScience Primary-Source AI Drug Discovery & Clinical Evidence Datasets (CC BY 4.0)",
+  "version": "1.5.0",
+  "homepage": "https://newscience.ac",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/",
+      "title": "Creative Commons Attribution 4.0"
+    }
+  ],
+  "sources": [
+    {
+      "title": "NewScience Live Registry",
+      "path": "https://newscience.ac"
+    },
+    {
+      "title": "ClinicalTrials.gov API v2",
+      "path": "https://clinicaltrials.gov/data-api/api"
+    },
+    {
+      "title": "EMBL-EBI Europe PMC REST API",
+      "path": "https://europepmc.org/RestfulWebService"
+    },
+    {
+      "title": "U.S. FDA openFDA Drugs@FDA",
+      "path": "https://open.fda.gov/apis/drug/drugsfda/"
+    }
+  ],
+  "resources": [
+    {
+      "name": "ai-role-of-drugs",
+      "path": "data/ai_role_of_drugs.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "141 AI-linked drugs in human trials with verbatim primary-source quotes and ClinicalTrials.gov status (37 AI-designed). Zenodo DOI 10.5281/zenodo.25650586."
+    },
+    {
+      "name": "terminated-clinical-trials-2026",
+      "path": "data/terminated_clinical_trials_2026.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "108 stopped and terminated clinical trials with 67 verbatim ClinicalTrials.gov whyStopped disclosures and posted active-arm SAE rates."
+    },
+    {
+      "name": "independent-benchmark-audits-2026",
+      "path": "benchmarks/independent_benchmark_audits_2026.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "50 independent peer-reviewed third-party evaluations of AI biology models with verified Europe PMC PMIDs and DOIs. Zenodo DOI 10.5281/zenodo.25651928."
+    }
+  ]
+}
