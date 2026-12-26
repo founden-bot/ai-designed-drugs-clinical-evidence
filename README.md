@@ -185,3 +185,17 @@ In addition to the 141 AI-linked clinical drugs table, this repository includes 
 - `benchmarks/verify_audits.py` (`python3 benchmarks/verify_audits.py` re-verifies every PMID and DOI live against Europe PMC)
 - `notebooks/benchmark_audits_analysis.ipynb` (reproducible notebook with executed counts by year and model)
 - Live API: `GET https://newscience.ac/api/v1/audits`
+
+## Agent Skill (`SKILL.md`) & Zero-Dependency Python CLI
+
+Install the included Agent Skill (`skills/newscience-clinical-evidence/SKILL.md`) in Claude Code, Codex, Cursor, or Gemini CLI, or drop `.mcp.json` into your project root so your coding agent queries NewScience's 11 read-only MCP tools automatically.
+
+You can also query the live registry directly from your terminal with zero pip installs:
+
+```bash
+python3 scripts/newscience_cli.py scoreboard
+python3 scripts/newscience_cli.py target tyk2
+python3 scripts/newscience_cli.py audits --query "AlphaFold 3"
+python3 scripts/newscience_cli.py changes --limit 5
+python3 scripts/newscience_cli.py dossier rly-4008-lirafugratinib --markdown
+```
