@@ -176,3 +176,12 @@ NewScience is published in the Official MCP Registry as `ac.newscience/clinical-
 ```
 
 For automated daily or weekly email alerts when watched trials post results or stop, full CSV/JSON downloads of all 8 registry tables, personal API keys, or signed institutional webhooks, see https://newscience.ac/pricing.
+
+## Companion Dataset: 50 Independent AI Biology Benchmark Audits (2018-2026)
+
+In addition to the 141 AI-linked clinical drugs table, this repository includes NewScience's CC BY 4.0 dataset of **50 independent, third-party peer-reviewed benchmark audits** of AI biology models (AlphaFold 3, Boltz-1, Boltz-2, Protenix, DiffDock, scGPT, Med-PaLM 2, AMIE, Flamingo-CXR, BiomedGPT, BiomedCLIP, and clinical imaging systems), archived separately at Zenodo DOI [`10.5281/zenodo.25651928`](https://doi.org/10.5281/zenodo.25651928):
+
+- `benchmarks/independent_benchmark_audits.csv` & `benchmarks/independent_benchmark_audits.json` (50/50 PMIDs and DOIs verified against live EMBL-EBI Europe PMC)
+- `benchmarks/verify_audits.py` (`python3 benchmarks/verify_audits.py` re-verifies every PMID and DOI live against Europe PMC)
+- `notebooks/benchmark_audits_analysis.ipynb` (reproducible notebook with executed counts by year and model)
+- Live API: `GET https://newscience.ac/api/v1/audits`
