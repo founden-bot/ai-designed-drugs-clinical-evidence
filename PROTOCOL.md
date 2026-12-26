@@ -1,6 +1,6 @@
 # Reproducible Primary-Source Clinical Evidence Audit Protocol for AI-Designed Drug Candidates
 
-**Version:** 1.3.0 (2026-12-26)
+**Version:** 1.3.1 (2026-12-26)
 **Maintainer:** NewScience (https://newscience.ac)
 **Permanent Archive DOIs:**
 - Clinical Drug AI Attribution (141 Drugs): `10.5281/zenodo.25650586`
@@ -57,7 +57,7 @@ This protocol defines a reproducible, primary-source workflow for separating tho
    ```
 3. Distinguish between Phase 1/2/3 enrollment counts and posted human clinical outcome tables (`resultsSection`). As of 2026-12-26:
    - **AI Molecular Design Attribution:** 37 of 141 AI-linked drugs have primary-source evidence of AI molecular design (0 FDA-approved, 3 Phase 3, 9 Phase 2, 20 Phase 1, 5 terminated, and 1 with posted ClinicalTrials.gov human results: rentosertib / NCT05938920).
-   - **Modality-Matched SAE Baselines (414 Posted Trials):** Median active-arm SAE rates span Small Molecules (24.1%, n=181), Antibodies & ADCs (18.4%, n=117), RNA & Oligos (18.4%, n=44), Gene/CRISPR/Cell (45.5%, n=25), Clinical AI SaMD (3.5%, n=10), and Peptides/Vaccines (16.3%, n=35), controlling for indication confounding (`GET https://newscience.ac/api/v1/outcomes`).
+   - **Modality-Matched SAE Baselines (414 Posted Trials):** Median active-arm SAE rates span Small Molecules (24.1%, n=181), Antibodies & ADCs (18.4%, n=117), RNA & Oligos (18.4%, n=44), Gene/CRISPR/Cell (45.5%, n=25), Clinical AI SaMD (3.5%, n=10), and Peptides/Vaccines (16.3%, n=35). These are raw medians, not adjusted for disease or line of therapy (`GET https://newscience.ac/api/v1/outcomes`).
    - **Terminated Trials Audit:** 108 permanently archived terminated programs (67 with verbatim sponsor `whyStopped` disclosures; `GET https://newscience.ac/api/v1/terminated`, `https://newscience.ac/terminated`).
 
 ### Step 3: Audit Underlying Computational Methods Against Independent Third-Party Benchmarks
@@ -89,12 +89,14 @@ Drop `.mcp.json` into any MCP-compatible coding or research environment (Claude 
 newscience mcp-config
 ```
 
-### Step 6: Continuous Portfolio Monitoring for R&D and Diligence Teams
+### Step 6: Repeat the Audit and Record What Changed
 
-For automated daily or weekly email alerts when watched trials change stage, post ClinicalTrials.gov results, receive FDA approval, or terminate, plus full 731-program structured dossiers, bulk CSV/JSON exports across all 8 registry tables, personal API keys (`NEWSCIENCE_API_KEY`), and signed Institutional webhooks, teams can self-serve Researcher Pro ($49/mo or $490/yr) or Institutional Feed ($299/mo or $2,990/yr) at https://newscience.ac/pricing.
+1. Run Steps 2 and 3 again on a fixed interval. Trial status, enrollment and posted results on ClinicalTrials.gov change without notice.
+2. Compare each run with the one before it by NCT identifier, and record every change of `overallStatus`, `phases`, `whyStopped` and `hasResults` with the date it was read.
+3. When a source page changes or disappears, keep the quoted sentence and the date it was matched, and mark the row as no longer verifiable. Do not swap in a different sentence without recording it.
 
 ## Methodological Limitations
 
-1. Initial AI-role attribution was LLM-assisted and every verbatim quote was matched character-for-character against its source document by script; independent dual-annotator review is ongoing.
+1. Initial AI-role attribution was LLM-assisted and every verbatim quote was matched character-for-character against its source document by script; no second person has labelled the drugs independently yet.
 2. Sponsor claims in SEC filings and press releases remain sponsor claims; each row preserves the verbatim sentence and source URL for direct inspection.
 3. Modality-level SAE benchmarks are confounded by indication and line of therapy; cross-modality comparisons must stratify by disease area.
