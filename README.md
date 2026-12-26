@@ -1,6 +1,6 @@
 # Which drugs in human trials did AI design?
 
-[![Zenodo DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25650586-blue)](https://doi.org/10.5281/zenodo.25650586) [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](LICENSE) [![bio.tools](https://img.shields.io/badge/bio.tools-newscience-green)](https://bio.tools/newscience) [![MCP Registry](https://img.shields.io/badge/MCP-ac.newscience%2Fclinical--evidence-black)](https://newscience.ac/api/mcp)
+[![Zenodo DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25650586-blue)](https://doi.org/10.5281/zenodo.25650586) [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](LICENSE) [![bio.tools](https://img.shields.io/badge/bio.tools-newscience-green)](https://bio.tools/newscience) [![MCP Registry](https://img.shields.io/badge/MCP-ac.newscience%2Fclinical--evidence-black)](https://newscience.ac/api/mcp) [![Glama MCP](https://img.shields.io/badge/Glama-MCP%20Connector-0F5132)](https://glama.ai/mcp/connectors/ac.newscience/clinical-evidence)
 
 
 141 drugs in human trials that are linked to AI, each with **the sentence from its own source that says what AI did**, the
@@ -119,7 +119,7 @@ A version that is read again from ClinicalTrials.gov every day is at
 - ABS-101, DSP-0038, DSP-1181, RTX-117 and CLY-124 have no ClinicalTrials.gov record. Their stage comes from the company.
 - `development_stage` can be further than `trial_phase` when another trial of the same drug is further along.
 
-Found a mistake or a missing drug? [Open an issue](https://github.com/founden-bot/ai-designed-drugs/issues) with the source.
+Found a mistake or a missing drug? [Open an issue](https://github.com/founden-bot/ai-designed-drugs-clinical-evidence/issues) with the source.
 
 ## Cite
 
@@ -186,11 +186,36 @@ In addition to the 141 AI-linked clinical drugs table, this repository includes 
 - `notebooks/benchmark_audits_analysis.ipynb` (reproducible notebook with executed counts by year and model)
 - Live API: `GET https://newscience.ac/api/v1/audits`
 
-## Agent Skill (`SKILL.md`) & Zero-Dependency Python CLI
+## Agent Skill (`SKILL.md`), Reproducible Protocol & Installable Python SDK (`newscience-bio`)
 
-Install the included Agent Skill (`skills/newscience-clinical-evidence/SKILL.md`) in Claude Code, Codex, Cursor, or Gemini CLI, or drop `.mcp.json` into your project root so your coding agent queries NewScience's 11 read-only MCP tools automatically.
+Install the included Agent Skill (`skills/newscience-clinical-evidence/SKILL.md`) in Claude Code, Codex, Cursor, or Gemini CLI, drop `.mcp.json` into your project root for live 11-tool MCP access, or follow the step-by-step reproducible clinical evidence audit SOP in [`PROTOCOL.md`](PROTOCOL.md).
 
-You can also query the live registry directly from your terminal with zero pip installs:
+Install the zero-dependency Python 3.9+ SDK and `newscience` CLI directly from this repository:
+
+```bash
+pip install "git+https://github.com/founden-bot/ai-designed-drugs-clinical-evidence.git"
+newscience scoreboard
+newscience ai-roles --role ai_designed
+newscience target tyk2
+newscience audits --query "AlphaFold 3"
+newscience changes --limit 5
+newscience dossier rly-4008-lirafugratinib --markdown
+newscience mcp-config
+```
+
+Or import `NewScienceClient` directly in Python / Jupyter notebooks:
+
+```python
+from newscience_bio import NewScienceClient
+
+client = NewScienceClient()  # or pass api_key="nsci_live_..." for Pro/Institutional endpoints
+scoreboard = client.outcomes()
+ai_designed = client.programs(ai_role="ai_designed", limit=50)
+audits = client.audits(query="AlphaFold 3")
+sample_dossier = client.dossier("rly-4008-lirafugratinib")
+```
+
+You can also run the standalone CLI without installing anything:
 
 ```bash
 python3 scripts/newscience_cli.py scoreboard
