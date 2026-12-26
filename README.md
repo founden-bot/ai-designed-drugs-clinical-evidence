@@ -244,3 +244,19 @@ python3 scripts/newscience_cli.py audits --query "AlphaFold 3"
 python3 scripts/newscience_cli.py changes --limit 5
 python3 scripts/newscience_cli.py dossier rly-4008-lirafugratinib --markdown
 ```
+
+
+### Posted Human Outcomes & Drug Modality SAE Benchmarks (`outcomes/`, DOI: `10.5281/zenodo.25657711`)
+
+Empirical active-arm Serious Adverse Event (SAE) baselines across **414 clinical trials with canonical posted ClinicalTrials.gov `resultsSection` tables** and **326 active U.S. FDA approvals/clearances** (live API: `GET https://newscience.ac/api/v1/outcomes`, interactive: https://newscience.ac/outcomes):
+
+| Therapeutic Modality | Posted Trials | Trials with SAE | Median Arm SAE (%) | Range |
+|---|---:|---:|---:|---:|
+| Small Molecules | 181 | 181 | 24.1% | 0.0% to 88.5% |
+| Antibodies & ADCs | 117 | 117 | 18.4% | 0.0% to 82.9% |
+| RNA & Oligos | 44 | 44 | 18.4% | 0.0% to 76.3% |
+| Gene, CRISPR & Cell | 25 | 25 | 45.5% | 0.0% to 79.7% |
+| Clinical AI & Diagnostics (SaMD) | 11 | 10 | 3.5% | 0.0% to 43.5% |
+| Peptides, Vaccines & Other | 35 | 35 | 16.3% | 0.0% to 52.5% |
+
+Re-verify live against ClinicalTrials.gov v2: `python3 outcomes/verify_outcomes.py --sample 10`. Permanent Zenodo archive: https://doi.org/10.5281/zenodo.25657711.
