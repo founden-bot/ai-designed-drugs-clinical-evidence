@@ -35,8 +35,10 @@
   "identifier": [
     "https://doi.org/10.5281/zenodo.25650586",
     "https://doi.org/10.5281/zenodo.25651928",
+    "https://doi.org/10.5281/zenodo.25656986",
     "https://doi.org/10.6084/m9.figshare.35495599",
     "https://bio.tools/newscience",
-    "ac.newscience/clinical-evidence"
+    "ac.newscience/clinical-evidence",
+    "swh:1:snp:5dac13056ec46f289ab3e9f49a89215227d27eef"
   ]
 }
