@@ -1,0 +1,178 @@
+# Which drugs in human trials did AI design?
+
+[![Zenodo DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25650586-blue)](https://doi.org/10.5281/zenodo.25650586) [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](LICENSE) [![bio.tools](https://img.shields.io/badge/bio.tools-newscience-green)](https://bio.tools/newscience) [![MCP Registry](https://img.shields.io/badge/MCP-ac.newscience%2Fclinical--evidence-black)](https://newscience.ac/api/mcp)
+
+
+141 drugs in human trials that are linked to AI, each with **the sentence from its own source that says what AI did**, the
+address of that source, and its ClinicalTrials.gov record.
+
+**AI designed the molecule in 37 of the 141.** None of those 37 is approved. 3 are in Phase 3, 9 in Phase 2, 20 in Phase 1
+and 5 were stopped. One, rentosertib, has results posted on ClinicalTrials.gov
+([NCT05938920](https://clinicaltrials.gov/study/NCT05938920)). Registry data read on 2026-12-26.
+
+"AI-discovered" is used for very different things: designing a molecule, choosing a disease for an old drug, ranking hits
+from a screen, or running physics simulations. This dataset keeps them apart, so you can count the one you mean.
+
+## What AI did, by group
+
+| `ai_role` | Group | Meaning | Drugs |
+|---|---|---|---|
+| `ai_designed` | AI designed the molecule | The source says AI designed or optimised the molecule, or that it came from the company's AI design platform. | 37 |
+| `ai_target_or_indication` | AI chose the target or disease | AI picked the biological target, or matched an existing drug to a disease. The molecule came from elsewhere. | 15 |
+| `ai_supported_screening` | AI read the screen | The drug came out of a laboratory screen that machine learning ranked or read. | 15 |
+| `ai_patient_specific` | AI picks each patient's targets | AI selects the tumour markers for each patient's own vaccine. | 5 |
+| `physics_simulation` | Physics simulation | The source credits physics-based simulation or structure-based computation, not AI. | 14 |
+| `unclear` | Source does not say | The source does not say how this drug was found, or only describes the company in general. | 20 |
+| `not_ai` | No AI in the source | The source describes how the drug was found and names no AI, or says it was licensed in. | 35 |
+
+## The 37 drugs AI designed
+
+The drug name links to the source that says so. The status links to the trial.
+
+| Drug | Organization | Target | Disease | Phase | Trial status |
+|---|---|---|---|---|---|
+| [GB-0895](https://www.sec.gov/Archives/edgar/data/2100782/000119312526083190/generate_bio_424b4.htm) | Generate:Biomedicines | TSLP | Severe Uncontrolled Asthma | 3 | [Recruiting](https://clinicaltrials.gov/study/NCT07276724) |
+| [INS018_055 (Rentosertib)](https://europepmc.org/article/MED/38459338) | Insilico Medicine | TNIK | Idiopathic Pulmonary Fibrosis | 3 | [Recruiting](https://clinicaltrials.gov/study/NCT07687459) |
+| [MDR-001](https://www.santelog.com/actualites-sante-nasdaq/mindrank-initiates-phase-iii-mobile-trial-mdr-001-oral-glp-1ra-small) | MindRank AI | GLP-1R | Overweight & Obesity | 3 | [Not yet recruiting](https://clinicaltrials.gov/study/NCT07274137) |
+| [ABS-201](https://lite.aol.com/tech/story/0022/20260324/9677611.htm) | Absci | PRLR | Androgenetic Alopecia | 1/2 | [Recruiting](https://clinicaltrials.gov/study/NCT07317544) |
+| [AU-007 (Imneskibart)](https://www.biospace.com/aulos-il-2-binding-antibody-surmounts-limits-of-existing-therapeutics-mimetics) | Aulos Bioscience | IL-2 | Unresectable Locally Advanced or Metastatic Solid Tumors | 1/2 | [Running, enrollment closed](https://clinicaltrials.gov/study/NCT05267626) |
+| [BHB810](https://drug-dev.com/companys-first-ai-ai-generated-design-goes-into-human-studies/) | BigHat Biosciences | CDH17 | Advanced Gastric and Gastroesophageal Junction Adenocarcinoma | 1/2 | [Recruiting](https://clinicaltrials.gov/study/NCT07529808) |
+| [IAM1363](https://www.genengnews.com/topics/artificial-intelligence/iambic-rhythm-ai-drug-developer-enters-the-clinic-targeting-her2-cancers/) | Iambic Therapeutics | HER2 | HER2-Mutated and HER2-Positive Solid Tumors | 1/2 | [Recruiting](https://clinicaltrials.gov/study/NCT06253871) |
+| [IAM217](https://biospace.com/press-releases/iambic-provides-business-updates-and-third-quarter-2026-financial-results) | Iambic Therapeutics | KIF18A | Triple-Negative Breast Cancer and Advanced Solid Cancers | 1/2 | [Not yet recruiting](https://clinicaltrials.gov/study/NCT07972458) |
+| [ISM3412](https://www.eurekalert.org/news-releases/1042535) | Insilico Medicine | MAT2A | Locally Advanced / Metastatic MTAP-Deleted Solid Tumors | 1/2 | [Recruiting](https://clinicaltrials.gov/study/NCT06414460) |
+| [ISM5411](https://www.eurekalert.org/news-releases/1067877) | Insilico Medicine | PHD | Ulcerative Colitis | 2 | [Recruiting](https://clinicaltrials.gov/study/NCT07265570) |
+| [ISM6331](https://www.eurekalert.org/news-releases/1071279) | Insilico Medicine | TEAD1-4 | Malignant Mesothelioma and NF2-Deficient Solid Tumors | 1/2 | [Recruiting](https://clinicaltrials.gov/study/NCT06566079) |
+| [REC-617 (GTAEXS-617)](https://www.sec.gov/Archives/edgar/data/1601830/000160183026000039/rxrx-20251231.htm) | Recursion Pharmaceuticals | CDK7 | Head and Neck Squamous Cell Carcinoma and Pancreatic Cancer | 1/2 | [Running, enrollment closed](https://clinicaltrials.gov/study/NCT05985655) |
+| [ABS-101](https://finviz.com/news/56444/absci-announces-first-participants-dosed-in-phase-1-clinical-trial-of-abs-101-a-potential-best-in-class-anti-tl1a-antibody-for-the-treatment-of-inflammatory-bowel-disease) | Absci | TL1A | Inflammatory bowel disease | 1 | No U.S. record |
+| [AC676](https://www.biospace.com/accutar-biotechnology-announces-first-patient-dosed-with-ac0676-in-phase-1-study-in-patients-with-relapsed-refractory-b-cell-malignancies) | Accutar Biotechnology | BTK | Relapsed or Refractory B-Cell Malignancies | 1 | [Recruiting](https://clinicaltrials.gov/study/NCT05780034) |
+| [BD200](https://www.biopharminternational.com/view/fda-clears-ind-for-biolojic-s-bd200-the-first-ai-designed-multibody-adc-to-enter-clinical-trials) | Biolojic Design | Trop2 and Nectin-4 | Advanced or Metastatic Solid Tumors | 1 | [Not yet recruiting](https://clinicaltrials.gov/study/NCT07797907) |
+| [CHM-029](https://www.biospace.com/press-releases/charm-therapeutics-advances-chm-029-a-next-generation-menin-inhibitor-designed-to-overcome-resistance-mutations-as-its-first-clinical-candidate-for-acute-myeloid-leukaemia-aml) | Charm Therapeutics | Menin-KMT2A Protein-Protein Interaction | Relapsed/Refractory NPM1-Mutant, KMT2A or NUP98-Rearranged AML | 1 | [Recruiting](https://clinicaltrials.gov/study/NCT07751991) |
+| [DSP-0038](https://www.sttinfo.fi/tiedote/69909246/exscientia-announces-second-molecule-created-using-ai-from-sumitomo-dainippon-pharma-collaboration-to-enter-phase-1-clinical-trial?publisherId=58763726) | Sumitomo Pharma | 5-HT2A antagonist and 5-HT1A agonist | Psychosis in Alzheimer's disease | 1 | No U.S. record |
+| [DSP-2342](https://www.biospace.com/exscientia-announces-sixth-molecule-created-through-generative-ai-platform-to-enter-clinical-stage) | Sumitomo Pharma | 5-HT2A and 5-HT7 | Psychiatric disease | 2 | [Not yet recruiting](https://clinicaltrials.gov/study/NCT07850102) |
+| [GB-0669](https://generatebiomedicines.com/news/from-computer-to-clinic-how-ai-unlocked-the-potential-of-gb-0669) | Generate:Biomedicines | SARS-CoV-2 Spike S2 Stem Helix | COVID-19 Prophylaxis / Neutralization | 1 | [Completed](https://clinicaltrials.gov/study/NCT07050511) |
+| [GB-4362](https://www.sec.gov/Archives/edgar/data/2100782/000119312526083190/generate_bio_424b4.htm) | Generate:Biomedicines | Free MMAE | Advanced / Metastatic Urothelial Cancer | 1 | [Recruiting](https://clinicaltrials.gov/study/NCT07484022) |
+| [GB-5267](https://www.sec.gov/Archives/edgar/data/2100782/000119312526083190/generate_bio_424b4.htm) | Generate:Biomedicines | MUC16 + IL-18 armor | Platinum-Resistant Ovarian, Peritoneal, and Fallopian Tube Cancer | 1 | [Recruiting](https://clinicaltrials.gov/study/NCT07489287) |
+| [GB-7624](https://www.sec.gov/Archives/edgar/data/2100782/000119312526083190/generate_bio_424b4.htm) | Generate:Biomedicines | IL-13 | Atopic Dermatitis | 1 | [Completed](https://clinicaltrials.gov/study/NCT06920693) |
+| [ISM3091 (XL309)](https://www.eurekalert.org/news-releases/1001406) | Insilico Medicine | USP1 | BRCA-Mutant / HRD Advanced Solid Tumors | 1 | [Running, enrollment closed](https://clinicaltrials.gov/study/NCT05932862) |
+| [ISM4808](https://www.eurekalert.org/news-releases/1109468) | Insilico Medicine | PHD | Anemia of Chronic Kidney Disease | 1 | [Not yet recruiting](https://clinicaltrials.gov/study/NCT07415304) |
+| [ISM5939](https://europepmc.org/article/MED/40410143) | Insilico Medicine | ENPP1 | Advanced and Metastatic Solid Tumors | 1 | [Not yet recruiting](https://clinicaltrials.gov/study/NCT06724042) |
+| [ISM8207](https://www.eurekalert.org/news-releases/1044804) | Insilico Medicine | QPCTL | Advanced Solid Tumors and Relapsed/Refractory B-Cell Lymphoma | 1 | [Recruiting](https://clinicaltrials.gov/study/NCT06445517) |
+| [ISM8969](https://www.eurekalert.org/news-releases/1113683) | Insilico Medicine | NLRP3 Inflammasome | Obesity-Related Inflammation and CNS/Metabolic Disease | 1 | [Recruiting](https://clinicaltrials.gov/study/NCT07581431) |
+| [ISM9528 (Insilico Early Ph1)](https://en.prnasia.com/releases/global/targeting-the-100-billion-market-insilico-medicine-nominates-ai-driven-novel-pcc-ism9528-for-pain-management-541580.shtml) | Insilico Medicine | Not disclosed (non-opioid) | Pain | Early 1 | [Completed](https://clinicaltrials.gov/study/NCT07932041) |
+| [PEP08](https://en.xtalpi.com/?p=1241) | PharmaEngine | PRMT5 | MTAP-deleted solid tumors | 1 | [Recruiting](https://clinicaltrials.gov/study/NCT06973863) |
+| [REC-4539 (EXS74539)](https://www.drugtargetreview.com/article/141677/scalable-precision-design-of-complex-target-product-profiles/) | Recursion Pharmaceuticals | LSD1 | Small Cell Lung Cancer & Solid Tumors | 1 | [Recruiting](https://clinicaltrials.gov/study/NCT07517198) |
+| [RTX-117](https://en.xtalpi.com/?p=1605) | ReviR Therapeutics | eIF2B | Charcot-Marie-Tooth disease; vanishing white matter disease | 1 | No U.S. record |
+| [SIGX1094R](https://www.onclive.com/view/fda-grants-fast-track-status-to-sigx1094-for-diffuse-gastric-cancer) | XtalPi / Signet Therapeutics | FAK | Diffuse Gastric Cancer & Advanced Solid Tumors | 1 | [Recruiting](https://clinicaltrials.gov/study/NCT06739291) |
+| [AC176](https://www.biospace.com/accutar-biotechnology-announces-fda-clearance-of-ind-application-for-phase-1-trial-of-ac0176-in-prostate-cancer) | Accutar Biotechnology | Androgen Receptor | Metastatic Castration-Resistant Prostate Cancer | 1 | [Stopped](https://clinicaltrials.gov/study/NCT05241613) |
+| [AC682](https://www.biospace.com/accutar-biotechnology-announces-first-patient-dosed-with-ac0682-in-phase-1-study-in-patients-with-er-positive-her2-negative-locally-advanced-or-metastatic-breast-cancer) | Accutar Biotechnology | Estrogen Receptor Alpha | ER+/HER2- Breast Cancer | 1 | [Stopped](https://clinicaltrials.gov/study/NCT05489679) |
+| [BMS-986464 (EXS4318)](https://www.europeanpharmaceuticalreview.com/news/179265/bms-in-licensed-pkc-theta-inhibitor-enters-clinical-trials/) | Recursion Pharmaceuticals | PKC-theta | Autoimmune / Inflammatory Diseases | 1 | [Stopped](https://clinicaltrials.gov/study/NCT06144697) |
+| [DSP-1181](https://www.sumitomo-pharma.com/news/20200130.html) | Sumitomo Pharma | 5-HT1A agonist | Obsessive-compulsive disorder | 1 | Stopped, no U.S. record |
+| [EXS21546](https://www.sec.gov/Archives/edgar/data/1865408/000186540822000005/exai-20211231.htm) | Recursion Pharmaceuticals | A2A Adenosine Receptor | Advanced Solid Tumors | 1/2 | [Stopped](https://clinicaltrials.gov/study/NCT05920408) |
+
+## Files
+
+- `data/ai_role_of_drugs.csv` and `data/ai_role_of_drugs.json`: the same 141 records.
+- `verify.py`: checks every quote against its source page, and every trial against ClinicalTrials.gov. No packages needed.
+
+```bash
+python3 verify.py --trials
+python3 verify.py --quotes --role ai_designed
+```
+
+A version that is read again from ClinicalTrials.gov every day is at
+[newscience.ac/ai-designed-drugs](https://newscience.ac/ai-designed-drugs), and as
+[JSON](https://newscience.ac/api/v1/ai-roles) or [CSV](https://newscience.ac/api/v1/ai-roles?format=csv). No key needed.
+
+## Columns
+
+| Column | What it holds |
+|---|---|
+| `id`, `drug`, `generic_name`, `organization` | The drug and the company or institute behind it |
+| `modality`, `target`, `indication` | Kind of drug, what it acts on, and the disease |
+| `ai_role`, `ai_role_label` | What AI did, one of the seven groups above |
+| `quote` | The sentence the group is based on, copied word for word. "…" marks a cut |
+| `quote_is_about` | `drug` when the sentence is about this drug, `platform` when it is about the company's technology |
+| `source_url` | The page the quote comes from |
+| `development_stage` | Furthest stage in people, or `terminated` |
+| `nct_id`, `trial_title`, `trial_sponsor` | The drug's main trial on ClinicalTrials.gov |
+| `trial_phase`, `trial_status`, `why_stopped` | As the registry states them |
+| `enrollment`, `enrollment_type` | Number of participants, `ACTUAL` or `ESTIMATED` |
+| `start_date`, `primary_completion_date`, `results_first_posted`, `registry_last_update` | Registry dates of the main trial |
+| `trial_with_posted_results` | The trial of this drug whose results are posted, which can be another one than `nct_id` |
+| `registry_read_on` | The day the registry fields were read |
+| `record_url` | The drug's page with all its trials and papers |
+
+## How each drug was judged
+
+1. Every drug has one source: a paper, a filing with the U.S. securities regulator, an announcement by the
+   company or its partner, or a news report.
+2. The group follows from what that source says. A drug counts as designed by AI only when the source says AI designed
+   or optimised the molecule, or that it came from the company's AI design platform. If it does not say, the drug is in
+   `unclear`.
+3. Every quote was matched against its page by a script, then the group was checked by reading it.
+
+## Limits
+
+- **A company's claim is still a claim.** The dataset shows who says what. It does not test whether AI made a difference.
+- One sentence decides the group. Where a longer paper describes several uses of AI, the strongest one for that drug is quoted.
+- The list is not complete. A drug that is missing has not been reviewed.
+- ABS-101, DSP-0038, DSP-1181, RTX-117 and CLY-124 have no ClinicalTrials.gov record. Their stage comes from the company.
+- `development_stage` can be further than `trial_phase` when another trial of the same drug is further along.
+
+Found a mistake or a missing drug? [Open an issue](https://github.com/founden-bot/ai-designed-drugs/issues) with the source.
+
+## Cite
+
+> NewScience (2026). *What AI did for each drug in human trials* (version 1.0.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25650586
+
+## Licence
+
+The dataset and its groups are [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): reuse them for anything, with
+credit to NewScience. The quoted sentences belong to their sources. ClinicalTrials.gov data is public domain in the U.S.
+`verify.py` is under the MIT licence.
+
+
+## Reproduce and Verify Locally
+
+All analysis and source checks run with Python 3.9+ standard library only (zero external packages):
+
+```bash
+# Reproduce the full 7-group x clinical-stage scoreboard and stopped-trial list
+python3 scripts/reproduce_scoreboard.py
+
+# Compare every trial's status and enrollment against live ClinicalTrials.gov v2
+python3 verify.py --trials
+
+# Re-check quoted primary-source sentences word for word against their source URLs
+python3 verify.py --quotes --role ai_designed
+```
+
+An interactive walkthrough with pre-computed outputs is in [`notebooks/clinical_evidence_analysis.ipynb`](notebooks/clinical_evidence_analysis.ipynb).
+
+## Live Registry API and MCP Server
+
+NewScience reads ClinicalTrials.gov v2, Europe PMC, and U.S. FDA openFDA again every day across 720+ tracked programs and 500+ computational biology methods.
+
+- **Web registry and dataset page:** https://newscience.ac/ai-designed-drugs
+- **Daily trial changes (results posted, stopped trials, FDA approvals):** https://newscience.ac/changes (`GET https://newscience.ac/api/v1/changes`)
+- **Free sample sourced drug brief (RLY-4008 / lirafugratinib):** `GET https://newscience.ac/api/v1/dossier/rly-4008-lirafugratinib?format=markdown` (or `?format=json`)
+- **OpenAPI 3.1 specification:** https://newscience.ac/api/v1/openapi.json
+- **bio.tools registry entry:** https://bio.tools/newscience
+- **Zenodo citable archive:** https://doi.org/10.5281/zenodo.25650586 (concept DOI: `10.5281/zenodo.25650585`)
+
+### Connect via MCP (Claude Code, Claude Desktop, Cursor, Codex)
+
+NewScience is published in the Official MCP Registry as `ac.newscience/clinical-evidence` (Streamable HTTP endpoint `https://newscience.ac/api/mcp`, 11 read-only tools for searching programs, methods, posted ClinicalTrials.gov results tables, FDA approvals, target clusters, and clinical timelines):
+
+```json
+{
+  "mcpServers": {
+    "newscience": {
+      "type": "http",
+      "url": "https://newscience.ac/api/mcp"
+    }
+  }
+}
+```
+
+For automated daily or weekly email alerts when watched trials post results or stop, full CSV/JSON downloads of all 8 registry tables, personal API keys, or signed institutional webhooks, see https://newscience.ac/pricing.
