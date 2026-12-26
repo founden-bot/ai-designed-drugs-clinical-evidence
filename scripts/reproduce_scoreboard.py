@@ -87,37 +87,42 @@ def summarize(rows: list[dict[str, str]]) -> dict:
     }
 
 
-def fetch_live_checks() -> dict:
+def fetch_live_checks(base_url: str = "https://newscience.ac") -> dict:
     out: dict = {}
+    base = base_url.rstrip("/")
     headers = {"User-Agent": "newscience-reproduce/1.0", "Accept": "application/json"}
     for key, url in [
-        ("changes", "https://newscience.ac/api/v1/changes?limit=5"),
-        ("sample_dossier", "https://newscience.ac/api/v1/dossier/rly-4008-lirafugratinib?format=json"),
+        ("changes", f"{base}/api/v1/changes?limit=5"),
+        ("sample_dossier", f"{base}/api/v1/dossier/rly-4008-lirafugratinib?format=json"),
     ]:
         req = urllib.request.Request(url, headers=headers)
-        with urllib.request.urlopen(req, timeout=20) as resp:
-            data = json.loads(resp.read().decode("utf8"))
-            if key == "changes":
-                out[key] = {
-                    "count": data.get("count"),
-                    "latest": [
-                        {
-                            "entity": c.get("entity_name"),
-                            "type": c.get("change_type"),
-                            "source": c.get("source_identifier"),
-                            "detected_at": c.get("detected_at"),
-                        }
-                        for c in data.get("changes", [])[:3]
-                    ],
-                }
-            else:
-                prog = data.get("program", {})
-                out[key] = {
-                    "slug": prog.get("slug"),
-                    "code_name": prog.get("code_name"),
-                    "stage": prog.get("stage"),
-                    "provenance_tier": prog.get("provenance_tier"),
-                }
+        try:
+            with urllib.request.urlopen(req, timeout=20) as resp:
+                data = json.loads(resp.read().decode("utf8"))
+        except Exception as err:
+            out[key] = {"error": str(err), "url": url}
+            continue
+        if key == "changes":
+            out[key] = {
+                "count": data.get("count"),
+                "latest": [
+                    {
+                        "entity": c.get("entity_name"),
+                        "type": c.get("change_type"),
+                        "source": c.get("source_identifier"),
+                        "detected_at": c.get("detected_at"),
+                    }
+                    for c in data.get("changes", [])[:3]
+                ],
+            }
+        else:
+            prog = data.get("program", {})
+            out[key] = {
+                "slug": prog.get("slug"),
+                "code_name": prog.get("code_name"),
+                "stage": prog.get("stage"),
+                "provenance_tier": prog.get("provenance_tier"),
+            }
     return out
 
 
@@ -149,18 +154,19 @@ def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--json", action="store_true", help="Print machine-readable JSON output")
     parser.add_argument("--live", action="store_true", help="Also query live NewScience REST API endpoints")
+    parser.add_argument("--base-url", default="https://newscience.ac", help="Override API base URL for --live")
     args = parser.parse_args()
 
     summary = summarize(load_rows())
     if args.live:
-        summary["live_api"] = fetch_live_checks()
+        summary["live_api"] = fetch_live_checks(args.base_url)
     if args.json:
         print(json.dumps(summary, indent=2))
     else:
         print_report(summary)
         if args.live:
             print()
-            print("Live API check (https://newscience.ac):")
+            print(f"Live API check ({args.base_url}):")
             print(json.dumps(summary["live_api"], indent=2))
 
 
