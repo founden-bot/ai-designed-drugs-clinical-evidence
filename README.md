@@ -226,6 +226,10 @@ Ready-to-run Python integration templates for biotech R&D and AI agent workflows
 Additional interactive web tools on NewScience:
 - **Live Clinical Trial & AI Attribution Verifier:** https://newscience.ac/verify (`GET https://newscience.ac/api/v1/verify-trial?q=NCT05938920`)
 - **40 Head-to-Head Bio-ML Model Comparisons (AlphaFold 3 vs Boltz-2, RFdiffusion vs BindCraft, scGPT vs Geneformer, etc.):** https://newscience.ac/compare
+- **Terminated & Stopped Clinical Trials Postmortem Database (108 trials, 67 verbatim `whyStopped`):** https://newscience.ac/terminated (`GET https://newscience.ac/api/v1/terminated`)
+- **Therapeutic Area Clinical Pipelines (6 disease areas):** https://newscience.ac/areas
+- **Drug Modality Active-Arm SAE Safety Benchmarks (412 posted trials):** https://newscience.ac/modalities
+- **Sister Benchmark Audits Repository (50 Europe PMC verified third-party audits & 40 comparison tables):** https://github.com/founden-bot/ai-biology-benchmark-audits
 
 You can also run the standalone CLI without installing anything:
 
