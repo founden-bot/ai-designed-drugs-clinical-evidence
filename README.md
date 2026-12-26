@@ -296,3 +296,19 @@ Re-verify live against ClinicalTrials.gov v2: `python3 outcomes/verify_outcomes.
 - **After the Paper (what happened after landmark drug and AI-bio papers):** [newscience.ac/after-the-paper](https://newscience.ac/after-the-paper?utm_source=github&utm_medium=repo)
 - **Free weekly email alerts (up to 5 drugs or FDA dates):** click **Follow by email** on any page. For same-day alerts, full 8-dataset CSV/JSON downloads, sourced dossiers on all 731 drugs, and API keys/webhooks, see [Researcher Pro ($49/mo) and Institutional Feed ($299/mo)](https://newscience.ac/pricing?utm_source=github&utm_medium=repo).
 - **MCP Server (11 read-only tools, no API key required):** `https://newscience.ac/api/mcp`
+
+## Apache Parquet Direct Load & Q1 2027 Biotech Catalyst Bundle
+
+Load the Apache Parquet snapshot directly in Python (`pandas` / `pyarrow` / `duckdb`):
+
+```python
+import pandas as pd
+df = pd.read_parquet("https://raw.githubusercontent.com/founden-bot/ai-designed-drugs-clinical-evidence/main/data/ai_designed_drugs.parquet")
+print(len(df), df.columns.tolist())
+```
+
+- **Full 6-Table Q1 2027 Biotech Parquet + CSV Bundle (Zenodo DOI):** https://doi.org/10.5281/zenodo.25669826
+- **J.P. Morgan Healthcare Conference 2027 Schedule (98 presenting companies, Jan 11 to 14, 2027):** https://newscience.ac/jpm-healthcare-conference-2027?utm_source=github&utm_medium=readme&utm_campaign=ai-designed-drugs-clinical-evidence
+- **Biotech Catalyst Calendar 2027 (218 companies, 399 events):** https://newscience.ac/biotech-catalyst-calendar?utm_source=github&utm_medium=readme&utm_campaign=ai-designed-drugs-clinical-evidence
+- **Weekly Primary-Source Biotech Briefing (Substack):** https://newscienceac.substack.com
+- **Same-day change alerts, all 731 drug dossiers & API keys:** https://newscience.ac/pricing?utm_source=github&utm_medium=readme&utm_campaign=ai-designed-drugs-clinical-evidence
