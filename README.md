@@ -248,6 +248,11 @@ python3 scripts/newscience_cli.py dossier rly-4008-lirafugratinib --markdown
 
 ### Posted Human Outcomes & Drug Modality SAE Benchmarks (`outcomes/`, DOI: `10.5281/zenodo.25657711`)
 
+### 177 Head-to-Head Biological Target & Pathway Clinical Clusters (`targets/`, DOI: `10.5281/zenodo.25658864`)
+
+Compare AI-originated, computational programmable, and FDA-approved drugs side-by-side on the exact same molecular target (177 target clusters, 732 target-program mappings across TYK2, FGFR2, PIK3CA, KRAS, GLP-1R/GIPR, NLRP3, PRMT5-MTA, HER2, EGFR, BTK, and PD-1/PD-L1). Re-verify live against ClinicalTrials.gov v2: `python3 targets/verify_targets.py --cluster tyk2`. Interactive Target Atlas: https://newscience.ac/targets | Permanent Zenodo archive: https://doi.org/10.5281/zenodo.25658864.
+
+
 Empirical active-arm Serious Adverse Event (SAE) baselines across **414 clinical trials with canonical posted ClinicalTrials.gov `resultsSection` tables** and **326 active U.S. FDA approvals/clearances** (live API: `GET https://newscience.ac/api/v1/outcomes`, interactive: https://newscience.ac/outcomes):
 
 | Therapeutic Modality | Posted Trials | Trials with SAE | Median Arm SAE (%) | Range |
