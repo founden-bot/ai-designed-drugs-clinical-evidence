@@ -1,0 +1,142 @@
+id,drug,our_label_before,reader_1_label,reader_1_reason,reader_2_label,reader_2_reason,our_label_now
+ab-1015,AB-1015,not_ai,not_ai,Describes engineered cassette design; no AI,unclear,"Describes the construct design, not how it was found",not_ai
+ab-2100,AB-2100,not_ai,not_ai,Bioinformatics and wet-bench target discovery,not_ai,"Bioinformatic and wet-lab antigen discovery, no AI named",not_ai
+abcl575,ABCL575,unclear,unclear,General platform description,unclear,"Describes the company platform, not this drug",unclear
+abcl635,ABCL635,unclear,unclear,Generated using GPCR technologies; no AI named,unclear,"Generated with GPCR technologies, no AI named",unclear
+abs-101,ABS-101,ai_designed,ai_designed,Designed with generative AI platform,ai_designed,Designed and optimised using generative AI platform,ai_designed
+abs-201,ABS-201,ai_designed,ai_designed,AI design to clinic,ai_designed,Moved from AI design to clinic,ai_designed
+ac176,AC176,ai_designed,ai_designed,AI platform advanced the candidate,ai_designed,AI platform advanced discovery of the candidate,ai_designed
+ac676,AC676,ai_designed,ai_designed,AI-empowered platform used to design it,ai_designed,AI-empowered PPI-TAC platform designed the degrader,ai_designed
+ac682,AC682,ai_designed,ai_designed,First program from AI-enabled discovery platform,ai_designed,First program from the AI-enabled platform to enter clinic,ai_designed
+ac699,AC699,unclear,unclear,General company description only,unclear,"Describes the company only, not how this drug was found",unclear
+au-007-imneskibart,AU-007 (Imneskibart),ai_designed,ai_designed,Computationally evolved by machine learning,ai_designed,Computationally evolved by world-class machine learning,ai_designed
+au-409,AU-409,unclear,ai_designed,AI platform discovered the molecule,ai_designed,AI platform that discovered AU-409,ai_target_or_indication
+azd5305-saruparib,AZD5305 (Saruparib),not_ai,physics_simulation,Structure- and property-based design,physics_simulation,"Structure- and property-based design, no AI named",not_ai
+bamlanivimab-abcellera-blaze1,"Bamlanivimab (LY-CoV555 / BLAZE-1, EUA Revoked)",ai_supported_screening,ai_supported_screening,ML ranked antibody screening hits,ai_supported_screening,ML pipelines selected and ranked antibody hits from screen,ai_supported_screening
+baricitinib-actt2-benevolent-repurposing,Baricitinib (ACTT-2 AI Repurposing),ai_target_or_indication,ai_target_or_indication,ML knowledge graph repurposed existing drug,ai_target_or_indication,ML knowledge graph matched existing drug to new disease,ai_target_or_indication
+bbo-10203,BBO-10203,physics_simulation,physics_simulation,Computer-aided drug design platform refined molecules,physics_simulation,"Computer-aided structure-based design refined molecules, no AI",physics_simulation
+bbo-11818,BBO-11818,physics_simulation,physics_simulation,Supercomputing-aided drug design,physics_simulation,"Supercomputing-aided drug design, no AI named",physics_simulation
+bbo-8520,BBO-8520,physics_simulation,physics_simulation,Supercomputing-aided drug design,physics_simulation,"Supercomputing-aided drug design, no AI named",physics_simulation
+bd200,BD200,ai_designed,ai_designed,AI-designed antibody-drug conjugate,ai_designed,AI-designed bispecific antibody-drug conjugate,ai_designed
+bdtx-1535-silevertinib,BDTX-1535 (Silevertinib),ai_target_or_indication,unclear,Algorithm classifies mutations; not how drug was found,ai_target_or_indication,ML predicts which mutations are oncogenic drivers (targets),ai_target_or_indication
+bdtx-189-terminated,BDTX-189,ai_target_or_indication,unclear,Mutation classifier; not how drug was found,ai_target_or_indication,ML predicts oncogenic mutations (targets),ai_target_or_indication
+ben-2001,BEN-2001 (Bavisant),not_ai,unclear,Selection for testing; discovery method not stated,unclear,"Selected for testing, origin not stated",unclear
+ben-2293,BEN-2293,not_ai,not_ai,Legacy product not from target platform,not_ai,Legacy product explicitly not from the target platform,not_ai
+ben-8744,BEN-8744,ai_target_or_indication,ai_target_or_indication,AI platform identified novel target,ai_target_or_indication,AI platform identified PDE10 as target,ai_target_or_indication
+bge-102,BGE-102,not_ai,not_ai,DNA-encoded library screen and binding site work,not_ai,"Found by screening a DNA-encoded library, no AI",not_ai
+bge-105-azelaprag,Azelaprag (BGE-105),not_ai,not_ai,In-licensed from Amgen,not_ai,Patent families exclusively in-licensed from Amgen,not_ai
+bge-117,BGE-117,not_ai,not_ai,Licensed from Taisho,not_ai,Exclusive licence agreement with Taisho,not_ai
+bge-175,BGE-175 (Asapiprant),ai_target_or_indication,ai_target_or_indication,AI analysis identified the target,ai_target_or_indication,AI-driven analysis of omics identified DP1 as target,ai_target_or_indication
+bhb810,BHB810,ai_designed,ai_designed,Engineered with AI antibody design platform,ai_designed,Engineered using AI-powered antibody design platform,ai_designed
+bms-986464-exs4318,BMS-986464 (EXS4318),ai_designed,ai_designed,AI design platform delivered the candidate,ai_designed,AI design platform delivered the balanced candidate,ai_designed
+bnt111,BNT111,not_ai,not_ai,Targets shared antigens; no AI named,unclear,"Vaccine described, no discovery method stated",not_ai
+bnt113,BNT113,not_ai,not_ai,Encodes known viral proteins; no AI,unclear,"Describes the mRNA immunotherapy, no method",not_ai
+bnt116,BNT116,not_ai,not_ai,Fixed shared antigens; no AI,unclear,"Antigen combination described, no discovery method",not_ai
+bnt122-autogene-cevumeran,BNT122 (Autogene Cevumeran),unclear,unclear,Individualised vaccine synthesis; no AI mentioned,unclear,Individualised vaccine described with no AI named,unclear
+bpm31510,BPM31510,ai_target_or_indication,ai_target_or_indication,AI analysis matched compound to deficiency,ai_target_or_indication,AI analysis identified drug as candidate for CoQ10 deficiency,ai_target_or_indication
+bxcl501-igalmi-serenity1,BXCL501 / IGALMI (SERENITY I),ai_target_or_indication,unclear,"General AI platform, mostly immuno-oncology candidates",ai_designed,AI-based platform used in developing IGALMI,ai_target_or_indication
+chm-029,CHM-029,ai_designed,ai_designed,Deep learning platform discovered it,ai_designed,Deep learning models protein-ligand interactions for design,ai_designed
+cly-124,CLY-124,ai_target_or_indication,ai_target_or_indication,AI modelling revealed undiscovered target,ai_target_or_indication,AI modelling revealed the undiscovered target,ai_target_or_indication
+dptx3186,DPTX3186,ai_supported_screening,ai_designed,Discovered using AI/ML platform,ai_designed,Discovered using AI/ML-enabled platform,ai_supported_screening
+dsp-0038,DSP-0038,ai_designed,ai_designed,Created using Exscientia AI technologies,ai_designed,Third molecule created using Exscientia AI,ai_designed
+dsp-1181,DSP-1181,ai_designed,ai_designed,Exscientia AI design platform applied to creation,ai_designed,Exscientia applied its AI platform for drug discovery,ai_designed
+dsp-2342,DSP-2342,ai_designed,ai_designed,Created using AI-driven discovery platform,ai_designed,Created using Exscientia's AI-driven discovery platform,ai_designed
+eik1001,EIK1001,not_ai,not_ai,Refers to in-licensed candidates,not_ai,"Candidates in-licensed, platform instruments mentioned",not_ai
+eik1003,EIK1003 (IMP1734),not_ai,not_ai,Exclusively licensed from IMPACT,not_ai,"Exclusive licence agreement, drug came from IMPACT",not_ai
+eik1004,EIK1004 (IMP1707),not_ai,not_ai,Licensed portfolio invented elsewhere,not_ai,Portfolio licensed from Impact Therapeutics,not_ai
+eik1005,EIK1005,unclear,unclear,Imaging technology platform; no AI named,not_ai,"Optimised with imaging platform, no AI named",unclear
+env-294,ENV-294,ai_supported_screening,ai_designed,"Molecule discovered using AI, then adapted",ai_designed,"Molecule discovered in nature using AI, then adapted",ai_supported_screening
+etx-636,ETX-636,unclear,physics_simulation,Engineered with Kinetic Ensemble structural platform,physics_simulation,"Engineered to fit an allosteric site, structural computation",unclear
+etx-929,ETX-929,unclear,unclear,General company description,unclear,"Describes the company platform, not this drug's origin",unclear
+evx-01,EVX-01,ai_patient_specific,ai_patient_specific,AI platform tailors therapy to each patient's tumour,ai_patient_specific,Personalised therapy designed with AI platform per patient,ai_patient_specific
+evx-02,EVX-02,ai_patient_specific,ai_patient_specific,AI selects neoantigens for personalised vaccine,ai_patient_specific,AI-based platform selects neoantigens for personalised vaccine,ai_patient_specific
+exs21546,EXS21546,ai_designed,ai_designed,Described as AI-designed drug candidate,ai_designed,First AI-designed precision drug candidates,ai_designed
+exs73565,EXS73565,physics_simulation,physics_simulation,"Physics-based modelling leads, with AI hotspot analysis",physics_simulation,Physics-based modelling leads; AI hotspot analysis supports,physics_simulation
+fmc-242,FMC-242,ai_supported_screening,ai_designed,Discovered with chemoproteomics and AI platform,ai_designed,Discovered using covalent platform powered by AI,ai_supported_screening
+fmc-376,FMC-376,ai_supported_screening,unclear,General platform description,ai_target_or_indication,ML used to unlock disease-causing protein targets,ai_supported_screening
+fog-001,FOG-001,unclear,unclear,General platform description,unclear,"Describes the platform in general, not this drug",unclear
+gb-0669,GB-0669,ai_designed,ai_designed,Generative AI optimised the molecule,ai_designed,Generative AI platform optimised the molecule,ai_designed
+gb-0895,GB-0895,ai_designed,unclear,Computationally engineered; AI not specified,physics_simulation,"Computationally engineered protein, no AI named",ai_designed
+gb-4362,GB-4362,ai_designed,unclear,Optimization modules; AI not stated,not_ai,"Engineered with platform modules, no AI named",ai_designed
+gb-5267,GB-5267,ai_designed,unclear,Engineered using Generate Platform; AI not named,not_ai,"Engineered on a named platform, no AI stated",ai_designed
+gb-7624,GB-7624,ai_designed,unclear,Generated a candidate; method and AI not stated,unclear,"Generated a candidate, method not stated",ai_designed
+gritstone-granite-grt-c901,GRANITE (GRT-C901 / GRT-R902),ai_patient_specific,ai_patient_specific,Platform predicts patient-specific tumour antigens,ai_patient_specific,EDGE platform predicts patient-specific tumour neoantigens,ai_patient_specific
+gsbr-1290-aleniglipron,GSBR-1290 (Aleniglipron),physics_simulation,physics_simulation,Structure-based drug discovery platform,physics_simulation,Designed through structure-based drug discovery platform,physics_simulation
+hlx-0201,HLX-0201,ai_target_or_indication,unclear,AI contracts for disease; molecule origin unstated,ai_target_or_indication,AI technology applied to Fragile X indication,ai_target_or_indication
+hlx-1502,HLX-1502,ai_target_or_indication,ai_designed,Discovered using AI platform,ai_designed,Discovered using Healx's proprietary AI platform,ai_target_or_indication
+htx-001,HTX-001,not_ai,unclear,"About earlier target discovery, not drug",not_ai,"Discovered by a person in 2017, no AI",not_ai
+iam1363,IAM1363,ai_designed,ai_designed,AI-designed treatment,ai_designed,AI-designed treatment for HER2-driven cancers,ai_designed
+iam217,IAM217,ai_designed,ai_designed,AI superintelligence platform developed it,ai_designed,AI platform with NeuralPLexer structural insights,ai_designed
+ism3091-xl309,ISM3091 (XL309),ai_designed,ai_designed,Made possible by generative AI platform,ai_designed,Made possible by generative AI platform Chemistry42,ai_designed
+ism3412,ISM3412,ai_designed,ai_designed,Designed with generative AI platform,ai_designed,Designed with generative AI platform,ai_designed
+ism4808,ISM4808,ai_designed,ai_designed,Chemistry42 engine empowered the novel structure,not_ai,"Engine-designed in 12 months, no AI named",ai_designed
+ism5411,ISM5411,ai_designed,ai_designed,Generative chemistry engine designed inhibitors,ai_designed,Designed with generative chemistry engine,ai_designed
+ism5939,ISM5939,ai_designed,ai_designed,Generative AI platform facilitated design,ai_designed,Generative chemistry AI-based platform designed the inhibitor,ai_designed
+ism6331,ISM6331,ai_designed,ai_designed,Chemistry42 guided design,physics_simulation,Structure-based drug design strategy guided the design,ai_designed
+ism8207,ISM8207,ai_designed,ai_designed,Generative AI platform designed compound,ai_designed,Compound designed with generative AI-driven platform,ai_designed
+ism8969,ISM8969,ai_designed,ai_designed,AI-empowered inhibitor,ai_designed,AI-empowered potential best-in-class inhibitor,ai_designed
+ism9528-insilico,ISM9528 (Insilico Early Ph1),ai_designed,ai_designed,AI generation cycles produced lead,ai_designed,Lead selected after iterative AI generation cycles,ai_designed
+juv-161,JUV-161,ai_supported_screening,ai_designed,Discovered using platform combining AI and biology,ai_designed,Discovered using a platform that combines artificial intelligence,ai_supported_screening
+lp-184,LP-184,ai_target_or_indication,unclear,"Biomarker signature, not how drug was found",unclear,"Biomarker signature for sensitivity, not discovery",ai_target_or_indication
+lp-284,LP-284,not_ai,not_ai,Natural-derived stereoisomer; no AI,unclear,"Natural-product origin, no discovery method stated",not_ai
+lp-300,LP-300,ai_target_or_indication,unclear,"AI mines biomarkers, not drug discovery",unclear,"Platform insights on biomarkers, not discovery",ai_target_or_indication
+mdr-001,MDR-001,ai_designed,ai_designed,Developed using AI platform,ai_designed,Developed using the Molecule Pro AI platform,ai_designed
+morf-057,MORF-057,physics_simulation,not_ai,Conventional characterisation and design,not_ai,"Compounds identified and pursued, no AI named",physics_simulation
+mrt-2359,MRT-2359,ai_supported_screening,unclear,Identified using QuEEN; AI not named,not_ai,"Identified using a platform, no AI named",ai_supported_screening
+mrt-6160,MRT-6160,ai_supported_screening,unclear,QuEEN platform unveiled degron; AI unnamed,not_ai,"Degron unveiled through QuEEN platform, no AI named",ai_supported_screening
+mrt-8102,MRT-8102,ai_supported_screening,unclear,QuEEN platform; AI not named,not_ai,"Platform application named, no AI stated",ai_supported_screening
+ndi-101150,NDI-101150,not_ai,physics_simulation,"Structure-guided drug design, no AI",physics_simulation,"Structure-guided design of the inhibitor, no AI named",not_ai
+ndi-219216,NDI-219216,not_ai,physics_simulation,Structure-based drug design,physics_simulation,"Structure-based drug design, no AI named",not_ai
+necvax-neo1,NECVAX-NEO1,ai_patient_specific,ai_patient_specific,AI predicts patient-specific neoepitopes,ai_patient_specific,AI prediction of patient-specific neoepitopes,ai_patient_specific
+nl-201-neoleukin-de-novo,"NL-201 (Neoleukin-2/15, Terminated De Novo)",physics_simulation,physics_simulation,De novo computational protein design,physics_simulation,"Computational de novo protein design, no AI named",physics_simulation
+nx-13,NX-13 (ABBV-113),ai_target_or_indication,ai_target_or_indication,AI characterised target; development also credited,ai_designed,AI and computational modelling instrumental in NX-13 development,ai_target_or_indication
+nx-1607-cblb,NX-1607 (Oral CBL-B Inhibitor),not_ai,physics_simulation,Structure-based drug design,physics_simulation,Structure-based drug design with E3 ligase expertise,not_ai
+nx-2127,NX-2127,not_ai,not_ai,"Discovery described, no AI",unclear,"Discovery and mechanism described, no method named",not_ai
+nx-5948-bexobrutideg,NX-5948 (Bexobrutideg),not_ai,not_ai,"Discovery described, no AI",unclear,"Discovery described, no method named",not_ai
+od-07656,OD-07656,unclear,unclear,"Platform capabilities, unspecified",not_ai,"Discovered by platform capabilities, no AI named",unclear
+okn4395,OKN4395,ai_target_or_indication,ai_target_or_indication,AI engines discovered the target biology,ai_target_or_indication,AI engines discovered EP2/EP4 biology as the target,ai_target_or_indication
+opl-0301,OPL-0301,not_ai,not_ai,Says it was in-licensed,not_ai,Sentence says the drug was in-licensed,not_ai
+opl-0401,OPL-0401,not_ai,not_ai,Platform not used in discovery,not_ai,"Explicitly did not use platform in discovery, no AI",not_ai
+pep08,PEP08,ai_designed,ai_designed,Physics and AI models optimised it,ai_designed,Optimised using combined physics and AI models,ai_designed
+rec-1245,REC-1245,ai_supported_screening,unclear,Phenomics platform for SAR; no AI named,not_ai,"Phenomics-based SAR synthesis, no AI named",ai_supported_screening
+rec-2282,REC-2282,ai_supported_screening,not_ai,"Phenotypic screen, no AI",not_ai,"Brute-force phenotypic screen, no AI",ai_supported_screening
+rec-3964,REC-3964,ai_supported_screening,not_ai,"Phenomics screening approach, no AI",not_ai,"Brute-force phenomics approach, no AI",ai_supported_screening
+rec-4539,REC-4539 (EXS74539),ai_designed,ai_designed,3D generative algorithms designed it,ai_designed,Designed with 3D generative algorithms and active learning,ai_designed
+rec-4881-fap,REC-4881 (FAP),ai_supported_screening,not_ai,"Phenotypic screening, no AI",not_ai,"High-content phenotypic screen, no AI",ai_supported_screening
+rec-4881-solid-tumors,REC-4881 (Solid Tumors),ai_supported_screening,not_ai,"Phenotypic screen, no AI",not_ai,"Phenotypic screen result, no AI named",ai_supported_screening
+rec-617-cdk7,REC-617 (GTAEXS-617),ai_designed,ai_designed,Generative AI optimised molecule design,ai_designed,Generative AI and active learning optimised the design,ai_designed
+rec-7735,REC-7735,unclear,ai_designed,Precision designed using Recursion OS platform,not_ai,"Precision designed on a named platform, no AI stated",ai_designed
+rec-994,REC-994,ai_supported_screening,not_ai,High-throughput microscopy screen of known compounds,not_ai,"Fluorescent screen of known compounds, no AI",ai_supported_screening
+rentosertib-ins018-055,INS018_055 (Rentosertib),ai_designed,ai_designed,AI generated the molecule and found target,ai_designed,AI-driven methodology generated the small-molecule inhibitor,ai_designed
+rly-1971,RLY-1971 (Migoprotafib),unclear,not_ai,Co-developed with D. E. Shaw; no AI,unclear,"Describes IP co-ownership, not how it was found",unclear
+rly-2608,RLY-2608,physics_simulation,physics_simulation,"Molecular dynamics, then library screen",physics_simulation,Molecular dynamics and cryo-EM explained the allosteric network,physics_simulation
+rly-4008-lirafugratinib,RLY-4008 / Lirafugratinib (LYRFIGTU),physics_simulation,physics_simulation,Molecular dynamics simulations identified differences,physics_simulation,Molecular dynamics simulations identified the differential motion,physics_simulation
+rly-5836,RLY-5836,not_ai,physics_simulation,Developed leveraging structural understanding of target,unclear,"Structural understanding cited, no method or computation named",not_ai
+rly-8161,RLY-8161,unclear,unclear,Dynamo platform; method not stated,not_ai,"Discovered via Dynamo platform, no AI named",unclear
+rtx-117,RTX-117,ai_designed,ai_designed,Discovered using AI platform,ai_designed,Discovered using VoyageR AI platform,ai_designed
+sar447971-irak4-degrader,SAR447971 (Next-Gen IRAK4 Degrader),unclear,not_ai,Discovered by Kymera; no AI,not_ai,"Kymera discovered it through preclinical studies, no AI",unclear
+sgr-1505,SGR-1505,physics_simulation,physics_simulation,Physics-based modelling with machine learning,physics_simulation,"Physics-based modelling leads, with machine learning added",physics_simulation
+sgr-2921,SGR-2921,physics_simulation,unclear,Digital platform; method not specified,not_ai,"Digital platform chemical exploration, no AI named",physics_simulation
+sgr-3515,SGR-3515,physics_simulation,physics_simulation,"FEP+ physics calculations, with machine learning assisting",physics_simulation,"FEP+ calculations lead the affinity evaluation, with ML added",physics_simulation
+sigx1094r,SIGX1094R,ai_designed,ai_designed,Discovered using AI technologies,ai_designed,Discovered through artificial intelligence technologies,ai_designed
+stx-478-tersolisib,STX-478 / Tersolisib (LY4064809),not_ai,not_ai,Affinity selection mass spectrometry screen,not_ai,"Found by affinity selection mass spectrometry screen, no AI",not_ai
+stx-721,STX-721 (PFL-721),not_ai,physics_simulation,Crystal structures and protein dynamics guided design,unclear,"Crystal structures and design, no computation named",not_ai
+tak-279-zasocitinib,TAK-279 (Zasocitinib / NDI-034858),physics_simulation,physics_simulation,FEP+ physics-based predictions optimised series,physics_simulation,Computational physics-based predictions optimised the series,physics_simulation
+tg4050,TG4050,ai_patient_specific,ai_patient_specific,Prediction system selects patient neoantigens,ai_patient_specific,Patient-specific neoantigens selected by prediction system,ai_patient_specific
+tln-121,TLN-121,unclear,not_ai,Internally discovered; no AI named,unclear,"Internally discovered, no method stated",unclear
+tln-372,TLN-372,unclear,unclear,Describes properties only,unclear,"Novel chemistry described, method not stated",unclear
+tng260,TNG260,not_ai,not_ai,CRISPR screen found target,not_ai,"In vivo CRISPR screen identified target, no AI",not_ai
+tng348,TNG348,not_ai,not_ai,CRISPR screen identified target,not_ai,"Target found by CRISPR screens, no AI",not_ai
+tng456,TNG456,not_ai,not_ai,Discovery described without any AI,unclear,Discovery described without naming a method,not_ai
+tng462,TNG462 (Vopimetostat),not_ai,not_ai,Describes discovery without naming AI,unclear,Discovery described without naming a method,not_ai
+tng908,TNG908,not_ai,unclear,Describes activity and properties only,unclear,"Properties described, discovery method not stated",not_ai
+tune-401,TUNE-401,not_ai,unclear,TEMPO platform; AI not named,not_ai,"Developed using TEMPO platform, no AI named",not_ai
+vent-02,VENT-02,unclear,unclear,General proprietary platform,unclear,"Company pipeline described, no discovery method for this drug",unclear
+vent-03,VENT-03,physics_simulation,ai_designed,Machine learning with physics enabled design,ai_designed,ML with physics gave insights that enabled the design,physics_simulation
+vrg50635,VRG50635,ai_target_or_indication,ai_target_or_indication,AI platform discovered the target,ai_target_or_indication,AI-powered platform discovered the PIKfyve target,ai_target_or_indication
+vtx2735,VTX2735,unclear,unclear,General capabilities,unclear,"Describes company infrastructure, not this drug",unclear
+vtx3232,VTX3232 (LY5625573),unclear,unclear,General process and timeline,unclear,"Describes development approach, not how this drug was found",unclear
+vtx958,VTX958,unclear,not_ai,Rational and empirical design; no AI,not_ai,"Lead optimisation by rational and empirical design, no AI",not_ai
+vvd-130850-terminated,VVD-130850,not_ai,not_ai,"Chemoproteomics platform, no AI",not_ai,"Chemoproteomics platform, no AI named",not_ai
+vvd-133214-wrn,VVD-133214 (RO7589831),not_ai,not_ai,Chemoproteomics-enabled discovery,not_ai,"Chemoproteomics-enabled discovery, no AI named",not_ai
+vvd-159642-ras-pi3ka,VVD-159642,not_ai,not_ai,"Chemoproteomics platform, no AI",not_ai,"From a chemoproteomics platform, no AI named",not_ai

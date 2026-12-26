@@ -10,7 +10,7 @@
 141 drugs in human trials that are linked to AI, each with **the sentence from its own source that says what AI did**, the
 address of that source, and its ClinicalTrials.gov record.
 
-**AI designed the molecule in 37 of the 141.** None of those 37 is approved. 3 are in Phase 3, 9 in Phase 2, 20 in Phase 1
+**AI designed the molecule in 38 of the 141.** None of those 38 is approved. 3 are in Phase 3, 10 in Phase 2, 20 in Phase 1
 and 5 were stopped. One, rentosertib, has results posted on ClinicalTrials.gov
 ([NCT05938920](https://clinicaltrials.gov/study/NCT05938920)). Registry data read on 2026-12-26.
 
@@ -21,21 +21,39 @@ from a screen, or running physics simulations. This dataset keeps them apart, so
 
 | `ai_role` | Group | Meaning | Drugs |
 |---|---|---|---|
-| `ai_designed` | AI designed the molecule | The source says AI designed or optimised the molecule, or that it came from the company's AI design platform. | 37 |
-| `ai_target_or_indication` | AI chose the target or disease | AI picked the biological target, or matched an existing drug to a disease. The molecule came from elsewhere. | 15 |
+| `ai_designed` | AI designed the molecule | The source says AI designed or optimised the molecule, or that it came from the company's AI design platform. | 38 |
+| `ai_target_or_indication` | AI chose the target or disease | AI picked the biological target, or matched an existing drug to a disease. The molecule came from elsewhere. | 16 |
 | `ai_supported_screening` | AI read the screen | The drug came out of a laboratory screen that machine learning ranked or read. | 15 |
 | `ai_patient_specific` | AI picks each patient's targets | AI selects the tumour markers for each patient's own vaccine. | 5 |
-| `physics_simulation` | Physics simulation | The source credits physics-based simulation or structure-based computation, not AI. | 14 |
-| `unclear` | Source does not say | The source does not say how this drug was found, or only describes the company in general. | 20 |
-| `not_ai` | No AI in the source | The source describes how the drug was found and names no AI, or says it was licensed in. | 35 |
+| `physics_simulation` | Physics simulation | The source credits physics-based simulation. Machine learning may have helped, but the source does not say it designed the molecule. | 14 |
+| `unclear` | Source does not say | The source does not say how this drug was found, or only describes the company in general. | 18 |
+| `not_ai` | No AI in the source | The source describes how the drug was found and names no AI, or says it was licensed in. Structure-guided chemistry counts here. | 35 |
 
-## The 37 drugs AI designed
+## A second reading
+
+On 26 December 2026 two other AI models (Claude Sonnet 5.6 and Claude Haiku 5.5) labelled all 141 drugs from the quoted
+sentence alone, without seeing our labels. Both come from the same maker as the model that made our labels, so they may
+share its blind spots. No person has labelled the list independently yet.
+
+| Question | Reader 1 agreed with us | Reader 2 agreed with us | The readers agreed with each other |
+|---|---|---|---|
+| Did AI design the molecule, yes or no? | 129 of 141 | 126 of 141 | 136 of 141 |
+| Which of the seven groups? | 96 of 141 (kappa 0.61) | 88 of 141 (kappa 0.54) | 106 of 141 (kappa 0.68) |
+
+We then read the disputed sources again, changed four labels (REC-7735, AU-409, BEN-2001 and VTX958) and replaced ten quotes
+with ones that say it outright. On the yes or no question 16 drugs were in dispute, and two causes explain 12 of them. Six
+sources say only that AI "discovered" or predicted the drug: that counts as designed only when the AI designs molecules, and not when
+it searched a library or found a use for an existing drug. Six quotes named the company's platform without the word AI: two now have a
+clearer quote, and GB-4362, GB-7624, ISM4808 and ISM6331 still read that way.
+`data/second_reading.csv` holds every label of both readers with their reasons.
+
+## The 38 drugs AI designed
 
 The drug name links to the source that says so. The status links to the trial.
 
 | Drug | Organization | Target | Disease | Phase | Trial status |
 |---|---|---|---|---|---|
-| [GB-0895](https://www.sec.gov/Archives/edgar/data/2100782/000119312526083190/generate_bio_424b4.htm) | Generate:Biomedicines | TSLP | Severe Uncontrolled Asthma | 3 | [Recruiting](https://clinicaltrials.gov/study/NCT07276724) |
+| [GB-0895](https://www.prnewswire.com/apac/news-releases/generatebiomedicines-to-initiate-global-phase-3-studies-of-gb-0895-a-long-acting-anti-tslp-antibody-for-severe-asthma-engineered-with-ai-302628300.html) | Generate:Biomedicines | TSLP | Severe Uncontrolled Asthma | 3 | [Recruiting](https://clinicaltrials.gov/study/NCT07276724) |
 | [INS018_055 (Rentosertib)](https://europepmc.org/article/MED/38459338) | Insilico Medicine | TNIK | Idiopathic Pulmonary Fibrosis | 3 | [Recruiting](https://clinicaltrials.gov/study/NCT07687459) |
 | [MDR-001](https://www.santelog.com/actualites-sante-nasdaq/mindrank-initiates-phase-iii-mobile-trial-mdr-001-oral-glp-1ra-small) | MindRank AI | GLP-1R | Overweight & Obesity | 3 | [Not yet recruiting](https://clinicaltrials.gov/study/NCT07274137) |
 | [ABS-201](https://lite.aol.com/tech/story/0022/20260324/9677611.htm) | Absci | PRLR | Androgenetic Alopecia | 1/2 | [Recruiting](https://clinicaltrials.gov/study/NCT07317544) |
@@ -47,6 +65,7 @@ The drug name links to the source that says so. The status links to the trial.
 | [ISM5411](https://www.eurekalert.org/news-releases/1067877) | Insilico Medicine | PHD | Ulcerative Colitis | 2 | [Recruiting](https://clinicaltrials.gov/study/NCT07265570) |
 | [ISM6331](https://www.eurekalert.org/news-releases/1071279) | Insilico Medicine | TEAD1-4 | Malignant Mesothelioma and NF2-Deficient Solid Tumors | 1/2 | [Recruiting](https://clinicaltrials.gov/study/NCT06566079) |
 | [REC-617 (GTAEXS-617)](https://www.sec.gov/Archives/edgar/data/1601830/000160183026000039/rxrx-20251231.htm) | Recursion Pharmaceuticals | CDK7 | Head and Neck Squamous Cell Carcinoma and Pancreatic Cancer | 1/2 | [Running, enrollment closed](https://clinicaltrials.gov/study/NCT05985655) |
+| [REC-7735](https://finviz.com/news/377333/recursion-reports-second-quarter-financial-results-genentech-options-first-neuroscience-target-into-early-discovery-program) | Recursion Pharmaceuticals | PI3Kalpha H1047R | PIK3CA-H1047R Solid Tumors | 1/2 | [Recruiting](https://clinicaltrials.gov/study/NCT07819136) |
 | [ABS-101](https://finviz.com/news/56444/absci-announces-first-participants-dosed-in-phase-1-clinical-trial-of-abs-101-a-potential-best-in-class-anti-tl1a-antibody-for-the-treatment-of-inflammatory-bowel-disease) | Absci | TL1A | Inflammatory bowel disease | 1 | No U.S. record |
 | [AC676](https://www.biospace.com/accutar-biotechnology-announces-first-patient-dosed-with-ac0676-in-phase-1-study-in-patients-with-relapsed-refractory-b-cell-malignancies) | Accutar Biotechnology | BTK | Relapsed or Refractory B-Cell Malignancies | 1 | [Recruiting](https://clinicaltrials.gov/study/NCT05780034) |
 | [BD200](https://www.biopharminternational.com/view/fda-clears-ind-for-biolojic-s-bd200-the-first-ai-designed-multibody-adc-to-enter-clinical-trials) | Biolojic Design | Trop2 and Nectin-4 | Advanced or Metastatic Solid Tumors | 1 | [Not yet recruiting](https://clinicaltrials.gov/study/NCT07797907) |
@@ -55,7 +74,7 @@ The drug name links to the source that says so. The status links to the trial.
 | [DSP-2342](https://www.biospace.com/exscientia-announces-sixth-molecule-created-through-generative-ai-platform-to-enter-clinical-stage) | Sumitomo Pharma | 5-HT2A and 5-HT7 | Psychiatric disease | 2 | [Not yet recruiting](https://clinicaltrials.gov/study/NCT07850102) |
 | [GB-0669](https://generatebiomedicines.com/news/from-computer-to-clinic-how-ai-unlocked-the-potential-of-gb-0669) | Generate:Biomedicines | SARS-CoV-2 Spike S2 Stem Helix | COVID-19 Prophylaxis / Neutralization | 1 | [Completed](https://clinicaltrials.gov/study/NCT07050511) |
 | [GB-4362](https://www.sec.gov/Archives/edgar/data/2100782/000119312526083190/generate_bio_424b4.htm) | Generate:Biomedicines | Free MMAE | Advanced / Metastatic Urothelial Cancer | 1 | [Recruiting](https://clinicaltrials.gov/study/NCT07484022) |
-| [GB-5267](https://www.sec.gov/Archives/edgar/data/2100782/000119312526083190/generate_bio_424b4.htm) | Generate:Biomedicines | MUC16 + IL-18 armor | Platinum-Resistant Ovarian, Peritoneal, and Fallopian Tube Cancer | 1 | [Recruiting](https://clinicaltrials.gov/study/NCT07489287) |
+| [GB-5267](https://finviz.com/news/397557/roswell-park-generate-biomedicines-launch-exclusive-clinical-trial-of-armored-car-t-therapy-for-ovarian-cancer) | Generate:Biomedicines | MUC16 + IL-18 armor | Platinum-Resistant Ovarian, Peritoneal, and Fallopian Tube Cancer | 1 | [Recruiting](https://clinicaltrials.gov/study/NCT07489287) |
 | [GB-7624](https://www.sec.gov/Archives/edgar/data/2100782/000119312526083190/generate_bio_424b4.htm) | Generate:Biomedicines | IL-13 | Atopic Dermatitis | 1 | [Completed](https://clinicaltrials.gov/study/NCT06920693) |
 | [ISM3091 (XL309)](https://www.eurekalert.org/news-releases/1001406) | Insilico Medicine | USP1 | BRCA-Mutant / HRD Advanced Solid Tumors | 1 | [Running, enrollment closed](https://clinicaltrials.gov/study/NCT05932862) |
 | [ISM4808](https://www.eurekalert.org/news-releases/1109468) | Insilico Medicine | PHD | Anemia of Chronic Kidney Disease | 1 | [Not yet recruiting](https://clinicaltrials.gov/study/NCT07415304) |
@@ -76,6 +95,7 @@ The drug name links to the source that says so. The status links to the trial.
 ## Files
 
 - `data/ai_role_of_drugs.csv` and `data/ai_role_of_drugs.json`: the same 141 records.
+- `data/second_reading.csv`: what each of the two readers answered for each drug, and why.
 - `verify.py`: checks every quote against its source page, and every trial against ClinicalTrials.gov. No packages needed.
 
 ```bash
@@ -127,7 +147,7 @@ Found a mistake or a missing drug? [Open an issue](https://github.com/founden-bo
 
 ## Cite
 
-> NewScience (2026). *What AI did for each drug in human trials* (version 1.0.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25650586
+> NewScience (2026). *What AI did for each drug in human trials* (version 1.1.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25650585
 
 ## Licence
 

@@ -1,6 +1,6 @@
 # Reproducible Primary-Source Clinical Evidence Audit Protocol for AI-Designed Drug Candidates
 
-**Version:** 1.3.1 (2026-12-26)
+**Version:** 1.3.2 (2026-12-26)
 **Maintainer:** NewScience (https://newscience.ac)
 **Permanent Archive DOIs:**
 - Clinical Drug AI Attribution (141 Drugs): `10.5281/zenodo.25650586`
@@ -56,7 +56,7 @@ This protocol defines a reproducible, primary-source workflow for separating tho
    python3 scripts/reproduce_scoreboard.py
    ```
 3. Distinguish between Phase 1/2/3 enrollment counts and posted human clinical outcome tables (`resultsSection`). As of 2026-12-26:
-   - **AI Molecular Design Attribution:** 37 of 141 AI-linked drugs have primary-source evidence of AI molecular design (0 FDA-approved, 3 Phase 3, 9 Phase 2, 20 Phase 1, 5 terminated, and 1 with posted ClinicalTrials.gov human results: rentosertib / NCT05938920).
+   - **AI Molecular Design Attribution:** 38 of 141 AI-linked drugs have primary-source evidence of AI molecular design (0 FDA-approved, 3 Phase 3, 10 Phase 2, 20 Phase 1, 5 terminated, and 1 with posted ClinicalTrials.gov human results: rentosertib / NCT05938920).
    - **Modality-Matched SAE Baselines (414 Posted Trials):** Median active-arm SAE rates span Small Molecules (24.1%, n=181), Antibodies & ADCs (18.4%, n=117), RNA & Oligos (18.4%, n=44), Gene/CRISPR/Cell (45.5%, n=25), Clinical AI SaMD (3.5%, n=10), and Peptides/Vaccines (16.3%, n=35). These are raw medians, not adjusted for disease or line of therapy (`GET https://newscience.ac/api/v1/outcomes`).
    - **Terminated Trials Audit:** 108 permanently archived terminated programs (67 with verbatim sponsor `whyStopped` disclosures; `GET https://newscience.ac/api/v1/terminated`, `https://newscience.ac/terminated`).
 

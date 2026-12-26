@@ -22,7 +22,8 @@ import unicodedata
 import urllib.parse
 import urllib.request
 
-DATA = pathlib.Path(__file__).parent / "data" / "ai_role_of_drugs.csv"
+HERE = pathlib.Path(__file__).parent
+DATA = next((p for p in (HERE / "data" / "ai_role_of_drugs.csv", HERE / "ai_role_of_drugs.csv") if p.exists()), HERE / "ai_role_of_drugs.csv")
 AGENT = "Mozilla/5.0 (compatible; dataset-verify/1.0)"
 
 
