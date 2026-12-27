@@ -442,7 +442,7 @@
       "total_enrolled": 495,
       "has_posted_results": true,
       "why_stopped": "Sponsor assessed all endpoints and collected Overall Survival data for another two years following the primary completion date of 03Feb2021.",
-      "active_sae_pct": 50.4,
+      "active_sae_pct": 43.4,
       "measured_outcomes_summary": "FDA forced final withdrawal Feb 23, 2024. Posted Phase 3 OCEAN results (NCT03151811, N=495; Lancet Haematol 2022 PMID:35032434) met marginal PFS (6.8 vs 4.9 mo) yet posted an adverse overall survival hazard ratio (HR 1.104; median OS 19.8 vs 25.0 mo).",
       "program_url": "https://newscience.ac/programs/melflufen-pepaxto-ocean-withdrawn"
     },
@@ -463,7 +463,7 @@
       "total_enrolled": 457,
       "has_posted_results": true,
       "why_stopped": "Study was terminated during Open Label Extension period because analyses of placebo-controlled Blinded portion of study did not show any evidence of clinical efficacy or modulation of accumulation of tau PET signal at any of the doses studied.",
-      "active_sae_pct": 4.7,
+      "active_sae_pct": 12.9,
       "measured_outcomes_summary": "TERMINATED in Phase 2 (NCT03289143, N=457; JAMA Neurology 2022 PMID:35696185, 158+ citations): posted CDR-SB change showed no slowing of clinical decline at 1,500 mg, 4,500 mg, or 8,100 mg vs placebo.",
       "program_url": "https://newscience.ac/programs/semorinemab-tauriel-tau"
     },
@@ -589,7 +589,7 @@
       "total_enrolled": 222,
       "has_posted_results": true,
       "why_stopped": "Business Decision",
-      "active_sae_pct": 3,
+      "active_sae_pct": 2.2,
       "measured_outcomes_summary": "Terminated in Phase 2 plaque psoriasis (NCT05655299, N=222; posted ClinicalTrials.gov resultsSection tables; stopped due to business decision after failing to reach target efficacy bar against competing oral TYK2 benchmarks) and Phase 2 Crohn disease (NCT05688852, N=107).",
       "program_url": "https://newscience.ac/programs/vtx958"
     },
@@ -799,7 +799,7 @@
       "total_enrolled": 81,
       "has_posted_results": true,
       "why_stopped": "Sponsor Decision\\_Not Safety Related",
-      "active_sae_pct": 5.6,
+      "active_sae_pct": 6.1,
       "measured_outcomes_summary": "AbbVie stopped the Phase 2 trial (NCT05785715, 81 participants) in May 2025 by its own decision, not for safety. Results were posted in June 2026.",
       "program_url": "https://newscience.ac/programs/nx-13"
     },
@@ -1282,7 +1282,7 @@
       "total_enrolled": 6,
       "has_posted_results": true,
       "why_stopped": "Pivoting to an allogeneic version of this program currently in preclinical development.",
-      "active_sae_pct": 0,
+      "active_sae_pct": 100,
       "measured_outcomes_summary": "Terminated Phase 1/2a AML trial (NCT05066165, N=6 enrolled, posted CT.gov results): 0 DLTs and 0 objective tumor responses in 2 evaluable dosed patients (SAEs: 0/1 Arm 1, 1/1 Arm 2). Verbatim whyStopped: \"Pivoting to an allogeneic version of this program currently in preclinical development.\"",
       "program_url": "https://newscience.ac/programs/ntla-5001"
     },

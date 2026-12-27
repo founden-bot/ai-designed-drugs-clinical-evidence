@@ -1,0 +1,7 @@
+kind_of_drug,trials,middle_percent,lowest_percent,highest_percent,cancer_trials,cancer_middle_percent,other_trials,other_middle_percent
+Pills and other small molecules,194,24.7,0,88.5,80,39.8,114,10.8
+Antibody drugs,119,18.4,0,82.9,46,47.1,73,11
+RNA drugs and vaccines,38,18,0,76.3,4,31.9,34,15.9
+"Gene editing, gene and cell therapy",24,46.9,9.7,100,9,47.1,15,45.5
+Medical AI tools and tests,9,3.8,0,43.5,3,3.3,6,6.7
+"Peptides, proteins and other",29,16.3,0,52.5,9,36.9,20,9.8

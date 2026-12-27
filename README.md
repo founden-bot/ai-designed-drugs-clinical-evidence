@@ -256,7 +256,7 @@ Additional interactive web tools on NewScience:
 - **40 Head-to-Head Bio-ML Model Comparisons (AlphaFold 3 vs Boltz-2, RFdiffusion vs BindCraft, scGPT vs Geneformer, etc.):** https://newscience.ac/compare
 - **Terminated & Stopped Clinical Trials Postmortem Database (108 trials, 67 verbatim `whyStopped`):** https://newscience.ac/terminated (`GET https://newscience.ac/api/v1/terminated`)
 - **Therapeutic Area Clinical Pipelines (6 disease areas):** https://newscience.ac/areas
-- **Drug Modality Active-Arm SAE Safety Benchmarks (412 posted trials):** https://newscience.ac/modalities
+- **Serious health problems by kind of drug (413 trials):** https://newscience.ac/modalities
 - **The same tests with 40 comparison tables:** https://github.com/founden-bot/ai-biology-benchmark-audits
 
 You can also run the standalone CLI without installing anything:
@@ -270,25 +270,25 @@ python3 scripts/newscience_cli.py dossier rly-4008-lirafugratinib --markdown
 ```
 
 
-### Posted Human Outcomes & Drug Modality SAE Benchmarks (`outcomes/`, DOI: `10.5281/zenodo.25657711`)
-
 ### 177 Head-to-Head Biological Target & Pathway Clinical Clusters (`targets/`, DOI: `10.5281/zenodo.25658864`)
 
 Compare AI-originated, computational programmable, and FDA-approved drugs side-by-side on the exact same molecular target (177 target clusters, 732 target-program mappings across TYK2, FGFR2, PIK3CA, KRAS, GLP-1R/GIPR, NLRP3, PRMT5-MTA, HER2, EGFR, BTK, and PD-1/PD-L1). Re-verify live against ClinicalTrials.gov v2: `python3 targets/verify_targets.py --cluster tyk2`. Interactive Target Atlas: https://newscience.ac/targets | Permanent Zenodo archive: https://doi.org/10.5281/zenodo.25658864.
 
+### How often people in 413 drug trials had a serious health problem (`outcomes/`, DOI: `10.5281/zenodo.25689417`)
 
-Empirical active-arm Serious Adverse Event (SAE) baselines across **414 clinical trials with canonical posted ClinicalTrials.gov `resultsSection` tables** and **326 active U.S. FDA approvals/clearances** (live API: `GET https://newscience.ac/api/v1/outcomes`, interactive: https://newscience.ac/outcomes):
+For each drug: how many people got it in a trial with posted results, and how many of them had a serious health problem during that trial (a "serious adverse event"). Live list: https://newscience.ac/outcomes
 
-| Therapeutic Modality | Posted Trials | Trials with SAE | Median Arm SAE (%) | Range |
+| Kind of drug | Trials | Middle | Cancer (trials) | Other diseases (trials) |
 |---|---:|---:|---:|---:|
-| Small Molecules | 181 | 181 | 24.1% | 0.0% to 88.5% |
-| Antibodies & ADCs | 117 | 117 | 18.4% | 0.0% to 82.9% |
-| RNA & Oligos | 44 | 44 | 18.4% | 0.0% to 76.3% |
-| Gene, CRISPR & Cell | 25 | 25 | 45.5% | 0.0% to 79.7% |
-| Clinical AI & Diagnostics (SaMD) | 11 | 10 | 3.5% | 0.0% to 43.5% |
-| Peptides, Vaccines & Other | 35 | 35 | 16.3% | 0.0% to 52.5% |
+| Gene editing, gene and cell therapy | 24 | 46.9% | 47.1% (9) | 45.5% (15) |
+| Pills and other small molecules | 194 | 24.7% | 39.8% (80) | 10.8% (114) |
+| Antibody drugs | 119 | 18.4% | 47.1% (46) | 11.0% (73) |
+| RNA drugs and vaccines | 38 | 18.0% | 31.9% (4) | 15.9% (34) |
+| Peptides, proteins and other | 29 | 16.3% | 36.9% (9) | 9.8% (20) |
+| Medical AI tools and tests | 9 | 3.8% | 3.3% (3) | 6.7% (6) |
 
-Re-verify live against ClinicalTrials.gov v2: `python3 outcomes/verify_outcomes.py --sample 10`. Permanent Zenodo archive: https://doi.org/10.5281/zenodo.25657711.
+**Corrected on 27 December 2026.** The earlier files listed the highest percentage of any group in a trial, and for dozens of drugs that was the group on placebo or on the comparison drug. These list the largest group that got the drug, in the part of the trial that made the comparison. Five figures in `data/terminated_clinical_trials_2026` changed for the same reason. Check any row against ClinicalTrials.gov: `python3 outcomes/verify.py --sample 10`.
+
 ## Companion Open Datasets and Live Alerts (NewScience)
 
 - **Announced Clinical Trial Readouts (306 results, 169 drugs):** [newscience.ac/outcomes](https://newscience.ac/outcomes?utm_source=github&utm_medium=repo) | [GitHub](https://github.com/founden-bot/clinical-trial-readouts) | [Zenodo DOI 10.5281/zenodo.25668741](https://doi.org/10.5281/zenodo.25668741)

@@ -1,7 +1,0 @@
-bucket,label,posted_trials,trials_with_sae,median_sae_pct,min_sae_pct,max_sae_pct
-small_molecule,Small Molecules,181,181,24.1,0,88.5
-antibody,Antibodies & ADCs,117,117,18.4,0,82.9
-rna_oligo,RNA & Oligos,44,44,18.4,0,76.3
-gene_cell,"Gene, CRISPR & Cell",25,25,45.5,0,79.7
-clinical_ai_samd,Clinical AI & Diagnostics (SaMD),11,10,3.5,0,43.5
-other_biologic,"Peptides, Vaccines & Other",35,35,16.3,0,52.5
