@@ -4,7 +4,7 @@ This repository is the open CC BY 4.0 data companion to **NewScience** (`https:/
 
 ## Quick Access for AI Agents
 
-1. **Remote Streamable HTTP MCP Server (11 read-only tools, no API key required):**
+1. **Remote Streamable HTTP MCP Server (15 read-only tools, no API key required; start with `look_up` for one drug, company, ticker or trial):**
    - Endpoint: `https://newscience.ac/api/mcp`
    - Official MCP Registry ID: `ac.newscience/clinical-evidence`
    - Drop-in config: `.mcp.json` at the root of this repository
@@ -12,6 +12,7 @@ This repository is the open CC BY 4.0 data companion to **NewScience** (`https:/
 
 2. **Public REST API (JSON, no authentication required for read endpoints):**
    - OpenAPI 3.1 spec: `https://newscience.ac/api/v1/openapi.json`
+   - One drug, company, ticker or trial: `https://newscience.ac/api/v1/verify-trial?q=rentosertib` (readable page: `https://newscience.ac/verify/rentosertib`)
    - Scoreboard: `https://newscience.ac/api/v1/outcomes`
    - Programs: `https://newscience.ac/api/v1/programs`
    - Head-to-head target clusters (177 targets): `https://newscience.ac/api/v1/targets`
