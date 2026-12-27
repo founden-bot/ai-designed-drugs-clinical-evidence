@@ -1,21 +1,21 @@
 # Which drugs in human trials did AI design?
 
-[![Zenodo DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25650586-blue)](https://doi.org/10.5281/zenodo.25650586) [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](LICENSE) [![bio.tools](https://img.shields.io/badge/bio.tools-newscience-green)](https://bio.tools/newscience) [![Audits DOI](https://img.shields.io/badge/Audits%20DOI-10.5281%2Fzenodo.25651928-blue)](https://doi.org/10.5281/zenodo.25651928) [![MCP Registry v1.1.0](https://img.shields.io/badge/MCP-ac.newscience%2Fclinical--evidence%20v1.1.0-black)](https://newscience.ac/mcp) [![Glama MCP](https://img.shields.io/badge/Glama-MCP%20Connector-0F5132)](https://glama.ai/mcp/connectors/ac.newscience/clinical-evidence)
+[![Zenodo DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25661243-blue)](https://doi.org/10.5281/zenodo.25661243) [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](LICENSE) [![bio.tools](https://img.shields.io/badge/bio.tools-newscience-green)](https://bio.tools/newscience) [![Audits DOI](https://img.shields.io/badge/Audits%20DOI-10.5281%2Fzenodo.25651928-blue)](https://doi.org/10.5281/zenodo.25651928) [![MCP Registry v1.1.0](https://img.shields.io/badge/MCP-ac.newscience%2Fclinical--evidence%20v1.1.0-black)](https://newscience.ac/mcp) [![Glama MCP](https://img.shields.io/badge/Glama-MCP%20Connector-0F5132)](https://glama.ai/mcp/connectors/ac.newscience/clinical-evidence)
 
 [![Open Clinical Evidence Notebook in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/founden-bot/ai-designed-drugs-clinical-evidence/blob/main/notebooks/clinical_evidence_analysis.ipynb) [![Open Benchmark Audits Notebook in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/founden-bot/ai-designed-drugs-clinical-evidence/blob/main/notebooks/benchmark_audits_analysis.ipynb) [![Open Terminated Trials Notebook in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/founden-bot/ai-designed-drugs-clinical-evidence/blob/main/notebooks/terminated_trials_and_sae_analysis.ipynb)
 
 [![Figshare Q1 2027 DOI](https://img.shields.io/badge/Figshare%20DOI-10.6084%2Fm9.figshare.35495599-blue)](https://doi.org/10.6084/m9.figshare.35495599) [![Software Heritage](https://img.shields.io/badge/SWHID-archived-green)](https://archive.softwareheritage.org/swh:1:snp:5dac13056ec46f289ab3e9f49a89215227d27eef) [![Dev.to Python + MCP Tutorial](https://img.shields.io/badge/Dev.to-Python%20%2B%20MCP%20Tutorial-black)](https://dev.to/newscience_ac/auditing-141-ai-linked-drugs-and-50-bio-ml-benchmarks-programmatically-with-python-4hl0)
 
 
-141 drugs in human trials that are linked to AI, each with **the sentence from its own source that says what AI did**, the
-address of that source, and its ClinicalTrials.gov record.
+How many of the 141 drugs in this review count as AI-designed? The answer depends on what the source describes.
 
-**AI designed the molecule in 38 of the 141.** None of those 38 is approved. 3 are in Phase 3, 10 in Phase 2, 20 in Phase 1
-and 5 were stopped. One, rentosertib, has results posted on ClinicalTrials.gov
-([NCT05938920](https://clinicaltrials.gov/study/NCT05938920)). Registry data read on 2026-12-26.
+- **34** have a design or optimisation label and a quote about the drug itself.
+- **38** include four more whose quotes describe the company's AI design platform.
+- **74** include another 36 where AI helped choose a target or disease, interpret a lab screen or select patient-specific targets. This last number measures a wider set of AI contributions.
 
-"AI-discovered" is used for very different things: designing a molecule, choosing a disease for an old drug, ranking hits
-from a screen, or running physics simulations. This dataset keeps them apart, so you can count the one you mean.
+[Compare the three definitions](https://newscience.ac/ai-designed-drugs/compare?definition=design&utm_source=github&utm_medium=referral&utm_campaign=ai-drug-definitions&utm_content=readme) or [inspect the four platform cases](https://newscience.ac/ai-designed-drugs/compare?definition=design&view=change&utm_source=github&utm_medium=referral&utm_campaign=ai-drug-definitions&utm_content=platform). Use the filters to check the source quotes and download a CSV. You can follow up to five drugs individually for free. Researcher Pro saves a selected group to your watchlist in one step.
+
+[Run the analysis](notebooks/clinical_evidence_analysis.ipynb) against the [26 December 2026 snapshot](https://doi.org/10.5281/zenodo.25661243). The snapshot contains 136 drugs with a ClinicalTrials.gov identifier and five with stage information from company sources. The labels describe source claims. They cannot establish how much AI contributed or predict approval.
 
 ## What AI did, by group
 
@@ -47,7 +47,7 @@ it searched a library or found a use for an existing drug. Six quotes named the 
 clearer quote, and GB-4362, GB-7624, ISM4808 and ISM6331 still read that way.
 `data/second_reading.csv` holds every label of both readers with their reasons.
 
-## The 38 drugs AI designed
+## The 38 drugs in the design group
 
 The drug name links to the source that says so. The status links to the trial.
 
@@ -147,7 +147,7 @@ Found a mistake or a missing drug? [Open an issue](https://github.com/founden-bo
 
 ## Cite
 
-> NewScience (2026). *What AI did for each drug in human trials* (version 1.1.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25650585
+> NewScience (2026). *What AI did for each drug in human trials* (version 1.1.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25661243
 
 ## Licence
 
@@ -182,7 +182,7 @@ NewScience reads ClinicalTrials.gov v2, Europe PMC, and U.S. FDA openFDA again e
 - **Free sample sourced drug brief (RLY-4008 / lirafugratinib):** `GET https://newscience.ac/api/v1/dossier/rly-4008-lirafugratinib?format=markdown` (or `?format=json`)
 - **OpenAPI 3.1 specification:** https://newscience.ac/api/v1/openapi.json
 - **bio.tools registry entry:** https://bio.tools/newscience
-- **Zenodo citable archive:** https://doi.org/10.5281/zenodo.25650586 (concept DOI: `10.5281/zenodo.25650585`)
+- **Zenodo citable archive:** https://doi.org/10.5281/zenodo.25661243 (concept DOI: `10.5281/zenodo.25650585`)
 
 ### Connect via MCP (Claude Code, Claude Desktop, Cursor, Codex)
 

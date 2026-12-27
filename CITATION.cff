@@ -1,10 +1,10 @@
-cff-version: 1.4.0
+cff-version: 1.2.0
 message: "If you use this dataset, please cite it as below."
 title: "What AI did for each drug in human trials"
 type: dataset
-version: 1.4.0
+version: 1.1.0
 date-released: 2026-12-26
-doi: 10.5281/zenodo.25650586
+doi: 10.5281/zenodo.25661243
 license: CC-BY-4.0
 url: "https://newscience.ac/ai-designed-drugs"
 authors:
