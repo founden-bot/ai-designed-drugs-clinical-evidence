@@ -14,8 +14,8 @@ Use this skill whenever a researcher, clinician, biotech analyst, or computation
 ## Preferred Access Paths
 
 1. **Remote Streamable HTTP MCP Server** (Official MCP Registry: `ac.newscience/clinical-evidence`):
-   - Endpoint: `https://newscience.ac/api/mcp` (no API key required for all 11 read-only tools)
-   - Key tools: `search_programs`, `get_program_dossier`, `compare_target_competitors`, `list_target_clusters`, `search_methods`, `get_method_dossier`, `list_independent_audits`, `get_empirical_scoreboard`, `get_readout_calendar`, `get_organization_dossier`, `get_registry_changes`
+   - Endpoint: `https://newscience.ac/api/mcp` (no API key required for all 15 read-only tools)
+   - Key tools: `look_up` (start here for one drug, company, ticker or trial), `search_programs`, `get_program_dossier`, `compare_target_competitors`, `list_target_clusters`, `search_methods`, `get_method_dossier`, `list_independent_audits`, `get_empirical_scoreboard`, `get_readout_calendar`, `get_organization_dossier`, `get_registry_changes`
 
 2. **Public REST API & CLI** (no API key required for public endpoints):
    - `GET https://newscience.ac/api/v1/ai-roles` (141 AI-linked clinical drugs with verbatim primary-source quotes, `?format=csv` or JSON)
