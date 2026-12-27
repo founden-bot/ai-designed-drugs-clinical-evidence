@@ -1,11 +1,13 @@
 # Which drugs in human trials did AI design?
 
-[![Zenodo DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25661243-blue)](https://doi.org/10.5281/zenodo.25661243) [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](LICENSE) [![bio.tools](https://img.shields.io/badge/bio.tools-newscience-green)](https://bio.tools/newscience) [![Audits DOI](https://img.shields.io/badge/Audits%20DOI-10.5281%2Fzenodo.25651928-blue)](https://doi.org/10.5281/zenodo.25651928) [![MCP Registry v1.1.0](https://img.shields.io/badge/MCP-ac.newscience%2Fclinical--evidence%20v1.1.0-black)](https://newscience.ac/mcp) [![Glama MCP](https://img.shields.io/badge/Glama-MCP%20Connector-0F5132)](https://glama.ai/mcp/connectors/ac.newscience/clinical-evidence)
+[![Zenodo DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25661243-blue)](https://doi.org/10.5281/zenodo.25661243) [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](LICENSE) [![bio.tools](https://img.shields.io/badge/bio.tools-newscience-green)](https://bio.tools/newscience) [![Audits DOI](https://img.shields.io/badge/Audits%20DOI-10.5281%2Fzenodo.25651928-blue)](https://doi.org/10.5281/zenodo.25651928) [![MCP Registry](https://img.shields.io/badge/MCP-ac.newscience%2Fclinical--evidence-black)](https://newscience.ac/mcp) [![Glama MCP](https://img.shields.io/badge/Glama-MCP%20Connector-0F5132)](https://glama.ai/mcp/connectors/ac.newscience/clinical-evidence)
 
 [![Open Clinical Evidence Notebook in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/founden-bot/ai-designed-drugs-clinical-evidence/blob/main/notebooks/clinical_evidence_analysis.ipynb) [![Open Benchmark Audits Notebook in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/founden-bot/ai-designed-drugs-clinical-evidence/blob/main/notebooks/benchmark_audits_analysis.ipynb) [![Open Terminated Trials Notebook in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/founden-bot/ai-designed-drugs-clinical-evidence/blob/main/notebooks/terminated_trials_and_sae_analysis.ipynb)
 
 [![Figshare Q1 2027 DOI](https://img.shields.io/badge/Figshare%20DOI-10.6084%2Fm9.figshare.35495599-blue)](https://doi.org/10.6084/m9.figshare.35495599) [![Software Heritage](https://img.shields.io/badge/SWHID-archived-green)](https://archive.softwareheritage.org/swh:1:snp:5dac13056ec46f289ab3e9f49a89215227d27eef) [![Dev.to Python + MCP Tutorial](https://img.shields.io/badge/Dev.to-Python%20%2B%20MCP%20Tutorial-black)](https://dev.to/newscience_ac/auditing-141-ai-linked-drugs-and-50-bio-ml-benchmarks-programmatically-with-python-4hl0)
 
+
+**One drug, company, ticker or trial?** Open `https://newscience.ac/verify/<name>`, for example [rentosertib](https://newscience.ac/verify/rentosertib?utm_source=github&utm_medium=readme&utm_campaign=lookup) or [SRPT](https://newscience.ac/verify/SRPT?utm_source=github&utm_medium=readme&utm_campaign=lookup). It shows the stage, trial results, FDA dates and refusals on record, what AI did, and the source of each. As JSON: `https://newscience.ac/api/v1/verify-trial?q=rentosertib`. No key or account.
 
 How many of the 141 drugs in this review count as AI-designed? The answer depends on what the source describes.
 
@@ -186,7 +188,7 @@ NewScience reads ClinicalTrials.gov v2, Europe PMC, and U.S. FDA openFDA again e
 
 ### Connect via MCP (Claude Code, Claude Desktop, Cursor, Codex)
 
-NewScience is published in the Official MCP Registry as `ac.newscience/clinical-evidence` (Streamable HTTP endpoint `https://newscience.ac/api/mcp`, 11 read-only tools for searching programs, methods, posted ClinicalTrials.gov results tables, FDA approvals, target clusters, and clinical timelines):
+NewScience is published in the Official MCP Registry as `ac.newscience/clinical-evidence` (Streamable HTTP endpoint `https://newscience.ac/api/mcp`, 15 read-only tools; start with `look_up` for one drug, company, ticker or trial. The others cover trial results, FDA decision dates and refusal letters, rival drugs per target, and AI methods):
 
 ```json
 {
@@ -250,7 +252,7 @@ Ready-to-run Python integration templates for biotech R&D and AI agent workflows
 - [`examples/q1_2027_target_diligence.py`](examples/q1_2027_target_diligence.py): End-to-end target cluster + independent benchmark audit Markdown brief generator
 
 Additional interactive web tools on NewScience:
-- **Live Clinical Trial & AI Attribution Verifier:** https://newscience.ac/verify (`GET https://newscience.ac/api/v1/verify-trial?q=NCT05938920`)
+- **Look up a drug, company, ticker or trial:** https://newscience.ac/verify (`GET https://newscience.ac/api/v1/verify-trial?q=NCT05938920`)
 - **40 Head-to-Head Bio-ML Model Comparisons (AlphaFold 3 vs Boltz-2, RFdiffusion vs BindCraft, scGPT vs Geneformer, etc.):** https://newscience.ac/compare
 - **Terminated & Stopped Clinical Trials Postmortem Database (108 trials, 67 verbatim `whyStopped`):** https://newscience.ac/terminated (`GET https://newscience.ac/api/v1/terminated`)
 - **Therapeutic Area Clinical Pipelines (6 disease areas):** https://newscience.ac/areas
@@ -291,11 +293,11 @@ Re-verify live against ClinicalTrials.gov v2: `python3 outcomes/verify_outcomes.
 
 - **Announced Clinical Trial Readouts (306 results, 169 drugs):** [newscience.ac/outcomes](https://newscience.ac/outcomes?utm_source=github&utm_medium=repo) | [GitHub](https://github.com/founden-bot/clinical-trial-readouts) | [Zenodo DOI 10.5281/zenodo.25668741](https://doi.org/10.5281/zenodo.25668741)
 - **AI-Designed Drugs Primary-Source Attribution (38 of 141 AI-designed):** [newscience.ac/ai-designed-drugs](https://newscience.ac/ai-designed-drugs?utm_source=github&utm_medium=repo) | [GitHub](https://github.com/founden-bot/ai-designed-drugs-clinical-evidence)
-- **FDA PDUFA Decision Calendar (82 waiting, 26 decided):** [newscience.ac/pdufa-calendar](https://newscience.ac/pdufa-calendar?utm_source=github&utm_medium=repo) | [GitHub](https://github.com/founden-bot/pdufa-calendar)
+- **FDA PDUFA Decision Calendar (when the FDA decides on each drug, with the company's own sentence):** [newscience.ac/pdufa-calendar](https://newscience.ac/pdufa-calendar?utm_source=github&utm_medium=repo) | [GitHub](https://github.com/founden-bot/pdufa-calendar)
 - **FDA Complete Response Letters (339 applications, 454 letters):** [newscience.ac/complete-response-letters](https://newscience.ac/complete-response-letters?utm_source=github&utm_medium=repo) | [GitHub](https://github.com/founden-bot/fda-complete-response-letters)
 - **After the Paper (what happened after landmark drug and AI-bio papers):** [newscience.ac/after-the-paper](https://newscience.ac/after-the-paper?utm_source=github&utm_medium=repo)
 - **Free weekly email alerts (up to 5 drugs or FDA dates):** click **Follow by email** on any page. For same-day alerts, full 8-dataset CSV/JSON downloads, sourced dossiers on all 731 drugs, and API keys/webhooks, see [Researcher Pro ($49/mo) and Institutional Feed ($299/mo)](https://newscience.ac/pricing?utm_source=github&utm_medium=repo).
-- **MCP Server (11 read-only tools, no API key required):** `https://newscience.ac/api/mcp`
+- **MCP Server (15 read-only tools, no API key required):** `https://newscience.ac/api/mcp`
 
 ## Apache Parquet Direct Load & Q1 2027 Biotech Catalyst Bundle
 
@@ -307,9 +309,9 @@ df = pd.read_parquet("https://raw.githubusercontent.com/founden-bot/ai-designed-
 print(len(df), df.columns.tolist())
 ```
 
-- [Six clinical datasets, CSV and Parquet](https://doi.org/10.5281/zenodo.25677475) (version 1.1.0, with corrected event titles and company identifiers)
+- [Six clinical datasets, CSV and Parquet](https://doi.org/10.5281/zenodo.25679262) (version 1.1.1, with corrected FDA dates)
 - [JPM meeting planner for Excel and the browser](https://github.com/founden-bot/jpm-healthcare-conference-2027#plan-coverage-by-company) to divide talks among colleagues and prepare questions from upcoming filings and trial results
 - **J.P. Morgan Healthcare Conference 2027 Schedule (98 presenting companies, Jan 11 to 14, 2027):** https://newscience.ac/jpm-healthcare-conference-2027?utm_source=github&utm_medium=readme&utm_campaign=ai-designed-drugs-clinical-evidence
-- **Biotech Catalyst Calendar 2027 (218 companies, 399 events):** https://newscience.ac/biotech-catalyst-calendar?utm_source=github&utm_medium=readme&utm_campaign=ai-designed-drugs-clinical-evidence
+- **Biotech Catalyst Calendar 2027 (conference talks, expected trial results and FDA dates by company):** https://newscience.ac/biotech-catalyst-calendar?utm_source=github&utm_medium=readme&utm_campaign=ai-designed-drugs-clinical-evidence
 - **Weekly Primary-Source Biotech Briefing (Substack):** https://newscienceac.substack.com
 - **Same-day change alerts, all 731 drug dossiers & API keys:** https://newscience.ac/pricing?utm_source=github&utm_medium=readme&utm_campaign=ai-designed-drugs-clinical-evidence
