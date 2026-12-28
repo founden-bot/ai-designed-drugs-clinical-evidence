@@ -315,3 +315,11 @@ print(len(df), df.columns.tolist())
 - **Biotech Catalyst Calendar 2027 (conference talks, expected trial results and FDA dates by company):** https://newscience.ac/biotech-catalyst-calendar?utm_source=github&utm_medium=readme&utm_campaign=ai-designed-drugs-clinical-evidence
 - **Weekly Primary-Source Biotech Briefing (Substack):** https://newscienceac.substack.com
 - **Same-day change alerts, all 731 drug dossiers & API keys:** https://newscience.ac/pricing?utm_source=github&utm_medium=readme&utm_campaign=ai-designed-drugs-clinical-evidence
+
+## Assemble a sourced clinical-evidence diligence brief
+
+Combine up to six AI-developed drugs and biotech companies into one sourced diligence brief with ClinicalTrials.gov trial status, primary completion date shifts against earlier registry snapshots, sponsor on-time track records, JPM 2027 presentation slots, upcoming FDA decision dates, and verbatim source citations:
+
+- Interactive builder: [newscience.ac/diligence-brief](https://newscience.ac/diligence-brief?utm_source=github&utm_medium=readme&utm_campaign=jpm-2027-diligence-brief)
+- Public JSON preview API: `GET https://newscience.ac/api/v1/diligence-brief?programs=rly-4008-lirafugratinib,tak-279-zasocitinib&preview=1`
+- Zero-dependency CLI in this repo: `python3 scripts/diligence_brief.py --programs rly-4008-lirafugratinib --format pdf --out sample-brief.pdf` (single-drug sample downloads free without a key; multi-entity PDF, Markdown, and JSON exports come with Researcher Pro, 21 days free without a card).
