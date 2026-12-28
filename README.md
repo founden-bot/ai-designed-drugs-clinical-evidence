@@ -205,9 +205,9 @@ For automated daily or weekly email alerts when watched trials post results or s
 
 ## Companion dataset: independent tests of AI models for biology and medicine
 
-39 peer-reviewed studies in which others than the makers tested AI models, with what came out, only as far as each paper's abstract says it. Archived at Zenodo, all versions: [`10.5281/zenodo.25651927`](https://doi.org/10.5281/zenodo.25651927).
+40 peer-reviewed studies in which others than the makers tested AI models, with what came out, only as far as each paper's abstract says it. Archived at Zenodo, all versions: [`10.5281/zenodo.25651927`](https://doi.org/10.5281/zenodo.25651927).
 
-Version 2.0.0 (December 26, 2026) corrects version 1.0.0, whose summaries said more than the abstracts and named models some studies had not tested. Please use this one.
+Version 2.1.0 (December 28, 2026) adds one study. Version 2.0.0 (December 26, 2026) corrected version 1.0.0, whose summaries said more than the abstracts and named models some studies had not tested. Please use this one.
 
 - `benchmarks/independent_benchmark_audits.csv` and `benchmarks/independent_benchmark_audits.json`
 - `benchmarks/verify_audits.py` checks every PubMed ID and DOI against Europe PMC

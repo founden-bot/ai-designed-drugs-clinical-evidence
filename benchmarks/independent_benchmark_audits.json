@@ -1,10 +1,10 @@
 {
   "title": "Independent Tests of AI Models for Biology and Medicine: Peer-Reviewed Studies, 2018 to 2026",
-  "version": "2.0.0",
+  "version": "2.1.0",
   "source": "NewScience (https://newscience.ac/audits)",
   "license": "CC-BY-4.0",
-  "date_exported": "2026-12-26",
-  "count": 39,
+  "date_exported": "2026-12-28",
+  "count": 40,
   "studies": [
     {
       "study": "PoseBusters: physical validity and generalisation of docking methods",
@@ -649,6 +649,18 @@
       "citations": 220,
       "europe_pmc_url": "https://europepmc.org/article/MED/33196064",
       "finding": "Using CIFAR-100 experiments and multiple medical imaging datasets, the authors found that hidden stratification, poor performance on unidentified subsets, can occur and can produce relative performance differences of over 20% on clinically important subsets.",
+      "models_tested": []
+    },
+    {
+      "study": "PRIME: protein language models on unseen mutation sites of the SARS-CoV-2 spike",
+      "field": "variant_clinical",
+      "journal": "BMC Genomics",
+      "year": 2026,
+      "pmid": "42215857",
+      "doi": "10.1186/s12864-026-12976-5",
+      "citations": 1,
+      "europe_pmc_url": "https://europepmc.org/article/MED/42215857",
+      "finding": "Protein language models of up to 650 million parameters looked accurate on mutations of the SARS-CoV-2 receptor binding domain when the data was split at random (R² above 0.90). On mutation sites kept out of training, the base models had no predictive power (R² below 0). ESM-C 600M, fine-tuned by the authors, reached about 0.23.",
       "models_tested": []
     },
     {
