@@ -4,7 +4,7 @@ This repository is the open CC BY 4.0 data companion to **NewScience** (`https:/
 
 ## Quick Access for AI Agents
 
-1. **Remote Streamable HTTP MCP Server (15 read-only tools, no API key required; start with `look_up` for one drug, company, ticker or trial):**
+1. **Remote Streamable HTTP MCP Server (read-only, no API key required. Start with `look_up` for one drug, company, ticker or trial):**
    - Endpoint: `https://newscience.ac/api/mcp`
    - Official MCP Registry ID: `ac.newscience/clinical-evidence`
    - Drop-in config: `.mcp.json` at the root of this repository
@@ -26,6 +26,20 @@ This repository is the open CC BY 4.0 data companion to **NewScience** (`https:/
    python3 scripts/newscience_cli.py target tyk2
    python3 scripts/newscience_cli.py audits --query "AlphaFold 3"
    ```
+
+<!-- publication-connector -->
+
+### Check a publication against a trial
+
+Connect to `https://newscience.ac/api/mcp` for clinical and company evidence or `https://newscience.ac/api/mcp/trial-publications` for papers and trials alone. Both are read-only and use Streamable HTTP without an API key.
+
+Start with PMID 33567185. Use `tools/list` to see the current tools. If `inspect_paper_evidence` is available, pass `{"id":"33567185"}` to check how each trial cites the paper, see a preview of posted outcomes by group and find recent citing papers. Otherwise use `find_trials_for_publications` with `{"ids":["33567185"]}` for trial matches and posting dates. To go from a trial to papers, pass an NCT number as `query` to `find_trial_publications`.
+
+A trial number in a paper is a mention. A registry table and a paper can report different analyses. Cite the PMID, the NCT number and the source of each value. A citation can disagree with the paper. Keep unavailable counts unknown.
+
+[Check one paper from Python](https://github.com/founden-bot/clinical-trial-readouts/tree/main/publications#check-one-paper) or [look up your own PMID or DOI](https://newscience.ac/pubmed-to-nct?utm_source=github&utm_medium=guide&utm_campaign=paper_evidence).
+
+<!-- /publication-connector -->
 
 ## Scientific Provenance Rules (Follow Strictly)
 
