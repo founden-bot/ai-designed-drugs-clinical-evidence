@@ -13,6 +13,7 @@
 
 How many of the 141 drugs in this review count as AI-designed? The answer depends on what the source describes.
 
+- **JPM Week 2027 planning session (Sun, Jan 10, 1:00-1:20 pm PT):** [Register free on Luma](https://luma.com/mf0yqqii) or open the [self-guided workshop materials](https://github.com/founden-bot/jpm-healthcare-conference-2027/tree/main/workshop) (worksheet PDF, coverage CSV, 4-prompt ICS timer) to split overlapping talks and verify Q1 readout/FDA timing wording.
 - **34** have a design or optimisation label and a quote about the drug itself.
 - **38** include four more whose quotes describe the company's AI design platform.
 - **74** include another 36 where AI helped choose a target or disease, interpret a lab screen or select patient-specific targets. This last number measures a wider set of AI contributions.
