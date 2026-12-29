@@ -190,7 +190,7 @@ NewScience reads ClinicalTrials.gov v2, Europe PMC, and U.S. FDA openFDA again e
 
 ### Connect via MCP (Claude Code, Claude Desktop, Cursor, Codex)
 
-NewScience is published in the Official MCP Registry as `ac.newscience/clinical-evidence` (Streamable HTTP endpoint `https://newscience.ac/api/mcp`, 15 read-only tools; start with `look_up` for one drug, company, ticker or trial. The others cover trial results, FDA decision dates and refusal letters, rival drugs per target, and AI methods):
+The official MCP Registry lists `ac.newscience/clinical-evidence`. Use `look_up` for a single drug, company, ticker or trial. Use this configuration for the full connector.
 
 ```json
 {
@@ -205,6 +205,20 @@ NewScience is published in the Official MCP Registry as `ac.newscience/clinical-
 
 For automated daily or weekly email alerts when watched trials post results or stop, full CSV/JSON downloads of all 8 registry tables, personal API keys, or signed institutional webhooks, see https://newscience.ac/pricing.
 
+<!-- publication-connector -->
+
+### Check a publication against a trial
+
+Connect to `https://newscience.ac/api/mcp` for clinical and company evidence or `https://newscience.ac/api/mcp/trial-publications` for papers and trials alone. Both are read-only and use Streamable HTTP without an API key.
+
+Start with PMID 33567185. Use `tools/list` to see the current tools. If `inspect_paper_evidence` is available, pass `{"id":"33567185"}` to check how each trial cites the paper, see a preview of posted outcomes by group and find recent citing papers. Otherwise use `find_trials_for_publications` with `{"ids":["33567185"]}` for trial matches and posting dates. To go from a trial to papers, pass an NCT number as `query` to `find_trial_publications`.
+
+A trial number in a paper is a mention. A registry table and a paper can report different analyses. Cite the PMID, the NCT number and the source of each value. A citation can disagree with the paper. Keep unavailable counts unknown.
+
+[Check one paper from Python](https://github.com/founden-bot/clinical-trial-readouts/tree/main/publications#check-one-paper) or [look up your own PMID or DOI](https://newscience.ac/pubmed-to-nct?utm_source=github&utm_medium=guide&utm_campaign=paper_evidence).
+
+<!-- /publication-connector -->
+
 ## Companion dataset: independent tests of AI models for biology and medicine
 
 40 peer-reviewed studies in which others than the makers tested AI models, with what came out, only as far as each paper's abstract says it. Archived at Zenodo, all versions: [`10.5281/zenodo.25651927`](https://doi.org/10.5281/zenodo.25651927).
@@ -218,7 +232,7 @@ Version 2.1.0 (December 28, 2026) adds one study. Version 2.0.0 (December 26, 20
 
 ## Agent Skill (`SKILL.md`), Reproducible Protocol & Installable Python SDK (`newscience-bio`)
 
-Install the included Agent Skill (`skills/newscience-clinical-evidence/SKILL.md`) in Claude Code, Codex, Cursor, or Gemini CLI, drop `.mcp.json` into your project root for live 11-tool MCP access, or follow the step-by-step reproducible clinical evidence audit SOP in [`PROTOCOL.md`](PROTOCOL.md).
+Install the included Agent Skill (`skills/newscience-clinical-evidence/SKILL.md`) in Claude Code, Codex, Cursor, or Gemini CLI, drop `.mcp.json` into your project root for read-only MCP access, or follow the step-by-step reproducible clinical evidence audit SOP in [`PROTOCOL.md`](PROTOCOL.md).
 
 Install the zero-dependency Python 3.9+ SDK and `newscience` CLI directly from this repository:
 
@@ -299,7 +313,7 @@ For each drug: how many people got it in a trial with posted results, and how ma
 - **FDA Complete Response Letters (339 applications, 454 letters):** [newscience.ac/complete-response-letters](https://newscience.ac/complete-response-letters?utm_source=github&utm_medium=repo) | [GitHub](https://github.com/founden-bot/fda-complete-response-letters)
 - **After the Paper (what happened after landmark drug and AI-bio papers):** [newscience.ac/after-the-paper](https://newscience.ac/after-the-paper?utm_source=github&utm_medium=repo)
 - **Free weekly email alerts (up to 5 drugs or FDA dates):** click **Follow by email** on any page. For same-day alerts, full 8-dataset CSV/JSON downloads, sourced dossiers on all 731 drugs, and API keys/webhooks, see [Researcher Pro ($49/mo) and Institutional Feed ($299/mo)](https://newscience.ac/pricing?utm_source=github&utm_medium=repo).
-- **MCP Server (15 read-only tools, no API key required):** `https://newscience.ac/api/mcp`
+- **MCP Server (read-only, no API key required):** `https://newscience.ac/api/mcp`
 
 ## Apache Parquet Direct Load & Q1 2027 Biotech Catalyst Bundle
 
